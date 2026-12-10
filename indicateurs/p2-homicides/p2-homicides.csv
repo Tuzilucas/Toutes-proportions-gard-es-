@@ -7,8 +7,8 @@ p2-homicides;F;france_hors_com;France (hors collectivités d'outre-mer) — homi
 p2-homicides;F;france_hors_com;France (hors collectivités d'outre-mer) — homicides;homicides;2021;840;;1.2408214113661102;;67697091;s1;
 p2-homicides;F;france_hors_com;France (hors collectivités d'outre-mer) — homicides;homicides;2022;958;;1.407577264641584;;68060207;s1;
 p2-homicides;F;france_hors_com;France (hors collectivités d'outre-mer) — homicides;homicides;2023;996;;1.456037257478977;;68404843;s1;
-p2-homicides;F;france_hors_com;France (hors collectivités d'outre-mer) — homicides;homicides;2024;976;;1.4219450439511412;;68638377;s1;population provisoire
-p2-homicides;F;france_hors_com;France (hors collectivités d'outre-mer) — homicides;homicides;2025;975;;1.4160809513786645;;68851996;s1;population provisoire
+p2-homicides;F;france_hors_com;France (hors collectivités d'outre-mer) — homicides;homicides;2024;976;;1.4219450439511412;;68638377;s1;population provisoire | donnée révisable
+p2-homicides;F;france_hors_com;France (hors collectivités d'outre-mer) — homicides;homicides;2025;975;;1.4160809513786645;;68851996;s1;population provisoire | donnée révisable
 p2-homicides;01;departement;Ain (01);homicides;2016;5;;0.7831773505110232;;638425;s1;petit effectif (moins de 20)
 p2-homicides;01;departement;Ain (01);homicides;2017;7;;1.0880547136084557;;643350;s1;petit effectif (moins de 20)
 p2-homicides;01;departement;Ain (01);homicides;2018;7;;1.0808573978512555;;647634;s1;petit effectif (moins de 20)
@@ -17,8 +17,8 @@ p2-homicides;01;departement;Ain (01);homicides;2020;3;;0.45602685086097866;;6578
 p2-homicides;01;departement;Ain (01);homicides;2021;3;;0.45235086745818015;;663202;s1;petit effectif (moins de 20)
 p2-homicides;01;departement;Ain (01);homicides;2022;9;;1.3407042272404286;;671289;s1;petit effectif (moins de 20)
 p2-homicides;01;departement;Ain (01);homicides;2023;3;;0.4416024871052074;;679344;s1;petit effectif (moins de 20)
-p2-homicides;01;departement;Ain (01);homicides;2024;6;;0.8748051735977967;;685867;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;01;departement;Ain (01);homicides;2025;3;;0.4334220403775973;;692166;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;01;departement;Ain (01);homicides;2024;6;;0.8748051735977967;;685867;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;01;departement;Ain (01);homicides;2025;3;;0.4334220403775973;;692166;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;02;departement;Aisne (02);homicides;2016;10;;1.865198382499963;;536136;s1;petit effectif (moins de 20)
 p2-homicides;02;departement;Aisne (02);homicides;2017;11;;2.058036633052068;;534490;s1;petit effectif (moins de 20)
 p2-homicides;02;departement;Aisne (02);homicides;2018;9;;1.68755484553248;;533316;s1;petit effectif (moins de 20)
@@ -27,8 +27,8 @@ p2-homicides;02;departement;Aisne (02);homicides;2020;7;;1.322316547469275;;5293
 p2-homicides;02;departement;Aisne (02);homicides;2021;6;;1.1375097636254712;;527468;s1;petit effectif (moins de 20)
 p2-homicides;02;departement;Aisne (02);homicides;2022;6;;1.1416437386549152;;525558;s1;petit effectif (moins de 20)
 p2-homicides;02;departement;Aisne (02);homicides;2023;8;;1.5286371053727772;;523342;s1;petit effectif (moins de 20)
-p2-homicides;02;departement;Aisne (02);homicides;2024;8;;1.5352817337936622;;521077;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;02;departement;Aisne (02);homicides;2025;11;;2.121164789435828;;518583;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;02;departement;Aisne (02);homicides;2024;8;;1.5352817337936622;;521077;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;02;departement;Aisne (02);homicides;2025;11;;2.121164789435828;;518583;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;03;departement;Allier (03);homicides;2016;4;;1.178605944888386;;339384;s1;petit effectif (moins de 20)
 p2-homicides;03;departement;Allier (03);homicides;2017;6;;1.7752109542350616;;337988;s1;petit effectif (moins de 20)
 p2-homicides;03;departement;Allier (03);homicides;2018;3;;0.8897562364497539;;337171;s1;petit effectif (moins de 20)
@@ -37,8 +37,8 @@ p2-homicides;03;departement;Allier (03);homicides;2020;3;;0.8938467589116521;;33
 p2-homicides;03;departement;Allier (03);homicides;2021;0;;0;;334872;s1;petit effectif (moins de 20)
 p2-homicides;03;departement;Allier (03);homicides;2022;0;;0;;334715;s1;petit effectif (moins de 20)
 p2-homicides;03;departement;Allier (03);homicides;2023;3;;0.900095410113472;;333298;s1;petit effectif (moins de 20)
-p2-homicides;03;departement;Allier (03);homicides;2024;5;;1.5050222592792148;;332221;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;03;departement;Allier (03);homicides;2025;2;;0.6038483253776317;;331209;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;03;departement;Allier (03);homicides;2024;5;;1.5050222592792148;;332221;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;03;departement;Allier (03);homicides;2025;2;;0.6038483253776317;;331209;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;04;departement;Alpes-de-Haute-Provence (04);homicides;2016;2;;1.2302771199212623;;162565;s1;petit effectif (moins de 20)
 p2-homicides;04;departement;Alpes-de-Haute-Provence (04);homicides;2017;2;;1.2201445871335754;;163915;s1;petit effectif (moins de 20)
 p2-homicides;04;departement;Alpes-de-Haute-Provence (04);homicides;2018;1;;0.6095033766487066;;164068;s1;petit effectif (moins de 20)
@@ -47,8 +47,8 @@ p2-homicides;04;departement;Alpes-de-Haute-Provence (04);homicides;2020;8;;4.835
 p2-homicides;04;departement;Alpes-de-Haute-Provence (04);homicides;2021;2;;1.2042606742655515;;166077;s1;petit effectif (moins de 20)
 p2-homicides;04;departement;Alpes-de-Haute-Provence (04);homicides;2022;1;;0.5981612523103979;;167179;s1;petit effectif (moins de 20)
 p2-homicides;04;departement;Alpes-de-Haute-Provence (04);homicides;2023;2;;1.1900936603710712;;168054;s1;petit effectif (moins de 20)
-p2-homicides;04;departement;Alpes-de-Haute-Provence (04);homicides;2024;1;;0.5922942517842864;;168835;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;04;departement;Alpes-de-Haute-Provence (04);homicides;2025;1;;0.5897513018759989;;169563;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;04;departement;Alpes-de-Haute-Provence (04);homicides;2024;1;;0.5922942517842864;;168835;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;04;departement;Alpes-de-Haute-Provence (04);homicides;2025;1;;0.5897513018759989;;169563;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;05;departement;Hautes-Alpes (05);homicides;2016;0;;0;;141107;s1;petit effectif (moins de 20)
 p2-homicides;05;departement;Hautes-Alpes (05);homicides;2017;0;;0;;141284;s1;petit effectif (moins de 20)
 p2-homicides;05;departement;Hautes-Alpes (05);homicides;2018;2;;1.421484313920596;;140698;s1;petit effectif (moins de 20)
@@ -57,8 +57,8 @@ p2-homicides;05;departement;Hautes-Alpes (05);homicides;2020;1;;0.71121226129938
 p2-homicides;05;departement;Hautes-Alpes (05);homicides;2021;1;;0.7093405969810465;;140976;s1;petit effectif (moins de 20)
 p2-homicides;05;departement;Hautes-Alpes (05);homicides;2022;4;;2.8233234752288654;;141677;s1;petit effectif (moins de 20)
 p2-homicides;05;departement;Hautes-Alpes (05);homicides;2023;0;;0;;143467;s1;petit effectif (moins de 20)
-p2-homicides;05;departement;Hautes-Alpes (05);homicides;2024;0;;0;;144264;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;05;departement;Hautes-Alpes (05);homicides;2025;4;;2.756890503201439;;145091;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;05;departement;Hautes-Alpes (05);homicides;2024;0;;0;;144264;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;05;departement;Hautes-Alpes (05);homicides;2025;4;;2.756890503201439;;145091;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;06;departement;Alpes-Maritimes (06);homicides;2016;97;;8.95078360880831;;1083704;s1;
 p2-homicides;06;departement;Alpes-Maritimes (06);homicides;2017;16;;1.4769548882591317;;1083310;s1;petit effectif (moins de 20)
 p2-homicides;06;departement;Alpes-Maritimes (06);homicides;2018;20;;1.8412493244916541;;1086219;s1;
@@ -67,8 +67,8 @@ p2-homicides;06;departement;Alpes-Maritimes (06);homicides;2020;20;;1.8224729134
 p2-homicides;06;departement;Alpes-Maritimes (06);homicides;2021;11;;0.9964300628385031;;1103941;s1;petit effectif (moins de 20)
 p2-homicides;06;departement;Alpes-Maritimes (06);homicides;2022;17;;1.5252395747632066;;1114579;s1;petit effectif (moins de 20)
 p2-homicides;06;departement;Alpes-Maritimes (06);homicides;2023;19;;1.6837732116999198;;1128418;s1;petit effectif (moins de 20)
-p2-homicides;06;departement;Alpes-Maritimes (06);homicides;2024;22;;1.9348177489626737;;1137058;s1;population provisoire
-p2-homicides;06;departement;Alpes-Maritimes (06);homicides;2025;22;;1.9205419420170926;;1145510;s1;population provisoire
+p2-homicides;06;departement;Alpes-Maritimes (06);homicides;2024;22;;1.9348177489626737;;1137058;s1;population provisoire | donnée révisable
+p2-homicides;06;departement;Alpes-Maritimes (06);homicides;2025;22;;1.9205419420170926;;1145510;s1;population provisoire | donnée révisable
 p2-homicides;07;departement;Ardèche (07);homicides;2016;5;;1.5377187020423981;;325157;s1;petit effectif (moins de 20)
 p2-homicides;07;departement;Ardèche (07);homicides;2017;1;;0.3070196983838483;;325712;s1;petit effectif (moins de 20)
 p2-homicides;07;departement;Ardèche (07);homicides;2018;2;;0.6123586217032143;;326606;s1;petit effectif (moins de 20)
@@ -77,8 +77,8 @@ p2-homicides;07;departement;Ardèche (07);homicides;2020;4;;1.2146056327336219;;
 p2-homicides;07;departement;Ardèche (07);homicides;2021;5;;1.5086824676010442;;331415;s1;petit effectif (moins de 20)
 p2-homicides;07;departement;Ardèche (07);homicides;2022;5;;1.500469646999511;;333229;s1;petit effectif (moins de 20)
 p2-homicides;07;departement;Ardèche (07);homicides;2023;4;;1.1967770793253767;;334231;s1;petit effectif (moins de 20)
-p2-homicides;07;departement;Ardèche (07);homicides;2024;2;;0.5959262481675268;;335612;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;07;departement;Ardèche (07);homicides;2025;0;;0;;336759;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;07;departement;Ardèche (07);homicides;2024;2;;0.5959262481675268;;335612;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;07;departement;Ardèche (07);homicides;2025;0;;0;;336759;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;08;departement;Ardennes (08);homicides;2016;5;;1.8157322303365278;;275371;s1;petit effectif (moins de 20)
 p2-homicides;08;departement;Ardennes (08);homicides;2017;1;;0.3655251316804287;;273579;s1;petit effectif (moins de 20)
 p2-homicides;08;departement;Ardennes (08);homicides;2018;2;;0.7357133660725781;;271845;s1;petit effectif (moins de 20)
@@ -87,8 +87,8 @@ p2-homicides;08;departement;Ardennes (08);homicides;2020;6;;2.2246858558181097;;
 p2-homicides;08;departement;Ardennes (08);homicides;2021;2;;0.7438843408626827;;268859;s1;petit effectif (moins de 20)
 p2-homicides;08;departement;Ardennes (08);homicides;2022;4;;1.4969835780901484;;267204;s1;petit effectif (moins de 20)
 p2-homicides;08;departement;Ardennes (08);homicides;2023;4;;1.5043645376147547;;265893;s1;petit effectif (moins de 20)
-p2-homicides;08;departement;Ardennes (08);homicides;2024;3;;1.1346187302859996;;264406;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;08;departement;Ardennes (08);homicides;2025;2;;0.7604794062176796;;262992;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;08;departement;Ardennes (08);homicides;2024;3;;1.1346187302859996;;264406;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;08;departement;Ardennes (08);homicides;2025;2;;0.7604794062176796;;262992;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;09;departement;Ariège (09);homicides;2016;1;;0.6533086818190726;;153067;s1;petit effectif (moins de 20)
 p2-homicides;09;departement;Ariège (09);homicides;2017;1;;0.6529418294124176;;153153;s1;petit effectif (moins de 20)
 p2-homicides;09;departement;Ariège (09);homicides;2018;1;;0.6533129499692943;;153066;s1;petit effectif (moins de 20)
@@ -97,8 +97,8 @@ p2-homicides;09;departement;Ariège (09);homicides;2020;4;;2.5981786767476;;1539
 p2-homicides;09;departement;Ariège (09);homicides;2021;0;;0;;154596;s1;petit effectif (moins de 20)
 p2-homicides;09;departement;Ariège (09);homicides;2022;4;;2.575013357881794;;155339;s1;petit effectif (moins de 20)
 p2-homicides;09;departement;Ariège (09);homicides;2023;2;;1.2843400418694852;;155722;s1;petit effectif (moins de 20)
-p2-homicides;09;departement;Ariège (09);homicides;2024;4;;2.561508216037603;;156158;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;09;departement;Ariège (09);homicides;2025;6;;3.831760182902686;;156586;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;09;departement;Ariège (09);homicides;2024;4;;2.561508216037603;;156158;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;09;departement;Ariège (09);homicides;2025;6;;3.831760182902686;;156586;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;10;departement;Aube (10);homicides;2016;6;;1.9423132951345052;;308910;s1;petit effectif (moins de 20)
 p2-homicides;10;departement;Aube (10);homicides;2017;5;;1.6127991742468228;;310020;s1;petit effectif (moins de 20)
 p2-homicides;10;departement;Aube (10);homicides;2018;3;;0.9676795045480936;;310020;s1;petit effectif (moins de 20)
@@ -107,8 +107,8 @@ p2-homicides;10;departement;Aube (10);homicides;2020;2;;0.6421885786761282;;3114
 p2-homicides;10;departement;Aube (10);homicides;2021;2;;0.6424072283661336;;311329;s1;petit effectif (moins de 20)
 p2-homicides;10;departement;Aube (10);homicides;2022;5;;1.6073242551659401;;311076;s1;petit effectif (moins de 20)
 p2-homicides;10;departement;Aube (10);homicides;2023;3;;0.9663485232583984;;310447;s1;petit effectif (moins de 20)
-p2-homicides;10;departement;Aube (10);homicides;2024;3;;0.9685448904414306;;309743;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;10;departement;Aube (10);homicides;2025;1;;0.32390342495481544;;308734;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;10;departement;Aube (10);homicides;2024;3;;0.9685448904414306;;309743;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;10;departement;Aube (10);homicides;2025;1;;0.32390342495481544;;308734;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;11;departement;Aude (11);homicides;2016;2;;0.5434413423001154;;368025;s1;petit effectif (moins de 20)
 p2-homicides;11;departement;Aude (11);homicides;2017;7;;1.890563387889591;;370260;s1;petit effectif (moins de 20)
 p2-homicides;11;departement;Aude (11);homicides;2018;13;;3.487068341174767;;372806;s1;petit effectif (moins de 20)
@@ -117,8 +117,8 @@ p2-homicides;11;departement;Aude (11);homicides;2020;1;;0.26651244479860986;;375
 p2-homicides;11;departement;Aude (11);homicides;2021;8;;2.1275011435318647;;376028;s1;petit effectif (moins de 20)
 p2-homicides;11;departement;Aude (11);homicides;2022;4;;1.0588369205845838;;377773;s1;petit effectif (moins de 20)
 p2-homicides;11;departement;Aude (11);homicides;2023;5;;1.3170094403236683;;379648;s1;petit effectif (moins de 20)
-p2-homicides;11;departement;Aude (11);homicides;2024;7;;1.8389355190395504;;380655;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;11;departement;Aude (11);homicides;2025;6;;1.573415570520486;;381336;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;11;departement;Aude (11);homicides;2024;7;;1.8389355190395504;;380655;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;11;departement;Aude (11);homicides;2025;6;;1.573415570520486;;381336;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;12;departement;Aveyron (12);homicides;2016;1;;0.3588126172868743;;278697;s1;petit effectif (moins de 20)
 p2-homicides;12;departement;Aveyron (12);homicides;2017;1;;0.3581584922960108;;279206;s1;petit effectif (moins de 20)
 p2-homicides;12;departement;Aveyron (12);homicides;2018;2;;0.7161425696627685;;279274;s1;petit effectif (moins de 20)
@@ -127,8 +127,8 @@ p2-homicides;12;departement;Aveyron (12);homicides;2020;3;;1.0731379268406105;;2
 p2-homicides;12;departement;Aveyron (12);homicides;2021;3;;1.0727733694738761;;279649;s1;petit effectif (moins de 20)
 p2-homicides;12;departement;Aveyron (12);homicides;2022;2;;0.7149598192581577;;279736;s1;petit effectif (moins de 20)
 p2-homicides;12;departement;Aveyron (12);homicides;2023;3;;1.0729268371189769;;279609;s1;petit effectif (moins de 20)
-p2-homicides;12;departement;Aveyron (12);homicides;2024;1;;0.3581867155710929;;279184;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;12;departement;Aveyron (12);homicides;2025;4;;1.4352813689713697;;278691;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;12;departement;Aveyron (12);homicides;2024;1;;0.3581867155710929;;279184;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;12;departement;Aveyron (12);homicides;2025;4;;1.4352813689713697;;278691;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;13;departement;Bouches-du-Rhône (13);homicides;2016;44;;2.178523030701826;;2019717;s1;
 p2-homicides;13;departement;Bouches-du-Rhône (13);homicides;2017;57;;2.8159801438817644;;2024162;s1;
 p2-homicides;13;departement;Bouches-du-Rhône (13);homicides;2018;74;;3.637512983217793;;2034357;s1;
@@ -137,8 +137,8 @@ p2-homicides;13;departement;Bouches-du-Rhône (13);homicides;2020;42;;2.05071115
 p2-homicides;13;departement;Bouches-du-Rhône (13);homicides;2021;60;;2.916950056467291;;2056943;s1;
 p2-homicides;13;departement;Bouches-du-Rhône (13);homicides;2022;82;;3.9617143787524562;;2069811;s1;
 p2-homicides;13;departement;Bouches-du-Rhône (13);homicides;2023;84;;4.023647551466763;;2087658;s1;
-p2-homicides;13;departement;Bouches-du-Rhône (13);homicides;2024;63;;3.0021715707695233;;2098481;s1;population provisoire
-p2-homicides;13;departement;Bouches-du-Rhône (13);homicides;2025;56;;2.6553334506105606;;2108963;s1;population provisoire
+p2-homicides;13;departement;Bouches-du-Rhône (13);homicides;2024;63;;3.0021715707695233;;2098481;s1;population provisoire | donnée révisable
+p2-homicides;13;departement;Bouches-du-Rhône (13);homicides;2025;56;;2.6553334506105606;;2108963;s1;population provisoire | donnée révisable
 p2-homicides;14;departement;Calvados (14);homicides;2016;4;;0.5766355908136185;;693679;s1;petit effectif (moins de 20)
 p2-homicides;14;departement;Calvados (14);homicides;2017;6;;0.8645508226201077;;694002;s1;petit effectif (moins de 20)
 p2-homicides;14;departement;Calvados (14);homicides;2018;2;;0.28816118584091194;;694056;s1;petit effectif (moins de 20)
@@ -147,8 +147,8 @@ p2-homicides;14;departement;Calvados (14);homicides;2020;6;;0.8601570933571502;;
 p2-homicides;14;departement;Calvados (14);homicides;2021;5;;0.7136403794854081;;700633;s1;petit effectif (moins de 20)
 p2-homicides;14;departement;Calvados (14);homicides;2022;4;;0.5676939561882189;;704605;s1;petit effectif (moins de 20)
 p2-homicides;14;departement;Calvados (14);homicides;2023;8;;1.1276483879561514;;709441;s1;petit effectif (moins de 20)
-p2-homicides;14;departement;Calvados (14);homicides;2024;9;;1.2626918063928683;;712763;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;14;departement;Calvados (14);homicides;2025;10;;1.397661153825189;;715481;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;14;departement;Calvados (14);homicides;2024;9;;1.2626918063928683;;712763;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;14;departement;Calvados (14);homicides;2025;10;;1.397661153825189;;715481;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;15;departement;Cantal (15);homicides;2016;2;;1.370153936794799;;145969;s1;petit effectif (moins de 20)
 p2-homicides;15;departement;Cantal (15);homicides;2017;0;;0;;145143;s1;petit effectif (moins de 20)
 p2-homicides;15;departement;Cantal (15);homicides;2018;3;;2.072324111491037;;144765;s1;petit effectif (moins de 20)
@@ -157,8 +157,8 @@ p2-homicides;15;departement;Cantal (15);homicides;2020;0;;0;;144379;s1;petit eff
 p2-homicides;15;departement;Cantal (15);homicides;2021;1;;0.6933562603136744;;144226;s1;petit effectif (moins de 20)
 p2-homicides;15;departement;Cantal (15);homicides;2022;0;;0;;144399;s1;petit effectif (moins de 20)
 p2-homicides;15;departement;Cantal (15);homicides;2023;1;;0.6935005131903798;;144196;s1;petit effectif (moins de 20)
-p2-homicides;15;departement;Cantal (15);homicides;2024;0;;0;;143983;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;15;departement;Cantal (15);homicides;2025;2;;1.390404816362284;;143843;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;15;departement;Cantal (15);homicides;2024;0;;0;;143983;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;15;departement;Cantal (15);homicides;2025;2;;1.390404816362284;;143843;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;16;departement;Charente (16);homicides;2016;5;;1.4152759221937907;;353288;s1;petit effectif (moins de 20)
 p2-homicides;16;departement;Charente (16);homicides;2017;4;;1.1352831821987597;;352335;s1;petit effectif (moins de 20)
 p2-homicides;16;departement;Charente (16);homicides;2018;3;;0.8528105793995078;;351778;s1;petit effectif (moins de 20)
@@ -167,8 +167,8 @@ p2-homicides;16;departement;Charente (16);homicides;2020;5;;1.4215934356501516;;
 p2-homicides;16;departement;Charente (16);homicides;2021;6;;1.7100496769431153;;350867;s1;petit effectif (moins de 20)
 p2-homicides;16;departement;Charente (16);homicides;2022;5;;1.4220584010944162;;351603;s1;petit effectif (moins de 20)
 p2-homicides;16;departement;Charente (16);homicides;2023;2;;0.567081486774242;;352683;s1;petit effectif (moins de 20)
-p2-homicides;16;departement;Charente (16);homicides;2024;5;;1.4175871532581823;;352712;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;16;departement;Charente (16);homicides;2025;6;;1.701273403142252;;352677;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;16;departement;Charente (16);homicides;2024;5;;1.4175871532581823;;352712;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;16;departement;Charente (16);homicides;2025;6;;1.701273403142252;;352677;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;17;departement;Charente-Maritime (17);homicides;2016;8;;1.2457353030484701;;642191;s1;petit effectif (moins de 20)
 p2-homicides;17;departement;Charente-Maritime (17);homicides;2017;6;;0.931238873635541;;644303;s1;petit effectif (moins de 20)
 p2-homicides;17;departement;Charente-Maritime (17);homicides;2018;9;;1.3911817625345477;;646932;s1;petit effectif (moins de 20)
@@ -177,8 +177,8 @@ p2-homicides;17;departement;Charente-Maritime (17);homicides;2020;8;;1.220053407
 p2-homicides;17;departement;Charente-Maritime (17);homicides;2021;3;;0.45358056497995175;;661404;s1;petit effectif (moins de 20)
 p2-homicides;17;departement;Charente-Maritime (17);homicides;2022;6;;0.8979885057471264;;668160;s1;petit effectif (moins de 20)
 p2-homicides;17;departement;Charente-Maritime (17);homicides;2023;3;;0.4462433007724471;;672279;s1;petit effectif (moins de 20)
-p2-homicides;17;departement;Charente-Maritime (17);homicides;2024;3;;0.44309022941735116;;677063;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;17;departement;Charente-Maritime (17);homicides;2025;7;;1.0269244931760868;;681647;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;17;departement;Charente-Maritime (17);homicides;2024;3;;0.44309022941735116;;677063;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;17;departement;Charente-Maritime (17);homicides;2025;7;;1.0269244931760868;;681647;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;18;departement;Cher (18);homicides;2016;4;;1.3024649148513563;;307110;s1;petit effectif (moins de 20)
 p2-homicides;18;departement;Cher (18);homicides;2017;2;;0.6573411863693732;;304256;s1;petit effectif (moins de 20)
 p2-homicides;18;departement;Cher (18);homicides;2018;1;;0.3295892000210937;;303408;s1;petit effectif (moins de 20)
@@ -187,8 +187,8 @@ p2-homicides;18;departement;Cher (18);homicides;2020;3;;0.9968996421130285;;3009
 p2-homicides;18;departement;Cher (18);homicides;2021;3;;1.0014253620987206;;299573;s1;petit effectif (moins de 20)
 p2-homicides;18;departement;Cher (18);homicides;2022;3;;1.0016828271496114;;299496;s1;petit effectif (moins de 20)
 p2-homicides;18;departement;Cher (18);homicides;2023;2;;0.6696578048617157;;298660;s1;petit effectif (moins de 20)
-p2-homicides;18;departement;Cher (18);homicides;2024;2;;0.6725650622627106;;297369;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;18;departement;Cher (18);homicides;2025;4;;1.3500150189170854;;296293;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;18;departement;Cher (18);homicides;2024;2;;0.6725650622627106;;297369;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;18;departement;Cher (18);homicides;2025;4;;1.3500150189170854;;296293;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;19;departement;Corrèze (19);homicides;2016;1;;0.4140186722421181;;241535;s1;petit effectif (moins de 20)
 p2-homicides;19;departement;Corrèze (19);homicides;2017;0;;0;;241464;s1;petit effectif (moins de 20)
 p2-homicides;19;departement;Corrèze (19);homicides;2018;1;;0.415656966618589;;240583;s1;petit effectif (moins de 20)
@@ -197,8 +197,8 @@ p2-homicides;19;departement;Corrèze (19);homicides;2020;3;;1.2542330364981813;;
 p2-homicides;19;departement;Corrèze (19);homicides;2021;1;;0.41704200447069023;;239784;s1;petit effectif (moins de 20)
 p2-homicides;19;departement;Corrèze (19);homicides;2022;2;;0.8329168748958854;;240120;s1;petit effectif (moins de 20)
 p2-homicides;19;departement;Corrèze (19);homicides;2023;5;;2.0761877870329615;;240826;s1;petit effectif (moins de 20)
-p2-homicides;19;departement;Corrèze (19);homicides;2024;2;;0.8297343605444718;;241041;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;19;departement;Corrèze (19);homicides;2025;5;;2.0723327005810823;;241274;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;19;departement;Corrèze (19);homicides;2024;2;;0.8297343605444718;;241041;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;19;departement;Corrèze (19);homicides;2025;5;;2.0723327005810823;;241274;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;21;departement;Côte-d'Or (21);homicides;2016;6;;1.1252538854078953;;533213;s1;petit effectif (moins de 20)
 p2-homicides;21;departement;Côte-d'Or (21);homicides;2017;3;;0.5619882394594423;;533819;s1;petit effectif (moins de 20)
 p2-homicides;21;departement;Côte-d'Or (21);homicides;2018;6;;1.1252391133115787;;533220;s1;petit effectif (moins de 20)
@@ -207,8 +207,8 @@ p2-homicides;21;departement;Côte-d'Or (21);homicides;2020;6;;1.121331843207906;
 p2-homicides;21;departement;Côte-d'Or (21);homicides;2021;2;;0.3734806340954206;;535503;s1;petit effectif (moins de 20)
 p2-homicides;21;departement;Côte-d'Or (21);homicides;2022;3;;0.5580595896029779;;537577;s1;petit effectif (moins de 20)
 p2-homicides;21;departement;Côte-d'Or (21);homicides;2023;5;;0.925754489909276;;540100;s1;petit effectif (moins de 20)
-p2-homicides;21;departement;Côte-d'Or (21);homicides;2024;5;;0.9243118036465949;;540943;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;21;departement;Côte-d'Or (21);homicides;2025;8;;1.476946708070406;;541658;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;21;departement;Côte-d'Or (21);homicides;2024;5;;0.9243118036465949;;540943;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;21;departement;Côte-d'Or (21);homicides;2025;8;;1.476946708070406;;541658;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;22;departement;Côtes-d'Armor (22);homicides;2016;8;;1.335664067130476;;598953;s1;petit effectif (moins de 20)
 p2-homicides;22;departement;Côtes-d'Armor (22);homicides;2017;6;;1.0019805816163283;;598814;s1;petit effectif (moins de 20)
 p2-homicides;22;departement;Côtes-d'Armor (22);homicides;2018;6;;1.0006938143779687;;599584;s1;petit effectif (moins de 20)
@@ -217,8 +217,8 @@ p2-homicides;22;departement;Côtes-d'Armor (22);homicides;2020;5;;0.828308263203
 p2-homicides;22;departement;Côtes-d'Armor (22);homicides;2021;8;;1.3203128481293642;;605917;s1;petit effectif (moins de 20)
 p2-homicides;22;departement;Côtes-d'Armor (22);homicides;2022;8;;1.312340263583542;;609598;s1;petit effectif (moins de 20)
 p2-homicides;22;departement;Côtes-d'Armor (22);homicides;2023;9;;1.470927125367119;;611859;s1;petit effectif (moins de 20)
-p2-homicides;22;departement;Côtes-d'Armor (22);homicides;2024;4;;0.6518108119118426;;613675;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;22;departement;Côtes-d'Armor (22);homicides;2025;1;;0.1624589791077753;;615540;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;22;departement;Côtes-d'Armor (22);homicides;2024;4;;0.6518108119118426;;613675;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;22;departement;Côtes-d'Armor (22);homicides;2025;1;;0.1624589791077753;;615540;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;23;departement;Creuse (23);homicides;2016;3;;2.5104182356780638;;119502;s1;petit effectif (moins de 20)
 p2-homicides;23;departement;Creuse (23);homicides;2017;2;;1.6858005023685498;;118638;s1;petit effectif (moins de 20)
 p2-homicides;23;departement;Creuse (23);homicides;2018;1;;0.8510421010527391;;117503;s1;petit effectif (moins de 20)
@@ -227,8 +227,8 @@ p2-homicides;23;departement;Creuse (23);homicides;2020;0;;0;;115995;s1;petit eff
 p2-homicides;23;departement;Creuse (23);homicides;2021;3;;2.5928678847383795;;115702;s1;petit effectif (moins de 20)
 p2-homicides;23;departement;Creuse (23);homicides;2022;0;;0;;115529;s1;petit effectif (moins de 20)
 p2-homicides;23;departement;Creuse (23);homicides;2023;1;;0.865598518095337;;115527;s1;petit effectif (moins de 20)
-p2-homicides;23;departement;Creuse (23);homicides;2024;0;;0;;115406;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;23;departement;Creuse (23);homicides;2025;1;;0.8683872312341518;;115156;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;23;departement;Creuse (23);homicides;2024;0;;0;;115406;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;23;departement;Creuse (23);homicides;2025;1;;0.8683872312341518;;115156;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;24;departement;Dordogne (24);homicides;2016;2;;0.4821728637933985;;414789;s1;petit effectif (moins de 20)
 p2-homicides;24;departement;Dordogne (24);homicides;2017;4;;0.9671039588400555;;413606;s1;petit effectif (moins de 20)
 p2-homicides;24;departement;Dordogne (24);homicides;2018;7;;1.6932015538752545;;413418;s1;petit effectif (moins de 20)
@@ -237,8 +237,8 @@ p2-homicides;24;departement;Dordogne (24);homicides;2020;4;;0.9689758167860526;;
 p2-homicides;24;departement;Dordogne (24);homicides;2021;1;;0.24170352645445095;;413730;s1;petit effectif (moins de 20)
 p2-homicides;24;departement;Dordogne (24);homicides;2022;7;;1.6813787305590584;;416325;s1;petit effectif (moins de 20)
 p2-homicides;24;departement;Dordogne (24);homicides;2023;4;;0.9578222952295661;;417614;s1;petit effectif (moins de 20)
-p2-homicides;24;departement;Dordogne (24);homicides;2024;7;;1.670955452327641;;418922;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;24;departement;Dordogne (24);homicides;2025;4;;0.9523628121369117;;420008;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;24;departement;Dordogne (24);homicides;2024;7;;1.670955452327641;;418922;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;24;departement;Dordogne (24);homicides;2025;4;;0.9523628121369117;;420008;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;25;departement;Doubs (25);homicides;2016;3;;0.5570523759212254;;538549;s1;petit effectif (moins de 20)
 p2-homicides;25;departement;Doubs (25);homicides;2017;12;;2.226068373690098;;539067;s1;petit effectif (moins de 20)
 p2-homicides;25;departement;Doubs (25);homicides;2018;6;;1.1081273755480614;;541454;s1;petit effectif (moins de 20)
@@ -247,8 +247,8 @@ p2-homicides;25;departement;Doubs (25);homicides;2020;4;;0.7336636042325053;;545
 p2-homicides;25;departement;Doubs (25);homicides;2021;8;;1.4622662201880474;;547096;s1;petit effectif (moins de 20)
 p2-homicides;25;departement;Doubs (25);homicides;2022;12;;2.1871388942554795;;548662;s1;petit effectif (moins de 20)
 p2-homicides;25;departement;Doubs (25);homicides;2023;8;;1.462087165981618;;547163;s1;petit effectif (moins de 20)
-p2-homicides;25;departement;Doubs (25);homicides;2024;12;;2.1936880283132;;547024;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;25;departement;Doubs (25);homicides;2025;8;;1.4632531409643204;;546727;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;25;departement;Doubs (25);homicides;2024;12;;2.1936880283132;;547024;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;25;departement;Doubs (25);homicides;2025;8;;1.4632531409643204;;546727;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;26;departement;Drôme (26);homicides;2016;6;;1.1810884123415866;;508006;s1;petit effectif (moins de 20)
 p2-homicides;26;departement;Drôme (26);homicides;2017;7;;1.368382161770139;;511553;s1;petit effectif (moins de 20)
 p2-homicides;26;departement;Drôme (26);homicides;2018;17;;3.3026895549528685;;514732;s1;petit effectif (moins de 20)
@@ -257,8 +257,8 @@ p2-homicides;26;departement;Drôme (26);homicides;2020;8;;1.5452696398942263;;51
 p2-homicides;26;departement;Drôme (26);homicides;2021;8;;1.5400667618941282;;519458;s1;petit effectif (moins de 20)
 p2-homicides;26;departement;Drôme (26);homicides;2022;7;;1.3424569263106214;;521432;s1;petit effectif (moins de 20)
 p2-homicides;26;departement;Drôme (26);homicides;2023;10;;1.9076433546289921;;524207;s1;petit effectif (moins de 20)
-p2-homicides;26;departement;Drôme (26);homicides;2024;10;;1.902164092087568;;525717;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;26;departement;Drôme (26);homicides;2025;4;;0.758788669767583;;527156;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;26;departement;Drôme (26);homicides;2024;10;;1.902164092087568;;525717;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;26;departement;Drôme (26);homicides;2025;4;;0.758788669767583;;527156;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;27;departement;Eure (27);homicides;2016;5;;0.8294281093186248;;602825;s1;petit effectif (moins de 20)
 p2-homicides;27;departement;Eure (27);homicides;2017;5;;0.830781449647167;;601843;s1;petit effectif (moins de 20)
 p2-homicides;27;departement;Eure (27);homicides;2018;3;;0.5000316686723493;;599962;s1;petit effectif (moins de 20)
@@ -267,8 +267,8 @@ p2-homicides;27;departement;Eure (27);homicides;2020;10;;1.6675893994677056;;599
 p2-homicides;27;departement;Eure (27);homicides;2021;8;;1.3357064384389599;;598934;s1;petit effectif (moins de 20)
 p2-homicides;27;departement;Eure (27);homicides;2022;8;;1.3304396271442944;;601305;s1;petit effectif (moins de 20)
 p2-homicides;27;departement;Eure (27);homicides;2023;8;;1.3273293801039963;;602714;s1;petit effectif (moins de 20)
-p2-homicides;27;departement;Eure (27);homicides;2024;8;;1.3261917905412686;;603231;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;27;departement;Eure (27);homicides;2025;9;;1.4915058740473006;;603417;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;27;departement;Eure (27);homicides;2024;8;;1.3261917905412686;;603231;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;27;departement;Eure (27);homicides;2025;9;;1.4915058740473006;;603417;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;28;departement;Eure-et-Loir (28);homicides;2016;6;;1.382714683738584;;433929;s1;petit effectif (moins de 20)
 p2-homicides;28;departement;Eure-et-Loir (28);homicides;2017;7;;1.6157587256741754;;433233;s1;petit effectif (moins de 20)
 p2-homicides;28;departement;Eure-et-Loir (28);homicides;2018;3;;0.6944492670087986;;431997;s1;petit effectif (moins de 20)
@@ -277,8 +277,8 @@ p2-homicides;28;departement;Eure-et-Loir (28);homicides;2020;5;;1.15890163938225
 p2-homicides;28;departement;Eure-et-Loir (28);homicides;2021;3;;0.6956086227644878;;431277;s1;petit effectif (moins de 20)
 p2-homicides;28;departement;Eure-et-Loir (28);homicides;2022;6;;1.3858413211687262;;432950;s1;petit effectif (moins de 20)
 p2-homicides;28;departement;Eure-et-Loir (28);homicides;2023;10;;2.308780986726818;;433129;s1;petit effectif (moins de 20)
-p2-homicides;28;departement;Eure-et-Loir (28);homicides;2024;4;;0.923216115660515;;433268;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;28;departement;Eure-et-Loir (28);homicides;2025;1;;0.2308807639382717;;433124;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;28;departement;Eure-et-Loir (28);homicides;2024;4;;0.923216115660515;;433268;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;28;departement;Eure-et-Loir (28);homicides;2025;1;;0.2308807639382717;;433124;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;29;departement;Finistère (29);homicides;2016;5;;0.5505098271509244;;908249;s1;petit effectif (moins de 20)
 p2-homicides;29;departement;Finistère (29);homicides;2017;8;;0.880060900214295;;909028;s1;petit effectif (moins de 20)
 p2-homicides;29;departement;Finistère (29);homicides;2018;10;;1.0968099283234711;;911735;s1;petit effectif (moins de 20)
@@ -287,8 +287,8 @@ p2-homicides;29;departement;Finistère (29);homicides;2020;6;;0.6541798274927795
 p2-homicides;29;departement;Finistère (29);homicides;2021;11;;1.1935271766138116;;921638;s1;petit effectif (moins de 20)
 p2-homicides;29;departement;Finistère (29);homicides;2022;16;;1.7243014423781566;;927912;s1;petit effectif (moins de 20)
 p2-homicides;29;departement;Finistère (29);homicides;2023;10;;1.0712889212656207;;933455;s1;petit effectif (moins de 20)
-p2-homicides;29;departement;Finistère (29);homicides;2024;6;;0.6400675911376241;;937401;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;29;departement;Finistère (29);homicides;2025;13;;1.3813827854202485;;941086;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;29;departement;Finistère (29);homicides;2024;6;;0.6400675911376241;;937401;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;29;departement;Finistère (29);homicides;2025;13;;1.3813827854202485;;941086;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;30;departement;Gard (30);homicides;2016;10;;1.3476979970512368;;742006;s1;petit effectif (moins de 20)
 p2-homicides;30;departement;Gard (30);homicides;2017;11;;1.4781409823993723;;744178;s1;petit effectif (moins de 20)
 p2-homicides;30;departement;Gard (30);homicides;2018;12;;1.6097486377502153;;745458;s1;petit effectif (moins de 20)
@@ -297,8 +297,8 @@ p2-homicides;30;departement;Gard (30);homicides;2020;6;;0.7984488799758336;;7514
 p2-homicides;30;departement;Gard (30);homicides;2021;13;;1.71834251324776;;756543;s1;petit effectif (moins de 20)
 p2-homicides;30;departement;Gard (30);homicides;2022;9;;1.1779950524207798;;764010;s1;petit effectif (moins de 20)
 p2-homicides;30;departement;Gard (30);homicides;2023;15;;1.9456767063584717;;770940;s1;petit effectif (moins de 20)
-p2-homicides;30;departement;Gard (30);homicides;2024;7;;0.901746941467606;;776271;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;30;departement;Gard (30);homicides;2025;21;;2.687353315298207;;781438;s1;population provisoire
+p2-homicides;30;departement;Gard (30);homicides;2024;7;;0.901746941467606;;776271;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;30;departement;Gard (30);homicides;2025;21;;2.687353315298207;;781438;s1;population provisoire | donnée révisable
 p2-homicides;31;departement;Haute-Garonne (31);homicides;2016;16;;1.1867825065291582;;1348183;s1;petit effectif (moins de 20)
 p2-homicides;31;departement;Haute-Garonne (31);homicides;2017;12;;0.8806227764274895;;1362672;s1;petit effectif (moins de 20)
 p2-homicides;31;departement;Haute-Garonne (31);homicides;2018;13;;0.9415704816205442;;1380672;s1;petit effectif (moins de 20)
@@ -307,8 +307,8 @@ p2-homicides;31;departement;Haute-Garonne (31);homicides;2020;13;;0.918236674796
 p2-homicides;31;departement;Haute-Garonne (31);homicides;2021;13;;0.9063231376628157;;1434367;s1;petit effectif (moins de 20)
 p2-homicides;31;departement;Haute-Garonne (31);homicides;2022;11;;0.7553591011501372;;1456261;s1;petit effectif (moins de 20)
 p2-homicides;31;departement;Haute-Garonne (31);homicides;2023;18;;1.2232681920367958;;1471468;s1;petit effectif (moins de 20)
-p2-homicides;31;departement;Haute-Garonne (31);homicides;2024;15;;1.0085742256839478;;1487248;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;31;departement;Haute-Garonne (31);homicides;2025;18;;1.19741358665283;;1503240;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;31;departement;Haute-Garonne (31);homicides;2024;15;;1.0085742256839478;;1487248;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;31;departement;Haute-Garonne (31);homicides;2025;18;;1.19741358665283;;1503240;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;32;departement;Gers (32);homicides;2016;2;;1.0489657198002769;;190664;s1;petit effectif (moins de 20)
 p2-homicides;32;departement;Gers (32);homicides;2017;1;;0.5233108832964399;;191091;s1;petit effectif (moins de 20)
 p2-homicides;32;departement;Gers (32);homicides;2018;3;;1.568356832546541;;191283;s1;petit effectif (moins de 20)
@@ -317,8 +317,8 @@ p2-homicides;32;departement;Gers (32);homicides;2020;1;;0.5213247905577654;;1918
 p2-homicides;32;departement;Gers (32);homicides;2021;3;;1.5589517608360137;;192437;s1;petit effectif (moins de 20)
 p2-homicides;32;departement;Gers (32);homicides;2022;1;;0.5190787390539271;;192649;s1;petit effectif (moins de 20)
 p2-homicides;32;departement;Gers (32);homicides;2023;2;;1.0381790339744088;;192645;s1;petit effectif (moins de 20)
-p2-homicides;32;departement;Gers (32);homicides;2024;1;;0.5193591108572022;;192545;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;32;departement;Gers (32);homicides;2025;2;;1.0392741709190303;;192442;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;32;departement;Gers (32);homicides;2024;1;;0.5193591108572022;;192545;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;32;departement;Gers (32);homicides;2025;2;;1.0392741709190303;;192442;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;33;departement;Gironde (33);homicides;2016;12;;0.7659514169782068;;1566679;s1;petit effectif (moins de 20)
 p2-homicides;33;departement;Gironde (33);homicides;2017;18;;1.1368057274798786;;1583384;s1;petit effectif (moins de 20)
 p2-homicides;33;departement;Gironde (33);homicides;2018;21;;1.3109882666550134;;1601845;s1;
@@ -327,8 +327,8 @@ p2-homicides;33;departement;Gironde (33);homicides;2020;13;;0.7944311597900501;;
 p2-homicides;33;departement;Gironde (33);homicides;2021;17;;1.0272089524281407;;1654970;s1;petit effectif (moins de 20)
 p2-homicides;33;departement;Gironde (33);homicides;2022;17;;1.0149374917909468;;1674980;s1;petit effectif (moins de 20)
 p2-homicides;33;departement;Gironde (33);homicides;2023;14;;0.828160779133661;;1690493;s1;petit effectif (moins de 20)
-p2-homicides;33;departement;Gironde (33);homicides;2024;13;;0.7620829720766937;;1705851;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;33;departement;Gironde (33);homicides;2025;22;;1.2786519753429402;;1720562;s1;population provisoire
+p2-homicides;33;departement;Gironde (33);homicides;2024;13;;0.7620829720766937;;1705851;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;33;departement;Gironde (33);homicides;2025;22;;1.2786519753429402;;1720562;s1;population provisoire | donnée révisable
 p2-homicides;34;departement;Hérault (34);homicides;2016;18;;1.5894306394544366;;1132481;s1;petit effectif (moins de 20)
 p2-homicides;34;departement;Hérault (34);homicides;2017;15;;1.3101672472163313;;1144892;s1;petit effectif (moins de 20)
 p2-homicides;34;departement;Hérault (34);homicides;2018;15;;1.293973533927986;;1159220;s1;petit effectif (moins de 20)
@@ -337,8 +337,8 @@ p2-homicides;34;departement;Hérault (34);homicides;2020;15;;1.261592988234384;;
 p2-homicides;34;departement;Hérault (34);homicides;2021;17;;1.414447163326214;;1201883;s1;petit effectif (moins de 20)
 p2-homicides;34;departement;Hérault (34);homicides;2022;22;;1.8072323796896652;;1217331;s1;
 p2-homicides;34;departement;Hérault (34);homicides;2023;20;;1.6256343021842834;;1230289;s1;
-p2-homicides;34;departement;Hérault (34);homicides;2024;18;;1.4493348760697904;;1241949;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;34;departement;Hérault (34);homicides;2025;18;;1.4364513904849459;;1253088;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;34;departement;Hérault (34);homicides;2024;18;;1.4493348760697904;;1241949;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;34;departement;Hérault (34);homicides;2025;18;;1.4364513904849459;;1253088;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;35;departement;Ille-et-Vilaine (35);homicides;2016;5;;0.4753850381116185;;1051779;s1;petit effectif (moins de 20)
 p2-homicides;35;departement;Ille-et-Vilaine (35);homicides;2017;5;;0.47160957518352686;;1060199;s1;petit effectif (moins de 20)
 p2-homicides;35;departement;Ille-et-Vilaine (35);homicides;2018;5;;0.46762711040114924;;1069228;s1;petit effectif (moins de 20)
@@ -347,8 +347,8 @@ p2-homicides;35;departement;Ille-et-Vilaine (35);homicides;2020;5;;0.45919796483
 p2-homicides;35;departement;Ille-et-Vilaine (35);homicides;2021;10;;0.910477317733822;;1098325;s1;petit effectif (moins de 20)
 p2-homicides;35;departement;Ille-et-Vilaine (35);homicides;2022;20;;1.8030493170049187;;1109232;s1;
 p2-homicides;35;departement;Ille-et-Vilaine (35);homicides;2023;9;;0.803093874535321;;1120666;s1;petit effectif (moins de 20)
-p2-homicides;35;departement;Ille-et-Vilaine (35);homicides;2024;10;;0.8850544396985858;;1129874;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;35;departement;Ille-et-Vilaine (35);homicides;2025;20;;1.756128228971023;;1138869;s1;population provisoire
+p2-homicides;35;departement;Ille-et-Vilaine (35);homicides;2024;10;;0.8850544396985858;;1129874;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;35;departement;Ille-et-Vilaine (35);homicides;2025;20;;1.756128228971023;;1138869;s1;population provisoire | donnée révisable
 p2-homicides;36;departement;Indre (36);homicides;2016;0;;0;;223505;s1;petit effectif (moins de 20)
 p2-homicides;36;departement;Indre (36);homicides;2017;1;;0.44998020087116164;;222232;s1;petit effectif (moins de 20)
 p2-homicides;36;departement;Indre (36);homicides;2018;1;;0.4533194315374328;;220595;s1;petit effectif (moins de 20)
@@ -357,8 +357,8 @@ p2-homicides;36;departement;Indre (36);homicides;2020;4;;1.8289309441398764;;218
 p2-homicides;36;departement;Indre (36);homicides;2021;2;;0.9206916235476089;;217228;s1;petit effectif (moins de 20)
 p2-homicides;36;departement;Indre (36);homicides;2022;2;;0.9224709306347985;;216809;s1;petit effectif (moins de 20)
 p2-homicides;36;departement;Indre (36);homicides;2023;2;;0.925630238488631;;216069;s1;petit effectif (moins de 20)
-p2-homicides;36;departement;Indre (36);homicides;2024;6;;2.7906976744186047;;215000;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;36;departement;Indre (36);homicides;2025;4;;1.8703650017300877;;213862;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;36;departement;Indre (36);homicides;2024;6;;2.7906976744186047;;215000;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;36;departement;Indre (36);homicides;2025;4;;1.8703650017300877;;213862;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;37;departement;Indre-et-Loire (37);homicides;2016;5;;0.824779000466825;;606223;s1;petit effectif (moins de 20)
 p2-homicides;37;departement;Indre-et-Loire (37);homicides;2017;7;;1.1541422991503865;;606511;s1;petit effectif (moins de 20)
 p2-homicides;37;departement;Indre-et-Loire (37);homicides;2018;5;;0.8226931683559299;;607760;s1;petit effectif (moins de 20)
@@ -367,8 +367,8 @@ p2-homicides;37;departement;Indre-et-Loire (37);homicides;2020;6;;0.980201562114
 p2-homicides;37;departement;Indre-et-Loire (37);homicides;2021;4;;0.6534239414532148;;612160;s1;petit effectif (moins de 20)
 p2-homicides;37;departement;Indre-et-Loire (37);homicides;2022;6;;0.9735107718966911;;616326;s1;petit effectif (moins de 20)
 p2-homicides;37;departement;Indre-et-Loire (37);homicides;2023;8;;1.2916517319435161;;619362;s1;petit effectif (moins de 20)
-p2-homicides;37;departement;Indre-et-Loire (37);homicides;2024;3;;0.48300234256136143;;621115;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;37;departement;Indre-et-Loire (37);homicides;2025;10;;1.6059252216979767;;622694;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;37;departement;Indre-et-Loire (37);homicides;2024;3;;0.48300234256136143;;621115;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;37;departement;Indre-et-Loire (37);homicides;2025;10;;1.6059252216979767;;622694;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;38;departement;Isère (38);homicides;2016;8;;0.6385125212305414;;1252912;s1;petit effectif (moins de 20)
 p2-homicides;38;departement;Isère (38);homicides;2017;16;;1.27113055940867;;1258722;s1;petit effectif (moins de 20)
 p2-homicides;38;departement;Isère (38);homicides;2018;8;;0.6331302831754333;;1263563;s1;petit effectif (moins de 20)
@@ -377,8 +377,8 @@ p2-homicides;38;departement;Isère (38);homicides;2020;13;;1.0176021692147164;;1
 p2-homicides;38;departement;Isère (38);homicides;2021;10;;0.778241609777205;;1284948;s1;petit effectif (moins de 20)
 p2-homicides;38;departement;Isère (38);homicides;2022;13;;1.0066750298130682;;1291380;s1;petit effectif (moins de 20)
 p2-homicides;38;departement;Isère (38);homicides;2023;15;;1.1547433005642846;;1298990;s1;petit effectif (moins de 20)
-p2-homicides;38;departement;Isère (38);homicides;2024;20;;1.532631643479227;;1304945;s1;population provisoire
-p2-homicides;38;departement;Isère (38);homicides;2025;15;;1.144472047414714;;1310648;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;38;departement;Isère (38);homicides;2024;20;;1.532631643479227;;1304945;s1;population provisoire | donnée révisable
+p2-homicides;38;departement;Isère (38);homicides;2025;15;;1.144472047414714;;1310648;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;39;departement;Jura (39);homicides;2016;2;;0.767704218918535;;260517;s1;petit effectif (moins de 20)
 p2-homicides;39;departement;Jura (39);homicides;2017;0;;0;;260188;s1;petit effectif (moins de 20)
 p2-homicides;39;departement;Jura (39);homicides;2018;3;;1.1549744750641011;;259746;s1;petit effectif (moins de 20)
@@ -387,8 +387,8 @@ p2-homicides;39;departement;Jura (39);homicides;2020;0;;0;;258798;s1;petit effec
 p2-homicides;39;departement;Jura (39);homicides;2021;0;;0;;258555;s1;petit effectif (moins de 20)
 p2-homicides;39;departement;Jura (39);homicides;2022;2;;0.7739788316789535;;258405;s1;petit effectif (moins de 20)
 p2-homicides;39;departement;Jura (39);homicides;2023;1;;0.3876374659363577;;257973;s1;petit effectif (moins de 20)
-p2-homicides;39;departement;Jura (39);homicides;2024;3;;1.164650527198472;;257588;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;39;departement;Jura (39);homicides;2025;2;;0.7785069793150696;;256902;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;39;departement;Jura (39);homicides;2024;3;;1.164650527198472;;257588;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;39;departement;Jura (39);homicides;2025;2;;0.7785069793150696;;256902;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;40;departement;Landes (40);homicides;2016;5;;1.2345374188291647;;405010;s1;petit effectif (moins de 20)
 p2-homicides;40;departement;Landes (40);homicides;2017;2;;0.4908650023070655;;407444;s1;petit effectif (moins de 20)
 p2-homicides;40;departement;Landes (40);homicides;2018;0;;0;;410355;s1;petit effectif (moins de 20)
@@ -397,8 +397,8 @@ p2-homicides;40;departement;Landes (40);homicides;2020;7;;1.674152520077872;;418
 p2-homicides;40;departement;Landes (40);homicides;2021;3;;0.7092600998638221;;422976;s1;petit effectif (moins de 20)
 p2-homicides;40;departement;Landes (40);homicides;2022;5;;1.1670599658751666;;428427;s1;petit effectif (moins de 20)
 p2-homicides;40;departement;Landes (40);homicides;2023;2;;0.4612865281269461;;433570;s1;petit effectif (moins de 20)
-p2-homicides;40;departement;Landes (40);homicides;2024;1;;0.22833396125172678;;437955;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;40;departement;Landes (40);homicides;2025;4;;0.9047051452843374;;442133;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;40;departement;Landes (40);homicides;2024;1;;0.22833396125172678;;437955;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;40;departement;Landes (40);homicides;2025;4;;0.9047051452843374;;442133;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;41;departement;Loir-et-Cher (41);homicides;2016;6;;1.8030525679976201;;332769;s1;petit effectif (moins de 20)
 p2-homicides;41;departement;Loir-et-Cher (41);homicides;2017;3;;0.9038458641519665;;331915;s1;petit effectif (moins de 20)
 p2-homicides;41;departement;Loir-et-Cher (41);homicides;2018;4;;1.2112109687265329;;330248;s1;petit effectif (moins de 20)
@@ -407,8 +407,8 @@ p2-homicides;41;departement;Loir-et-Cher (41);homicides;2020;0;;0;;329357;s1;pet
 p2-homicides;41;departement;Loir-et-Cher (41);homicides;2021;2;;0.608820592747729;;328504;s1;petit effectif (moins de 20)
 p2-homicides;41;departement;Loir-et-Cher (41);homicides;2022;5;;1.519973978045496;;328953;s1;petit effectif (moins de 20)
 p2-homicides;41;departement;Loir-et-Cher (41);homicides;2023;2;;0.6087483221374371;;328543;s1;petit effectif (moins de 20)
-p2-homicides;41;departement;Loir-et-Cher (41);homicides;2024;3;;0.9144640783268966;;328061;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;41;departement;Loir-et-Cher (41);homicides;2025;4;;1.221735903458429;;327403;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;41;departement;Loir-et-Cher (41);homicides;2024;3;;0.9144640783268966;;328061;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;41;departement;Loir-et-Cher (41);homicides;2025;4;;1.221735903458429;;327403;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;42;departement;Loire (42);homicides;2016;15;;1.968511687053886;;761997;s1;petit effectif (moins de 20)
 p2-homicides;42;departement;Loire (42);homicides;2017;4;;0.5242869369977495;;762941;s1;petit effectif (moins de 20)
 p2-homicides;42;departement;Loire (42);homicides;2018;2;;0.261971783019251;;763441;s1;petit effectif (moins de 20)
@@ -417,8 +417,8 @@ p2-homicides;42;departement;Loire (42);homicides;2020;13;;1.6915894174166046;;76
 p2-homicides;42;departement;Loire (42);homicides;2021;9;;1.1703069715186294;;769029;s1;petit effectif (moins de 20)
 p2-homicides;42;departement;Loire (42);homicides;2022;7;;0.9066875981975051;;772041;s1;petit effectif (moins de 20)
 p2-homicides;42;departement;Loire (42);homicides;2023;4;;0.5167070774660169;;774133;s1;petit effectif (moins de 20)
-p2-homicides;42;departement;Loire (42);homicides;2024;8;;1.03175616506551;;775377;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;42;departement;Loire (42);homicides;2025;7;;0.9016795714188185;;776329;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;42;departement;Loire (42);homicides;2024;8;;1.03175616506551;;775377;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;42;departement;Loire (42);homicides;2025;7;;0.9016795714188185;;776329;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;43;departement;Haute-Loire (43);homicides;2016;0;;0;;227339;s1;petit effectif (moins de 20)
 p2-homicides;43;departement;Haute-Loire (43);homicides;2017;2;;0.879960225797794;;227283;s1;petit effectif (moins de 20)
 p2-homicides;43;departement;Haute-Loire (43);homicides;2018;5;;2.197299957811841;;227552;s1;petit effectif (moins de 20)
@@ -427,8 +427,8 @@ p2-homicides;43;departement;Haute-Loire (43);homicides;2020;1;;0.439581694059932
 p2-homicides;43;departement;Haute-Loire (43);homicides;2021;3;;1.3199345312472501;;227284;s1;petit effectif (moins de 20)
 p2-homicides;43;departement;Haute-Loire (43);homicides;2022;0;;0;;228161;s1;petit effectif (moins de 20)
 p2-homicides;43;departement;Haute-Loire (43);homicides;2023;1;;0.43734201019881563;;228654;s1;petit effectif (moins de 20)
-p2-homicides;43;departement;Haute-Loire (43);homicides;2024;1;;0.4369674459252786;;228850;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;43;departement;Haute-Loire (43);homicides;2025;0;;0;;229071;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;43;departement;Haute-Loire (43);homicides;2024;1;;0.4369674459252786;;228850;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;43;departement;Haute-Loire (43);homicides;2025;0;;0;;229071;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;44;departement;Loire-Atlantique (44);homicides;2016;12;;0.8690286866369458;;1380852;s1;petit effectif (moins de 20)
 p2-homicides;44;departement;Loire-Atlantique (44);homicides;2017;10;;0.7168926431760064;;1394909;s1;petit effectif (moins de 20)
 p2-homicides;44;departement;Loire-Atlantique (44);homicides;2018;20;;1.4159271986871522;;1412502;s1;
@@ -437,8 +437,8 @@ p2-homicides;44;departement;Loire-Atlantique (44);homicides;2020;10;;0.691959636
 p2-homicides;44;departement;Loire-Atlantique (44);homicides;2021;9;;0.6173660967234323;;1457806;s1;petit effectif (moins de 20)
 p2-homicides;44;departement;Loire-Atlantique (44);homicides;2022;23;;1.5612738908846042;;1473156;s1;
 p2-homicides;44;departement;Loire-Atlantique (44);homicides;2023;12;;0.8066847274413977;;1487570;s1;petit effectif (moins de 20)
-p2-homicides;44;departement;Loire-Atlantique (44);homicides;2024;15;;1.0004448644830735;;1499333;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;44;departement;Loire-Atlantique (44);homicides;2025;10;;0.6619890520250576;;1510599;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;44;departement;Loire-Atlantique (44);homicides;2024;15;;1.0004448644830735;;1499333;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;44;departement;Loire-Atlantique (44);homicides;2025;10;;0.6619890520250576;;1510599;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;45;departement;Loiret (45);homicides;2016;7;;1.0380674150638411;;674330;s1;petit effectif (moins de 20)
 p2-homicides;45;departement;Loiret (45);homicides;2017;5;;0.7373489356368115;;678105;s1;petit effectif (moins de 20)
 p2-homicides;45;departement;Loiret (45);homicides;2018;6;;0.8838541935198757;;678845;s1;petit effectif (moins de 20)
@@ -447,8 +447,8 @@ p2-homicides;45;departement;Loiret (45);homicides;2020;7;;1.025935653315824;;682
 p2-homicides;45;departement;Loiret (45);homicides;2021;7;;1.0225531398954952;;684561;s1;petit effectif (moins de 20)
 p2-homicides;45;departement;Loiret (45);homicides;2022;9;;1.309923544129141;;687063;s1;petit effectif (moins de 20)
 p2-homicides;45;departement;Loiret (45);homicides;2023;5;;0.7233084708101634;;691268;s1;petit effectif (moins de 20)
-p2-homicides;45;departement;Loiret (45);homicides;2024;6;;0.8655598080188345;;693193;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;45;departement;Loiret (45);homicides;2025;6;;0.8633963132977422;;694930;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;45;departement;Loiret (45);homicides;2024;6;;0.8655598080188345;;693193;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;45;departement;Loiret (45);homicides;2025;6;;0.8633963132977422;;694930;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;46;departement;Lot (46);homicides;2016;1;;0.5768775923436806;;173347;s1;petit effectif (moins de 20)
 p2-homicides;46;departement;Lot (46);homicides;2017;2;;1.1505626251236856;;173828;s1;petit effectif (moins de 20)
 p2-homicides;46;departement;Lot (46);homicides;2018;0;;0;;173929;s1;petit effectif (moins de 20)
@@ -457,8 +457,8 @@ p2-homicides;46;departement;Lot (46);homicides;2020;0;;0;;174670;s1;petit effect
 p2-homicides;46;departement;Lot (46);homicides;2021;1;;0.5716180219729968;;174942;s1;petit effectif (moins de 20)
 p2-homicides;46;departement;Lot (46);homicides;2022;2;;1.1388224575788635;;175620;s1;petit effectif (moins de 20)
 p2-homicides;46;departement;Lot (46);homicides;2023;1;;0.5666589223280615;;176473;s1;petit effectif (moins de 20)
-p2-homicides;46;departement;Lot (46);homicides;2024;3;;1.6971205521298862;;176770;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;46;departement;Lot (46);homicides;2025;2;;1.129509566946032;;177068;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;46;departement;Lot (46);homicides;2024;3;;1.6971205521298862;;176770;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;46;departement;Lot (46);homicides;2025;2;;1.129509566946032;;177068;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;47;departement;Lot-et-Garonne (47);homicides;2016;4;;1.201803907665406;;332833;s1;petit effectif (moins de 20)
 p2-homicides;47;departement;Lot-et-Garonne (47);homicides;2017;11;;3.304871380414731;;332842;s1;petit effectif (moins de 20)
 p2-homicides;47;departement;Lot-et-Garonne (47);homicides;2018;3;;0.9036961171190168;;331970;s1;petit effectif (moins de 20)
@@ -467,8 +467,8 @@ p2-homicides;47;departement;Lot-et-Garonne (47);homicides;2020;7;;2.115800800377
 p2-homicides;47;departement;Lot-et-Garonne (47);homicides;2021;5;;1.5095296607483042;;331229;s1;petit effectif (moins de 20)
 p2-homicides;47;departement;Lot-et-Garonne (47);homicides;2022;5;;1.5049996087001019;;332226;s1;petit effectif (moins de 20)
 p2-homicides;47;departement;Lot-et-Garonne (47);homicides;2023;5;;1.4987919736692226;;333602;s1;petit effectif (moins de 20)
-p2-homicides;47;departement;Lot-et-Garonne (47);homicides;2024;5;;1.4950320086353048;;334441;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;47;departement;Lot-et-Garonne (47);homicides;2025;3;;0.895535754264989;;334995;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;47;departement;Lot-et-Garonne (47);homicides;2024;5;;1.4950320086353048;;334441;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;47;departement;Lot-et-Garonne (47);homicides;2025;3;;0.895535754264989;;334995;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;48;departement;Lozère (48);homicides;2016;0;;0;;76422;s1;petit effectif (moins de 20)
 p2-homicides;48;departement;Lozère (48);homicides;2017;1;;1.3054659860837325;;76601;s1;petit effectif (moins de 20)
 p2-homicides;48;departement;Lozère (48);homicides;2018;0;;0;;76520;s1;petit effectif (moins de 20)
@@ -477,8 +477,8 @@ p2-homicides;48;departement;Lozère (48);homicides;2020;0;;0;;76633;s1;petit eff
 p2-homicides;48;departement;Lozère (48);homicides;2021;0;;0;;76519;s1;petit effectif (moins de 20)
 p2-homicides;48;departement;Lozère (48);homicides;2022;0;;0;;76503;s1;petit effectif (moins de 20)
 p2-homicides;48;departement;Lozère (48);homicides;2023;0;;0;;76486;s1;petit effectif (moins de 20)
-p2-homicides;48;departement;Lozère (48);homicides;2024;1;;1.3076510663894445;;76473;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;48;departement;Lozère (48);homicides;2025;0;;0;;76409;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;48;departement;Lozère (48);homicides;2024;1;;1.3076510663894445;;76473;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;48;departement;Lozère (48);homicides;2025;0;;0;;76409;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;49;departement;Maine-et-Loire (49);homicides;2016;5;;0.6165729886772536;;810934;s1;petit effectif (moins de 20)
 p2-homicides;49;departement;Maine-et-Loire (49);homicides;2017;16;;1.9668270040430587;;813493;s1;petit effectif (moins de 20)
 p2-homicides;49;departement;Maine-et-Loire (49);homicides;2018;6;;0.7353995609664621;;815883;s1;petit effectif (moins de 20)
@@ -487,8 +487,8 @@ p2-homicides;49;departement;Maine-et-Loire (49);homicides;2020;6;;0.731071641365
 p2-homicides;49;departement;Maine-et-Loire (49);homicides;2021;7;;0.8487492467350435;;824743;s1;petit effectif (moins de 20)
 p2-homicides;49;departement;Maine-et-Loire (49);homicides;2022;8;;0.966007406861792;;828151;s1;petit effectif (moins de 20)
 p2-homicides;49;departement;Maine-et-Loire (49);homicides;2023;13;;1.5591717679568613;;833776;s1;petit effectif (moins de 20)
-p2-homicides;49;departement;Maine-et-Loire (49);homicides;2024;9;;1.0751583469320953;;837086;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;49;departement;Maine-et-Loire (49);homicides;2025;6;;0.7140341022687243;;840296;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;49;departement;Maine-et-Loire (49);homicides;2024;9;;1.0751583469320953;;837086;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;49;departement;Maine-et-Loire (49);homicides;2025;6;;0.7140341022687243;;840296;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;50;departement;Manche (50);homicides;2016;4;;0.8026294139601334;;498362;s1;petit effectif (moins de 20)
 p2-homicides;50;departement;Manche (50);homicides;2017;4;;0.8050184852369673;;496883;s1;petit effectif (moins de 20)
 p2-homicides;50;departement;Manche (50);homicides;2018;3;;0.6048594407469611;;495983;s1;petit effectif (moins de 20)
@@ -497,8 +497,8 @@ p2-homicides;50;departement;Manche (50);homicides;2020;5;;1.0099112691958885;;49
 p2-homicides;50;departement;Manche (50);homicides;2021;4;;0.8072523551587462;;495508;s1;petit effectif (moins de 20)
 p2-homicides;50;departement;Manche (50);homicides;2022;4;;0.8051286696255145;;496815;s1;petit effectif (moins de 20)
 p2-homicides;50;departement;Manche (50);homicides;2023;6;;1.205976821125498;;497522;s1;petit effectif (moins de 20)
-p2-homicides;50;departement;Manche (50);homicides;2024;6;;1.2055915335325238;;497681;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;50;departement;Manche (50);homicides;2025;5;;1.004161244195948;;497928;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;50;departement;Manche (50);homicides;2024;6;;1.2055915335325238;;497681;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;50;departement;Manche (50);homicides;2025;5;;1.004161244195948;;497928;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;51;departement;Marne (51);homicides;2016;6;;1.0510034455396289;;570883;s1;petit effectif (moins de 20)
 p2-homicides;51;departement;Marne (51);homicides;2017;6;;1.054676170470825;;568895;s1;petit effectif (moins de 20)
 p2-homicides;51;departement;Marne (51);homicides;2018;4;;0.7048930148626692;;567462;s1;petit effectif (moins de 20)
@@ -507,8 +507,8 @@ p2-homicides;51;departement;Marne (51);homicides;2020;6;;1.0588378548650954;;566
 p2-homicides;51;departement;Marne (51);homicides;2021;11;;1.9458969877514631;;565292;s1;petit effectif (moins de 20)
 p2-homicides;51;departement;Marne (51);homicides;2022;9;;1.5954419994788223;;564107;s1;petit effectif (moins de 20)
 p2-homicides;51;departement;Marne (51);homicides;2023;7;;1.243171436893066;;563076;s1;petit effectif (moins de 20)
-p2-homicides;51;departement;Marne (51);homicides;2024;7;;1.2479230994131196;;560932;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;51;departement;Marne (51);homicides;2025;6;;1.0738255033557047;;558750;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;51;departement;Marne (51);homicides;2024;7;;1.2479230994131196;;560932;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;51;departement;Marne (51);homicides;2025;6;;1.0738255033557047;;558750;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;52;departement;Haute-Marne (52);homicides;2016;1;;0.561532759821208;;178084;s1;petit effectif (moins de 20)
 p2-homicides;52;departement;Haute-Marne (52);homicides;2017;0;;0;;175640;s1;petit effectif (moins de 20)
 p2-homicides;52;departement;Haute-Marne (52);homicides;2018;1;;0.5744848307280447;;174069;s1;petit effectif (moins de 20)
@@ -517,8 +517,8 @@ p2-homicides;52;departement;Haute-Marne (52);homicides;2020;3;;1.746236859567631
 p2-homicides;52;departement;Haute-Marne (52);homicides;2021;2;;1.169303445937255;;171042;s1;petit effectif (moins de 20)
 p2-homicides;52;departement;Haute-Marne (52);homicides;2022;1;;0.5887027933947546;;169865;s1;petit effectif (moins de 20)
 p2-homicides;52;departement;Haute-Marne (52);homicides;2023;1;;0.5940676405415521;;168331;s1;petit effectif (moins de 20)
-p2-homicides;52;departement;Haute-Marne (52);homicides;2024;5;;2.9906989263390855;;167185;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;52;departement;Haute-Marne (52);homicides;2025;4;;2.4113235755105977;;165884;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;52;departement;Haute-Marne (52);homicides;2024;5;;2.9906989263390855;;167185;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;52;departement;Haute-Marne (52);homicides;2025;4;;2.4113235755105977;;165884;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;53;departement;Mayenne (53);homicides;2016;2;;0.6500091001274019;;307688;s1;petit effectif (moins de 20)
 p2-homicides;53;departement;Mayenne (53);homicides;2017;3;;0.9757842866203712;;307445;s1;petit effectif (moins de 20)
 p2-homicides;53;departement;Mayenne (53);homicides;2018;4;;1.3025751911529093;;307084;s1;petit effectif (moins de 20)
@@ -527,8 +527,8 @@ p2-homicides;53;departement;Mayenne (53);homicides;2020;3;;0.9786714860800293;;3
 p2-homicides;53;departement;Mayenne (53);homicides;2021;3;;0.9806068649017922;;305933;s1;petit effectif (moins de 20)
 p2-homicides;53;departement;Mayenne (53);homicides;2022;1;;0.3273997583789783;;305437;s1;petit effectif (moins de 20)
 p2-homicides;53;departement;Mayenne (53);homicides;2023;1;;0.3273665326646326;;305468;s1;petit effectif (moins de 20)
-p2-homicides;53;departement;Mayenne (53);homicides;2024;2;;0.6561808959493953;;304794;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;53;departement;Mayenne (53);homicides;2025;2;;0.657503262859942;;304181;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;53;departement;Mayenne (53);homicides;2024;2;;0.6561808959493953;;304794;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;53;departement;Mayenne (53);homicides;2025;2;;0.657503262859942;;304181;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;54;departement;Meurthe-et-Moselle (54);homicides;2016;14;;1.9078222073230393;;733821;s1;petit effectif (moins de 20)
 p2-homicides;54;departement;Meurthe-et-Moselle (54);homicides;2017;7;;0.9543532824981151;;733481;s1;petit effectif (moins de 20)
 p2-homicides;54;departement;Meurthe-et-Moselle (54);homicides;2018;9;;1.2270457238138217;;733469;s1;petit effectif (moins de 20)
@@ -537,8 +537,8 @@ p2-homicides;54;departement;Meurthe-et-Moselle (54);homicides;2020;5;;0.68250999
 p2-homicides;54;departement;Meurthe-et-Moselle (54);homicides;2021;6;;0.8191282836805072;;732486;s1;petit effectif (moins de 20)
 p2-homicides;54;departement;Meurthe-et-Moselle (54);homicides;2022;8;;1.0915570788841011;;732898;s1;petit effectif (moins de 20)
 p2-homicides;54;departement;Meurthe-et-Moselle (54);homicides;2023;7;;0.9559759421825751;;732236;s1;petit effectif (moins de 20)
-p2-homicides;54;departement;Meurthe-et-Moselle (54);homicides;2024;6;;0.8206396338853046;;731137;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;54;departement;Meurthe-et-Moselle (54);homicides;2025;16;;2.1914716142790813;;730103;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;54;departement;Meurthe-et-Moselle (54);homicides;2024;6;;0.8206396338853046;;731137;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;54;departement;Meurthe-et-Moselle (54);homicides;2025;16;;2.1914716142790813;;730103;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;55;departement;Meuse (55);homicides;2016;1;;0.5289466028404433;;189055;s1;petit effectif (moins de 20)
 p2-homicides;55;departement;Meuse (55);homicides;2017;2;;1.068450266311229;;187187;s1;petit effectif (moins de 20)
 p2-homicides;55;departement;Meuse (55);homicides;2018;1;;0.5395052736640501;;185355;s1;petit effectif (moins de 20)
@@ -547,8 +547,8 @@ p2-homicides;55;departement;Meuse (55);homicides;2020;3;;1.6393353041786656;;183
 p2-homicides;55;departement;Meuse (55);homicides;2021;1;;0.5496951940149187;;181919;s1;petit effectif (moins de 20)
 p2-homicides;55;departement;Meuse (55);homicides;2022;1;;0.5532656505020885;;180745;s1;petit effectif (moins de 20)
 p2-homicides;55;departement;Meuse (55);homicides;2023;1;;0.5546619335515004;;180290;s1;petit effectif (moins de 20)
-p2-homicides;55;departement;Meuse (55);homicides;2024;2;;1.1155796272848466;;179279;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;55;departement;Meuse (55);homicides;2025;3;;1.6834544485283802;;178205;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;55;departement;Meuse (55);homicides;2024;2;;1.1155796272848466;;179279;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;55;departement;Meuse (55);homicides;2025;3;;1.6834544485283802;;178205;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;56;departement;Morbihan (56);homicides;2016;3;;0.40131202277311956;;747548;s1;petit effectif (moins de 20)
 p2-homicides;56;departement;Morbihan (56);homicides;2017;10;;1.3318008744604541;;750863;s1;petit effectif (moins de 20)
 p2-homicides;56;departement;Morbihan (56);homicides;2018;3;;0.39742100264020014;;754867;s1;petit effectif (moins de 20)
@@ -557,8 +557,8 @@ p2-homicides;56;departement;Morbihan (56);homicides;2020;3;;0.39258742594819673;
 p2-homicides;56;departement;Morbihan (56);homicides;2021;8;;1.0407356960635474;;768687;s1;petit effectif (moins de 20)
 p2-homicides;56;departement;Morbihan (56);homicides;2022;8;;1.0307910161408989;;776103;s1;petit effectif (moins de 20)
 p2-homicides;56;departement;Morbihan (56);homicides;2023;12;;1.5318040822578791;;783390;s1;petit effectif (moins de 20)
-p2-homicides;56;departement;Morbihan (56);homicides;2024;6;;0.7606866972378199;;788761;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;56;departement;Morbihan (56);homicides;2025;6;;0.7558988456164796;;793757;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;56;departement;Morbihan (56);homicides;2024;6;;0.7606866972378199;;788761;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;56;departement;Morbihan (56);homicides;2025;6;;0.7558988456164796;;793757;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;57;departement;Moselle (57);homicides;2016;13;;1.2436966107353977;;1045271;s1;petit effectif (moins de 20)
 p2-homicides;57;departement;Moselle (57);homicides;2017;17;;1.629098380292893;;1043522;s1;petit effectif (moins de 20)
 p2-homicides;57;departement;Moselle (57);homicides;2018;12;;1.149949593876135;;1043524;s1;petit effectif (moins de 20)
@@ -567,8 +567,8 @@ p2-homicides;57;departement;Moselle (57);homicides;2020;11;;1.048462810547536;;1
 p2-homicides;57;departement;Moselle (57);homicides;2021;15;;1.4286503444952197;;1049942;s1;petit effectif (moins de 20)
 p2-homicides;57;departement;Moselle (57);homicides;2022;17;;1.617936635890974;;1050721;s1;petit effectif (moins de 20)
 p2-homicides;57;departement;Moselle (57);homicides;2023;6;;0.5707170774719897;;1051309;s1;petit effectif (moins de 20)
-p2-homicides;57;departement;Moselle (57);homicides;2024;11;;1.0467059213105518;;1050916;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;57;departement;Moselle (57);homicides;2025;10;;0.9521497160213472;;1050255;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;57;departement;Moselle (57);homicides;2024;11;;1.0467059213105518;;1050916;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;57;departement;Moselle (57);homicides;2025;10;;0.9521497160213472;;1050255;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;58;departement;Nièvre (58);homicides;2016;1;;0.4781006019286578;;209161;s1;petit effectif (moins de 20)
 p2-homicides;58;departement;Nièvre (58);homicides;2017;2;;0.9653348263845314;;207182;s1;petit effectif (moins de 20)
 p2-homicides;58;departement;Nièvre (58);homicides;2018;3;;1.4575276444409895;;205828;s1;petit effectif (moins de 20)
@@ -577,8 +577,8 @@ p2-homicides;58;departement;Nièvre (58);homicides;2020;4;;1.9736517491488628;;2
 p2-homicides;58;departement;Nièvre (58);homicides;2021;1;;0.4940296516596926;;202417;s1;petit effectif (moins de 20)
 p2-homicides;58;departement;Nièvre (58);homicides;2022;1;;0.4943178166970672;;202299;s1;petit effectif (moins de 20)
 p2-homicides;58;departement;Nièvre (58);homicides;2023;1;;0.4964824220398477;;201417;s1;petit effectif (moins de 20)
-p2-homicides;58;departement;Nièvre (58);homicides;2024;2;;0.9959266599607605;;200818;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;58;departement;Nièvre (58);homicides;2025;3;;1.498591324155294;;200188;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;58;departement;Nièvre (58);homicides;2024;2;;0.9959266599607605;;200818;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;58;departement;Nièvre (58);homicides;2025;3;;1.498591324155294;;200188;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;59;departement;Nord (59);homicides;2016;30;;1.1521962973787918;;2603723;s1;
 p2-homicides;59;departement;Nord (59);homicides;2017;30;;1.1519140395667113;;2604361;s1;
 p2-homicides;59;departement;Nord (59);homicides;2018;40;;1.5347816044146458;;2606234;s1;
@@ -587,8 +587,8 @@ p2-homicides;59;departement;Nord (59);homicides;2020;31;;1.1887660838133776;;260
 p2-homicides;59;departement;Nord (59);homicides;2021;29;;1.110560936670071;;2611293;s1;
 p2-homicides;59;departement;Nord (59);homicides;2022;33;;1.261029711006382;;2616909;s1;
 p2-homicides;59;departement;Nord (59);homicides;2023;39;;1.4910337260359339;;2615635;s1;
-p2-homicides;59;departement;Nord (59);homicides;2024;31;;1.1854589313049495;;2615021;s1;population provisoire
-p2-homicides;59;departement;Nord (59);homicides;2025;33;;1.2625388278513006;;2613781;s1;population provisoire
+p2-homicides;59;departement;Nord (59);homicides;2024;31;;1.1854589313049495;;2615021;s1;population provisoire | donnée révisable
+p2-homicides;59;departement;Nord (59);homicides;2025;33;;1.2625388278513006;;2613781;s1;population provisoire | donnée révisable
 p2-homicides;60;departement;Oise (60);homicides;2016;10;;1.2142671533449418;;823542;s1;petit effectif (moins de 20)
 p2-homicides;60;departement;Oise (60);homicides;2017;11;;1.3341370498348704;;824503;s1;petit effectif (moins de 20)
 p2-homicides;60;departement;Oise (60);homicides;2018;8;;0.9671729414026184;;827153;s1;petit effectif (moins de 20)
@@ -597,8 +597,8 @@ p2-homicides;60;departement;Oise (60);homicides;2020;10;;1.2052563640549163;;829
 p2-homicides;60;departement;Oise (60);homicides;2021;5;;0.6032541944264139;;828838;s1;petit effectif (moins de 20)
 p2-homicides;60;departement;Oise (60);homicides;2022;2;;0.24075355863853865;;830725;s1;petit effectif (moins de 20)
 p2-homicides;60;departement;Oise (60);homicides;2023;8;;0.9639727243917634;;829899;s1;petit effectif (moins de 20)
-p2-homicides;60;departement;Oise (60);homicides;2024;8;;0.9651333512687281;;828901;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;60;departement;Oise (60);homicides;2025;5;;0.6039172488428945;;827928;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;60;departement;Oise (60);homicides;2024;8;;0.9651333512687281;;828901;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;60;departement;Oise (60);homicides;2025;5;;0.6039172488428945;;827928;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;61;departement;Orne (61);homicides;2016;4;;1.4019936349488973;;285308;s1;petit effectif (moins de 20)
 p2-homicides;61;departement;Orne (61);homicides;2017;1;;0.35289301695298053;;283372;s1;petit effectif (moins de 20)
 p2-homicides;61;departement;Orne (61);homicides;2018;2;;0.7102449279634082;;281593;s1;petit effectif (moins de 20)
@@ -607,8 +607,8 @@ p2-homicides;61;departement;Orne (61);homicides;2020;2;;0.7181973247149654;;2784
 p2-homicides;61;departement;Orne (61);homicides;2021;4;;1.4441840901459708;;276973;s1;petit effectif (moins de 20)
 p2-homicides;61;departement;Orne (61);homicides;2022;5;;1.8106495161944494;;276144;s1;petit effectif (moins de 20)
 p2-homicides;61;departement;Orne (61);homicides;2023;2;;0.7267415452705478;;275201;s1;petit effectif (moins de 20)
-p2-homicides;61;departement;Orne (61);homicides;2024;2;;0.7300389110739602;;273958;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;61;departement;Orne (61);homicides;2025;3;;1.1004045820846797;;272627;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;61;departement;Orne (61);homicides;2024;2;;0.7300389110739602;;273958;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;61;departement;Orne (61);homicides;2025;3;;1.1004045820846797;;272627;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;62;departement;Pas-de-Calais (62);homicides;2016;19;;1.291879855173469;;1470725;s1;petit effectif (moins de 20)
 p2-homicides;62;departement;Pas-de-Calais (62);homicides;2017;15;;1.02178583641345;;1468018;s1;petit effectif (moins de 20)
 p2-homicides;62;departement;Pas-de-Calais (62);homicides;2018;23;;1.5681002056938402;;1466743;s1;
@@ -617,8 +617,8 @@ p2-homicides;62;departement;Pas-de-Calais (62);homicides;2020;12;;0.820699687518
 p2-homicides;62;departement;Pas-de-Calais (62);homicides;2021;12;;0.821107386476772;;1461441;s1;petit effectif (moins de 20)
 p2-homicides;62;departement;Pas-de-Calais (62);homicides;2022;15;;1.0272677963873047;;1460184;s1;petit effectif (moins de 20)
 p2-homicides;62;departement;Pas-de-Calais (62);homicides;2023;23;;1.5776062226276746;;1457905;s1;
-p2-homicides;62;departement;Pas-de-Calais (62);homicides;2024;10;;0.6873093146220245;;1454949;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;62;departement;Pas-de-Calais (62);homicides;2025;12;;0.826459941486636;;1451976;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;62;departement;Pas-de-Calais (62);homicides;2024;10;;0.6873093146220245;;1454949;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;62;departement;Pas-de-Calais (62);homicides;2025;12;;0.826459941486636;;1451976;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;63;departement;Puy-de-Dôme (63);homicides;2016;7;;1.0757645612417397;;650700;s1;petit effectif (moins de 20)
 p2-homicides;63;departement;Puy-de-Dôme (63);homicides;2017;5;;0.7648277149089396;;653742;s1;petit effectif (moins de 20)
 p2-homicides;63;departement;Puy-de-Dôme (63);homicides;2018;5;;0.7586700816935944;;659048;s1;petit effectif (moins de 20)
@@ -627,8 +627,8 @@ p2-homicides;63;departement;Puy-de-Dôme (63);homicides;2020;5;;0.75545590252805
 p2-homicides;63;departement;Puy-de-Dôme (63);homicides;2021;5;;0.7549619876639211;;662285;s1;petit effectif (moins de 20)
 p2-homicides;63;departement;Puy-de-Dôme (63);homicides;2022;5;;0.7525756903000519;;664385;s1;petit effectif (moins de 20)
 p2-homicides;63;departement;Puy-de-Dôme (63);homicides;2023;7;;1.053498140575782;;664453;s1;petit effectif (moins de 20)
-p2-homicides;63;departement;Puy-de-Dôme (63);homicides;2024;4;;0.6020823016402227;;664361;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;63;departement;Puy-de-Dôme (63);homicides;2025;11;;1.655833501425522;;664318;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;63;departement;Puy-de-Dôme (63);homicides;2024;4;;0.6020823016402227;;664361;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;63;departement;Puy-de-Dôme (63);homicides;2025;11;;1.655833501425522;;664318;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;64;departement;Pyrénées-Atlantiques (64);homicides;2016;11;;1.6320813785449548;;673986;s1;petit effectif (moins de 20)
 p2-homicides;64;departement;Pyrénées-Atlantiques (64);homicides;2017;7;;1.0335016956809964;;677309;s1;petit effectif (moins de 20)
 p2-homicides;64;departement;Pyrénées-Atlantiques (64);homicides;2018;7;;1.029699474853268;;679810;s1;petit effectif (moins de 20)
@@ -637,8 +637,8 @@ p2-homicides;64;departement;Pyrénées-Atlantiques (64);homicides;2020;9;;1.3095
 p2-homicides;64;departement;Pyrénées-Atlantiques (64);homicides;2021;8;;1.1543561794850705;;693027;s1;petit effectif (moins de 20)
 p2-homicides;64;departement;Pyrénées-Atlantiques (64);homicides;2022;4;;0.5718590996364405;;699473;s1;petit effectif (moins de 20)
 p2-homicides;64;departement;Pyrénées-Atlantiques (64);homicides;2023;10;;1.415299958673241;;706564;s1;petit effectif (moins de 20)
-p2-homicides;64;departement;Pyrénées-Atlantiques (64);homicides;2024;9;;1.2640538206026728;;711995;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;64;departement;Pyrénées-Atlantiques (64);homicides;2025;2;;0.27876079675410925;;717461;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;64;departement;Pyrénées-Atlantiques (64);homicides;2024;9;;1.2640538206026728;;711995;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;64;departement;Pyrénées-Atlantiques (64);homicides;2025;2;;0.27876079675410925;;717461;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;65;departement;Hautes-Pyrénées (65);homicides;2016;1;;0.4389256854921893;;227829;s1;petit effectif (moins de 20)
 p2-homicides;65;departement;Hautes-Pyrénées (65);homicides;2017;0;;0;;228530;s1;petit effectif (moins de 20)
 p2-homicides;65;departement;Hautes-Pyrénées (65);homicides;2018;3;;1.3089519221958978;;229191;s1;petit effectif (moins de 20)
@@ -647,8 +647,8 @@ p2-homicides;65;departement;Hautes-Pyrénées (65);homicides;2020;2;;0.870367469
 p2-homicides;65;departement;Hautes-Pyrénées (65);homicides;2021;3;;1.2989487175046328;;230956;s1;petit effectif (moins de 20)
 p2-homicides;65;departement;Hautes-Pyrénées (65);homicides;2022;6;;2.592318958924706;;231453;s1;petit effectif (moins de 20)
 p2-homicides;65;departement;Hautes-Pyrénées (65);homicides;2023;3;;1.2967421514681283;;231349;s1;petit effectif (moins de 20)
-p2-homicides;65;departement;Hautes-Pyrénées (65);homicides;2024;4;;1.7257521043389723;;231783;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;65;departement;Hautes-Pyrénées (65);homicides;2025;4;;1.723647583015177;;232066;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;65;departement;Hautes-Pyrénées (65);homicides;2024;4;;1.7257521043389723;;231783;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;65;departement;Hautes-Pyrénées (65);homicides;2025;4;;1.723647583015177;;232066;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;66;departement;Pyrénées-Orientales (66);homicides;2016;9;;1.8972571985100208;;474369;s1;petit effectif (moins de 20)
 p2-homicides;66;departement;Pyrénées-Orientales (66);homicides;2017;7;;1.4753863404517211;;474452;s1;petit effectif (moins de 20)
 p2-homicides;66;departement;Pyrénées-Orientales (66);homicides;2018;9;;1.8893392980474728;;476357;s1;petit effectif (moins de 20)
@@ -657,8 +657,8 @@ p2-homicides;66;departement;Pyrénées-Orientales (66);homicides;2020;14;;2.8999
 p2-homicides;66;departement;Pyrénées-Orientales (66);homicides;2021;10;;2.0520944702210313;;487307;s1;petit effectif (moins de 20)
 p2-homicides;66;departement;Pyrénées-Orientales (66);homicides;2022;12;;2.4342548340243915;;492964;s1;petit effectif (moins de 20)
 p2-homicides;66;departement;Pyrénées-Orientales (66);homicides;2023;6;;1.207595777440098;;496855;s1;petit effectif (moins de 20)
-p2-homicides;66;departement;Pyrénées-Orientales (66);homicides;2024;6;;1.1973920800496518;;501089;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;66;departement;Pyrénées-Orientales (66);homicides;2025;7;;1.3853183956429758;;505299;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;66;departement;Pyrénées-Orientales (66);homicides;2024;6;;1.1973920800496518;;501089;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;66;departement;Pyrénées-Orientales (66);homicides;2025;7;;1.3853183956429758;;505299;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;67;departement;Bas-Rhin (67);homicides;2016;14;;1.2484316577299768;;1121407;s1;petit effectif (moins de 20)
 p2-homicides;67;departement;Bas-Rhin (67);homicides;2017;4;;0.35537897169317645;;1125559;s1;petit effectif (moins de 20)
 p2-homicides;67;departement;Bas-Rhin (67);homicides;2018;10;;0.8821827318023346;;1133552;s1;petit effectif (moins de 20)
@@ -667,8 +667,8 @@ p2-homicides;67;departement;Bas-Rhin (67);homicides;2020;8;;0.6968198015283;;114
 p2-homicides;67;departement;Bas-Rhin (67);homicides;2021;5;;0.4337785057545057;;1152662;s1;petit effectif (moins de 20)
 p2-homicides;67;departement;Bas-Rhin (67);homicides;2022;4;;0.3457327503126721;;1156963;s1;petit effectif (moins de 20)
 p2-homicides;67;departement;Bas-Rhin (67);homicides;2023;8;;0.6873974274151279;;1163810;s1;petit effectif (moins de 20)
-p2-homicides;67;departement;Bas-Rhin (67);homicides;2024;5;;0.42825195261477794;;1167537;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;67;departement;Bas-Rhin (67);homicides;2025;10;;0.8540052418841746;;1170953;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;67;departement;Bas-Rhin (67);homicides;2024;5;;0.42825195261477794;;1167537;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;67;departement;Bas-Rhin (67);homicides;2025;10;;0.8540052418841746;;1170953;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;68;departement;Haut-Rhin (68);homicides;2016;7;;0.9177403135787546;;762743;s1;petit effectif (moins de 20)
 p2-homicides;68;departement;Haut-Rhin (68);homicides;2017;5;;0.6544245644804524;;764030;s1;petit effectif (moins de 20)
 p2-homicides;68;departement;Haut-Rhin (68);homicides;2018;9;;1.1764998084919758;;764981;s1;petit effectif (moins de 20)
@@ -677,8 +677,8 @@ p2-homicides;68;departement;Haut-Rhin (68);homicides;2020;4;;0.5209405059895135;
 p2-homicides;68;departement;Haut-Rhin (68);homicides;2021;4;;0.5214559571780368;;767083;s1;petit effectif (moins de 20)
 p2-homicides;68;departement;Haut-Rhin (68);homicides;2022;10;;1.3024225058609014;;767800;s1;petit effectif (moins de 20)
 p2-homicides;68;departement;Haut-Rhin (68);homicides;2023;3;;0.38923732837877467;;770738;s1;petit effectif (moins de 20)
-p2-homicides;68;departement;Haut-Rhin (68);homicides;2024;7;;0.9081014323354163;;770839;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;68;departement;Haut-Rhin (68);homicides;2025;9;;1.1676589605499932;;770773;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;68;departement;Haut-Rhin (68);homicides;2024;7;;0.9081014323354163;;770839;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;68;departement;Haut-Rhin (68);homicides;2025;9;;1.1676589605499932;;770773;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;69;departement;Rhône (69);homicides;2016;23;;1.2527894992273558;;1835903;s1;
 p2-homicides;69;departement;Rhône (69);homicides;2017;20;;1.0849993951128372;;1843319;s1;
 p2-homicides;69;departement;Rhône (69);homicides;2018;19;;1.021766860766519;;1859524;s1;petit effectif (moins de 20)
@@ -687,8 +687,8 @@ p2-homicides;69;departement;Rhône (69);homicides;2020;21;;1.1149828743939936;;1
 p2-homicides;69;departement;Rhône (69);homicides;2021;11;;0.5808758763304698;;1893692;s1;petit effectif (moins de 20)
 p2-homicides;69;departement;Rhône (69);homicides;2022;22;;1.1530507101220033;;1907982;s1;
 p2-homicides;69;departement;Rhône (69);homicides;2023;19;;0.9923396601079978;;1914667;s1;petit effectif (moins de 20)
-p2-homicides;69;departement;Rhône (69);homicides;2024;25;;1.3005463855474961;;1922269;s1;population provisoire
-p2-homicides;69;departement;Rhône (69);homicides;2025;33;;1.7102690253176824;;1929521;s1;population provisoire
+p2-homicides;69;departement;Rhône (69);homicides;2024;25;;1.3005463855474961;;1922269;s1;population provisoire | donnée révisable
+p2-homicides;69;departement;Rhône (69);homicides;2025;33;;1.7102690253176824;;1929521;s1;population provisoire | donnée révisable
 p2-homicides;70;departement;Haute-Saône (70);homicides;2016;3;;1.2645315753534365;;237242;s1;petit effectif (moins de 20)
 p2-homicides;70;departement;Haute-Saône (70);homicides;2017;3;;1.267646698414174;;236659;s1;petit effectif (moins de 20)
 p2-homicides;70;departement;Haute-Saône (70);homicides;2018;1;;0.42369649772474977;;236018;s1;petit effectif (moins de 20)
@@ -697,8 +697,8 @@ p2-homicides;70;departement;Haute-Saône (70);homicides;2020;2;;0.85251128511813
 p2-homicides;70;departement;Haute-Saône (70);homicides;2021;3;;1.2804315908082085;;234296;s1;petit effectif (moins de 20)
 p2-homicides;70;departement;Haute-Saône (70);homicides;2022;1;;0.4274965800273598;;233920;s1;petit effectif (moins de 20)
 p2-homicides;70;departement;Haute-Saône (70);homicides;2023;1;;0.42884405086090444;;233185;s1;petit effectif (moins de 20)
-p2-homicides;70;departement;Haute-Saône (70);homicides;2024;2;;0.8602742554326319;;232484;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;70;departement;Haute-Saône (70);homicides;2025;2;;0.8627457747025684;;231818;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;70;departement;Haute-Saône (70);homicides;2024;2;;0.8602742554326319;;232484;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;70;departement;Haute-Saône (70);homicides;2025;2;;0.8627457747025684;;231818;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;71;departement;Saône-et-Loire (71);homicides;2016;4;;0.7206908542528868;;555023;s1;petit effectif (moins de 20)
 p2-homicides;71;departement;Saône-et-Loire (71);homicides;2017;3;;0.5419124088909762;;553595;s1;petit effectif (moins de 20)
 p2-homicides;71;departement;Saône-et-Loire (71);homicides;2018;5;;0.9054936298523139;;552185;s1;petit effectif (moins de 20)
@@ -707,8 +707,8 @@ p2-homicides;71;departement;Saône-et-Loire (71);homicides;2020;4;;0.72586981887
 p2-homicides;71;departement;Saône-et-Loire (71);homicides;2021;2;;0.3641077176271828;;549288;s1;petit effectif (moins de 20)
 p2-homicides;71;departement;Saône-et-Loire (71);homicides;2022;8;;1.4568340083330904;;549136;s1;petit effectif (moins de 20)
 p2-homicides;71;departement;Saône-et-Loire (71);homicides;2023;1;;0.18171576020788283;;550310;s1;petit effectif (moins de 20)
-p2-homicides;71;departement;Saône-et-Loire (71);homicides;2024;3;;0.5457293946223826;;549723;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;71;departement;Saône-et-Loire (71);homicides;2025;6;;1.0932068128648578;;548844;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;71;departement;Saône-et-Loire (71);homicides;2024;3;;0.5457293946223826;;549723;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;71;departement;Saône-et-Loire (71);homicides;2025;6;;1.0932068128648578;;548844;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;72;departement;Sarthe (72);homicides;2016;7;;1.2333476049270473;;567561;s1;petit effectif (moins de 20)
 p2-homicides;72;departement;Sarthe (72);homicides;2017;5;;0.8826031851383745;;566506;s1;petit effectif (moins de 20)
 p2-homicides;72;departement;Sarthe (72);homicides;2018;5;;0.8834499781787855;;565963;s1;petit effectif (moins de 20)
@@ -717,8 +717,8 @@ p2-homicides;72;departement;Sarthe (72);homicides;2020;5;;0.8818451021441182;;56
 p2-homicides;72;departement;Sarthe (72);homicides;2021;7;;1.2366223955849047;;566058;s1;petit effectif (moins de 20)
 p2-homicides;72;departement;Sarthe (72);homicides;2022;13;;2.2962964271393975;;566129;s1;petit effectif (moins de 20)
 p2-homicides;72;departement;Sarthe (72);homicides;2023;6;;1.0586995992822017;;566733;s1;petit effectif (moins de 20)
-p2-homicides;72;departement;Sarthe (72);homicides;2024;9;;1.58943484994852;;566239;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;72;departement;Sarthe (72);homicides;2025;7;;1.2380549802530232;;565403;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;72;departement;Sarthe (72);homicides;2024;9;;1.58943484994852;;566239;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;72;departement;Sarthe (72);homicides;2025;7;;1.2380549802530232;;565403;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;73;departement;Savoie (73);homicides;2016;2;;0.4654615866189103;;429681;s1;petit effectif (moins de 20)
 p2-homicides;73;departement;Savoie (73);homicides;2017;8;;1.8553994443078665;;431174;s1;petit effectif (moins de 20)
 p2-homicides;73;departement;Savoie (73);homicides;2018;8;;1.844490966605491;;433724;s1;petit effectif (moins de 20)
@@ -727,8 +727,8 @@ p2-homicides;73;departement;Savoie (73);homicides;2020;5;;1.137009664582149;;439
 p2-homicides;73;departement;Savoie (73);homicides;2021;5;;1.1300252221629588;;442468;s1;petit effectif (moins de 20)
 p2-homicides;73;departement;Savoie (73);homicides;2022;4;;0.8982950360216309;;445288;s1;petit effectif (moins de 20)
 p2-homicides;73;departement;Savoie (73);homicides;2023;8;;1.7848139108396213;;448226;s1;petit effectif (moins de 20)
-p2-homicides;73;departement;Savoie (73);homicides;2024;2;;0.4440310022445767;;450419;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;73;departement;Savoie (73);homicides;2025;6;;1.3249595887325436;;452844;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;73;departement;Savoie (73);homicides;2024;2;;0.4440310022445767;;450419;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;73;departement;Savoie (73);homicides;2025;6;;1.3249595887325436;;452844;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;74;departement;Haute-Savoie (74);homicides;2016;10;;1.247791409205706;;801416;s1;petit effectif (moins de 20)
 p2-homicides;74;departement;Haute-Savoie (74);homicides;2017;12;;1.4863258026159334;;807360;s1;petit effectif (moins de 20)
 p2-homicides;74;departement;Haute-Savoie (74);homicides;2018;3;;0.3673323954112837;;816699;s1;petit effectif (moins de 20)
@@ -737,8 +737,8 @@ p2-homicides;74;departement;Haute-Savoie (74);homicides;2020;3;;0.35919282189064
 p2-homicides;74;departement;Haute-Savoie (74);homicides;2021;4;;0.475351819765604;;841482;s1;petit effectif (moins de 20)
 p2-homicides;74;departement;Haute-Savoie (74);homicides;2022;7;;0.823933623907258;;849583;s1;petit effectif (moins de 20)
 p2-homicides;74;departement;Haute-Savoie (74);homicides;2023;9;;1.0451043827032902;;861158;s1;petit effectif (moins de 20)
-p2-homicides;74;departement;Haute-Savoie (74);homicides;2024;30;;3.4533805141853358;;868714;s1;population provisoire
-p2-homicides;74;departement;Haute-Savoie (74);homicides;2025;6;;0.6847564093199912;;876224;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;74;departement;Haute-Savoie (74);homicides;2024;30;;3.4533805141853358;;868714;s1;population provisoire | donnée révisable
+p2-homicides;74;departement;Haute-Savoie (74);homicides;2025;6;;0.6847564093199912;;876224;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;75;departement;Paris (75);homicides;2016;31;;1.4153137864802836;;2190327;s1;
 p2-homicides;75;departement;Paris (75);homicides;2017;32;;1.4628397559617576;;2187526;s1;
 p2-homicides;75;departement;Paris (75);homicides;2018;34;;1.5627865587485938;;2175601;s1;
@@ -747,8 +747,8 @@ p2-homicides;75;departement;Paris (75);homicides;2020;19;;0.8854069097155234;;21
 p2-homicides;75;departement;Paris (75);homicides;2021;22;;1.0313574867880761;;2133111;s1;
 p2-homicides;75;departement;Paris (75);homicides;2022;35;;1.6558602075502493;;2113705;s1;
 p2-homicides;75;departement;Paris (75);homicides;2023;25;;1.1883383132630916;;2103778;s1;
-p2-homicides;75;departement;Paris (75);homicides;2024;32;;1.5348502130084312;;2084894;s1;population provisoire
-p2-homicides;75;departement;Paris (75);homicides;2025;35;;1.6944557408160497;;2065560;s1;population provisoire
+p2-homicides;75;departement;Paris (75);homicides;2024;32;;1.5348502130084312;;2084894;s1;population provisoire | donnée révisable
+p2-homicides;75;departement;Paris (75);homicides;2025;35;;1.6944557408160497;;2065560;s1;population provisoire | donnée révisable
 p2-homicides;76;departement;Seine-Maritime (76);homicides;2016;17;;1.3537672555554228;;1255755;s1;petit effectif (moins de 20)
 p2-homicides;76;departement;Seine-Maritime (76);homicides;2017;11;;0.876928645113355;;1254378;s1;petit effectif (moins de 20)
 p2-homicides;76;departement;Seine-Maritime (76);homicides;2018;15;;1.1943787757299047;;1255883;s1;petit effectif (moins de 20)
@@ -757,8 +757,8 @@ p2-homicides;76;departement;Seine-Maritime (76);homicides;2020;19;;1.51425914074
 p2-homicides;76;departement;Seine-Maritime (76);homicides;2021;14;;1.1147224579948691;;1255918;s1;petit effectif (moins de 20)
 p2-homicides;76;departement;Seine-Maritime (76);homicides;2022;12;;0.9522260267178753;;1260205;s1;petit effectif (moins de 20)
 p2-homicides;76;departement;Seine-Maritime (76);homicides;2023;23;;1.8240013196253024;;1260964;s1;
-p2-homicides;76;departement;Seine-Maritime (76);homicides;2024;14;;1.1099421482296026;;1261327;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;76;departement;Seine-Maritime (76);homicides;2025;12;;0.9512266463949699;;1261529;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;76;departement;Seine-Maritime (76);homicides;2024;14;;1.1099421482296026;;1261327;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;76;departement;Seine-Maritime (76);homicides;2025;12;;0.9512266463949699;;1261529;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;77;departement;Seine-et-Marne (77);homicides;2016;7;;0.5008353217688073;;1397665;s1;petit effectif (moins de 20)
 p2-homicides;77;departement;Seine-et-Marne (77);homicides;2017;18;;1.2820540214829519;;1403997;s1;petit effectif (moins de 20)
 p2-homicides;77;departement;Seine-et-Marne (77);homicides;2018;6;;0.42477394946322733;;1412516;s1;petit effectif (moins de 20)
@@ -767,8 +767,8 @@ p2-homicides;77;departement;Seine-et-Marne (77);homicides;2020;1;;0.069996836143
 p2-homicides;77;departement;Seine-et-Marne (77);homicides;2021;20;;1.390723871775259;;1438100;s1;
 p2-homicides;77;departement;Seine-et-Marne (77);homicides;2022;13;;0.8950708448573704;;1452399;s1;petit effectif (moins de 20)
 p2-homicides;77;departement;Seine-et-Marne (77);homicides;2023;18;;1.226067836971122;;1468108;s1;petit effectif (moins de 20)
-p2-homicides;77;departement;Seine-et-Marne (77);homicides;2024;17;;1.148876871486633;;1479706;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;77;departement;Seine-et-Marne (77);homicides;2025;8;;0.536588637735596;;1490900;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;77;departement;Seine-et-Marne (77);homicides;2024;17;;1.148876871486633;;1479706;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;77;departement;Seine-et-Marne (77);homicides;2025;8;;0.536588637735596;;1490900;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;78;departement;Yvelines (78);homicides;2016;8;;0.5587341319506526;;1431808;s1;petit effectif (moins de 20)
 p2-homicides;78;departement;Yvelines (78);homicides;2017;11;;0.7648098474134826;;1438266;s1;petit effectif (moins de 20)
 p2-homicides;78;departement;Yvelines (78);homicides;2018;12;;0.8325250902249066;;1441398;s1;petit effectif (moins de 20)
@@ -777,8 +777,8 @@ p2-homicides;78;departement;Yvelines (78);homicides;2020;9;;0.6208082509555274;;
 p2-homicides;78;departement;Yvelines (78);homicides;2021;15;;1.029961582432975;;1456365;s1;petit effectif (moins de 20)
 p2-homicides;78;departement;Yvelines (78);homicides;2022;10;;0.6799122641214378;;1470778;s1;petit effectif (moins de 20)
 p2-homicides;78;departement;Yvelines (78);homicides;2023;16;;1.0773786837933965;;1485086;s1;petit effectif (moins de 20)
-p2-homicides;78;departement;Yvelines (78);homicides;2024;12;;0.8026095511874274;;1495123;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;78;departement;Yvelines (78);homicides;2025;8;;0.5317151469029254;;1504565;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;78;departement;Yvelines (78);homicides;2024;12;;0.8026095511874274;;1495123;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;78;departement;Yvelines (78);homicides;2025;8;;0.5317151469029254;;1504565;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;79;departement;Deux-Sèvres (79);homicides;2016;6;;1.6010972853395526;;374743;s1;petit effectif (moins de 20)
 p2-homicides;79;departement;Deux-Sèvres (79);homicides;2017;5;;1.3356448894219595;;374351;s1;petit effectif (moins de 20)
 p2-homicides;79;departement;Deux-Sèvres (79);homicides;2018;2;;0.5336193533067057;;374799;s1;petit effectif (moins de 20)
@@ -787,8 +787,8 @@ p2-homicides;79;departement;Deux-Sèvres (79);homicides;2020;8;;2.13628995863608
 p2-homicides;79;departement;Deux-Sèvres (79);homicides;2021;5;;1.3348033968076842;;374587;s1;petit effectif (moins de 20)
 p2-homicides;79;departement;Deux-Sèvres (79);homicides;2022;3;;0.7991156453524766;;375415;s1;petit effectif (moins de 20)
 p2-homicides;79;departement;Deux-Sèvres (79);homicides;2023;5;;1.332519608026032;;375229;s1;petit effectif (moins de 20)
-p2-homicides;79;departement;Deux-Sèvres (79);homicides;2024;4;;1.0660838741487988;;375205;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;79;departement;Deux-Sèvres (79);homicides;2025;3;;0.8003414790310532;;374840;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;79;departement;Deux-Sèvres (79);homicides;2024;4;;1.0660838741487988;;375205;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;79;departement;Deux-Sèvres (79);homicides;2025;3;;0.8003414790310532;;374840;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;80;departement;Somme (80);homicides;2016;3;;0.5237942256924559;;572744;s1;petit effectif (moins de 20)
 p2-homicides;80;departement;Somme (80);homicides;2017;7;;1.2228291725114988;;572443;s1;petit effectif (moins de 20)
 p2-homicides;80;departement;Somme (80);homicides;2018;10;;1.752350778569451;;570662;s1;petit effectif (moins de 20)
@@ -797,8 +797,8 @@ p2-homicides;80;departement;Somme (80);homicides;2020;6;;1.0549487646549967;;568
 p2-homicides;80;departement;Somme (80);homicides;2021;11;;1.942597995238869;;566252;s1;petit effectif (moins de 20)
 p2-homicides;80;departement;Somme (80);homicides;2022;10;;1.7682215227923754;;565540;s1;petit effectif (moins de 20)
 p2-homicides;80;departement;Somme (80);homicides;2023;14;;2.4760661675624718;;565413;s1;petit effectif (moins de 20)
-p2-homicides;80;departement;Somme (80);homicides;2024;3;;0.5320167691685642;;563892;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;80;departement;Somme (80);homicides;2025;4;;0.7115171502315099;;562179;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;80;departement;Somme (80);homicides;2024;3;;0.5320167691685642;;563892;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;80;departement;Somme (80);homicides;2025;4;;0.7115171502315099;;562179;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;81;departement;Tarn (81);homicides;2016;2;;0.5175340537407361;;386448;s1;petit effectif (moins de 20)
 p2-homicides;81;departement;Tarn (81);homicides;2017;3;;0.7734151434685091;;387890;s1;petit effectif (moins de 20)
 p2-homicides;81;departement;Tarn (81);homicides;2018;3;;0.772010005249668;;388596;s1;petit effectif (moins de 20)
@@ -807,8 +807,8 @@ p2-homicides;81;departement;Tarn (81);homicides;2020;0;;0;;391066;s1;petit effec
 p2-homicides;81;departement;Tarn (81);homicides;2021;2;;0.5081662313375951;;393572;s1;petit effectif (moins de 20)
 p2-homicides;81;departement;Tarn (81);homicides;2022;3;;0.7572544980917186;;396168;s1;petit effectif (moins de 20)
 p2-homicides;81;departement;Tarn (81);homicides;2023;2;;0.5033320582254525;;397352;s1;petit effectif (moins de 20)
-p2-homicides;81;departement;Tarn (81);homicides;2024;5;;1.2527435082831402;;399124;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;81;departement;Tarn (81);homicides;2025;7;;1.7467423255628254;;400746;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;81;departement;Tarn (81);homicides;2024;5;;1.2527435082831402;;399124;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;81;departement;Tarn (81);homicides;2025;7;;1.7467423255628254;;400746;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;82;departement;Tarn-et-Garonne (82);homicides;2016;3;;1.167783197156837;;256897;s1;petit effectif (moins de 20)
 p2-homicides;82;departement;Tarn-et-Garonne (82);homicides;2017;3;;1.1612199002125032;;258349;s1;petit effectif (moins de 20)
 p2-homicides;82;departement;Tarn-et-Garonne (82);homicides;2018;1;;0.38591562340809804;;259124;s1;petit effectif (moins de 20)
@@ -817,8 +817,8 @@ p2-homicides;82;departement;Tarn-et-Garonne (82);homicides;2020;2;;0.76243919547
 p2-homicides;82;departement;Tarn-et-Garonne (82);homicides;2021;2;;0.7593677504110078;;263377;s1;petit effectif (moins de 20)
 p2-homicides;82;departement;Tarn-et-Garonne (82);homicides;2022;1;;0.37746674517974965;;264924;s1;petit effectif (moins de 20)
 p2-homicides;82;departement;Tarn-et-Garonne (82);homicides;2023;2;;0.7523973259799035;;265817;s1;petit effectif (moins de 20)
-p2-homicides;82;departement;Tarn-et-Garonne (82);homicides;2024;4;;1.5002625459455405;;266620;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;82;departement;Tarn-et-Garonne (82);homicides;2025;3;;1.122897374665938;;267166;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;82;departement;Tarn-et-Garonne (82);homicides;2024;4;;1.5002625459455405;;266620;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;82;departement;Tarn-et-Garonne (82);homicides;2025;3;;1.122897374665938;;267166;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;83;departement;Var (83);homicides;2016;14;;1.3259823398094943;;1055821;s1;petit effectif (moins de 20)
 p2-homicides;83;departement;Var (83);homicides;2017;25;;2.361297391238642;;1058740;s1;
 p2-homicides;83;departement;Var (83);homicides;2018;22;;2.0605096764344193;;1067697;s1;
@@ -827,8 +827,8 @@ p2-homicides;83;departement;Var (83);homicides;2020;17;;1.56654739404841;;108518
 p2-homicides;83;departement;Var (83);homicides;2021;14;;1.2781454474741565;;1095337;s1;petit effectif (moins de 20)
 p2-homicides;83;departement;Var (83);homicides;2022;10;;0.9022306751211696;;1108364;s1;petit effectif (moins de 20)
 p2-homicides;83;departement;Var (83);homicides;2023;14;;1.2507739163607483;;1119307;s1;petit effectif (moins de 20)
-p2-homicides;83;departement;Var (83);homicides;2024;26;;2.302513015840404;;1129201;s1;population provisoire
-p2-homicides;83;departement;Var (83);homicides;2025;5;;0.4389622931390194;;1139050;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;83;departement;Var (83);homicides;2024;26;;2.302513015840404;;1129201;s1;population provisoire | donnée révisable
+p2-homicides;83;departement;Var (83);homicides;2025;5;;0.4389622931390194;;1139050;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;84;departement;Vaucluse (84);homicides;2016;5;;0.894431982025495;;559014;s1;petit effectif (moins de 20)
 p2-homicides;84;departement;Vaucluse (84);homicides;2017;13;;2.323590340298742;;559479;s1;petit effectif (moins de 20)
 p2-homicides;84;departement;Vaucluse (84);homicides;2018;8;;1.429099685062157;;559793;s1;petit effectif (moins de 20)
@@ -837,8 +837,8 @@ p2-homicides;84;departement;Vaucluse (84);homicides;2020;3;;0.5338638753890532;;
 p2-homicides;84;departement;Vaucluse (84);homicides;2021;11;;1.9483993014102867;;564566;s1;petit effectif (moins de 20)
 p2-homicides;84;departement;Vaucluse (84);homicides;2022;11;;1.9342291745061562;;568702;s1;petit effectif (moins de 20)
 p2-homicides;84;departement;Vaucluse (84);homicides;2023;15;;2.6221209112394592;;572056;s1;petit effectif (moins de 20)
-p2-homicides;84;departement;Vaucluse (84);homicides;2024;8;;1.3924594837804578;;574523;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;84;departement;Vaucluse (84);homicides;2025;13;;2.2532359935384125;;576948;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;84;departement;Vaucluse (84);homicides;2024;8;;1.3924594837804578;;574523;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;84;departement;Vaucluse (84);homicides;2025;13;;2.2532359935384125;;576948;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;85;departement;Vendée (85);homicides;2016;3;;0.44736257394530543;;670597;s1;petit effectif (moins de 20)
 p2-homicides;85;departement;Vendée (85);homicides;2017;3;;0.44428187018972315;;675247;s1;petit effectif (moins de 20)
 p2-homicides;85;departement;Vendée (85);homicides;2018;3;;0.44118230976586453;;679991;s1;petit effectif (moins de 20)
@@ -847,8 +847,8 @@ p2-homicides;85;departement;Vendée (85);homicides;2020;2;;0.2887231938559704;;6
 p2-homicides;85;departement;Vendée (85);homicides;2021;8;;1.143741091329156;;699459;s1;petit effectif (moins de 20)
 p2-homicides;85;departement;Vendée (85);homicides;2022;3;;0.42472283295792557;;706343;s1;petit effectif (moins de 20)
 p2-homicides;85;departement;Vendée (85);homicides;2023;3;;0.42039828533552687;;713609;s1;petit effectif (moins de 20)
-p2-homicides;85;departement;Vendée (85);homicides;2024;11;;1.5290116051980835;;719419;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;85;departement;Vendée (85);homicides;2025;8;;1.1036309458117206;;724880;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;85;departement;Vendée (85);homicides;2024;11;;1.5290116051980835;;719419;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;85;departement;Vendée (85);homicides;2025;8;;1.1036309458117206;;724880;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;86;departement;Vienne (86);homicides;2016;7;;1.6052505452118817;;436069;s1;petit effectif (moins de 20)
 p2-homicides;86;departement;Vienne (86);homicides;2017;3;;0.6866937071388678;;436876;s1;petit effectif (moins de 20)
 p2-homicides;86;departement;Vienne (86);homicides;2018;4;;0.9141060271580901;;437586;s1;petit effectif (moins de 20)
@@ -857,8 +857,8 @@ p2-homicides;86;departement;Vienne (86);homicides;2020;5;;1.1380914661349504;;43
 p2-homicides;86;departement;Vienne (86);homicides;2021;7;;1.5931358603502623;;439385;s1;petit effectif (moins de 20)
 p2-homicides;86;departement;Vienne (86);homicides;2022;7;;1.5956670800204247;;438688;s1;petit effectif (moins de 20)
 p2-homicides;86;departement;Vienne (86);homicides;2023;11;;2.506282795279986;;438897;s1;petit effectif (moins de 20)
-p2-homicides;86;departement;Vienne (86);homicides;2024;7;;1.5976045061576243;;438156;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;86;departement;Vienne (86);homicides;2025;8;;1.8294411971863194;;437292;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;86;departement;Vienne (86);homicides;2024;7;;1.5976045061576243;;438156;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;86;departement;Vienne (86);homicides;2025;8;;1.8294411971863194;;437292;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;87;departement;Haute-Vienne (87);homicides;2016;2;;0.5333646240579448;;374978;s1;petit effectif (moins de 20)
 p2-homicides;87;departement;Haute-Vienne (87);homicides;2017;1;;0.2670754701863653;;374426;s1;petit effectif (moins de 20)
 p2-homicides;87;departement;Haute-Vienne (87);homicides;2018;2;;0.5359071165785546;;373199;s1;petit effectif (moins de 20)
@@ -867,8 +867,8 @@ p2-homicides;87;departement;Haute-Vienne (87);homicides;2020;3;;0.80618505171677
 p2-homicides;87;departement;Haute-Vienne (87);homicides;2021;6;;1.614244089848826;;371691;s1;petit effectif (moins de 20)
 p2-homicides;87;departement;Haute-Vienne (87);homicides;2022;2;;0.5370021318984637;;372438;s1;petit effectif (moins de 20)
 p2-homicides;87;departement;Haute-Vienne (87);homicides;2023;6;;1.6078592158470606;;373167;s1;petit effectif (moins de 20)
-p2-homicides;87;departement;Haute-Vienne (87);homicides;2024;4;;1.071989451623796;;373138;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;87;departement;Haute-Vienne (87);homicides;2025;2;;0.5364893211800619;;372794;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;87;departement;Haute-Vienne (87);homicides;2024;4;;1.071989451623796;;373138;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;87;departement;Haute-Vienne (87);homicides;2025;2;;0.5364893211800619;;372794;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;88;departement;Vosges (88);homicides;2016;3;;0.8115982804937764;;369641;s1;petit effectif (moins de 20)
 p2-homicides;88;departement;Vosges (88);homicides;2017;2;;0.5439616180682291;;367673;s1;petit effectif (moins de 20)
 p2-homicides;88;departement;Vosges (88);homicides;2018;1;;0.2731404597500219;;366112;s1;petit effectif (moins de 20)
@@ -877,8 +877,8 @@ p2-homicides;88;departement;Vosges (88);homicides;2020;3;;0.8278214223627679;;36
 p2-homicides;88;departement;Vosges (88);homicides;2021;2;;0.5545189132538338;;360673;s1;petit effectif (moins de 20)
 p2-homicides;88;departement;Vosges (88);homicides;2022;2;;0.5575689991636466;;358700;s1;petit effectif (moins de 20)
 p2-homicides;88;departement;Vosges (88);homicides;2023;4;;1.1196703690433536;;357248;s1;petit effectif (moins de 20)
-p2-homicides;88;departement;Vosges (88);homicides;2024;6;;1.6878444257531302;;355483;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;88;departement;Vosges (88);homicides;2025;7;;1.9801644102221747;;353506;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;88;departement;Vosges (88);homicides;2024;6;;1.6878444257531302;;355483;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;88;departement;Vosges (88);homicides;2025;7;;1.9801644102221747;;353506;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;89;departement;Yonne (89);homicides;2016;2;;0.5872956211238489;;340544;s1;petit effectif (moins de 20)
 p2-homicides;89;departement;Yonne (89);homicides;2017;6;;1.7736209358215265;;338291;s1;petit effectif (moins de 20)
 p2-homicides;89;departement;Yonne (89);homicides;2018;6;;1.7777567080686452;;337504;s1;petit effectif (moins de 20)
@@ -887,8 +887,8 @@ p2-homicides;89;departement;Yonne (89);homicides;2020;1;;0.2992614228085086;;334
 p2-homicides;89;departement;Yonne (89);homicides;2021;5;;1.4997675360319151;;333385;s1;petit effectif (moins de 20)
 p2-homicides;89;departement;Yonne (89);homicides;2022;5;;1.4974722668136187;;333896;s1;petit effectif (moins de 20)
 p2-homicides;89;departement;Yonne (89);homicides;2023;2;;0.6019255598660114;;332267;s1;petit effectif (moins de 20)
-p2-homicides;89;departement;Yonne (89);homicides;2024;1;;0.3017264789123364;;331426;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;89;departement;Yonne (89);homicides;2025;6;;1.8147173577715272;;330630;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;89;departement;Yonne (89);homicides;2024;1;;0.3017264789123364;;331426;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;89;departement;Yonne (89);homicides;2025;6;;1.8147173577715272;;330630;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;90;departement;Territoire de Belfort (90);homicides;2016;2;;1.3880310086127323;;144089;s1;petit effectif (moins de 20)
 p2-homicides;90;departement;Territoire de Belfort (90);homicides;2017;1;;0.7011540996480207;;142622;s1;petit effectif (moins de 20)
 p2-homicides;90;departement;Territoire de Belfort (90);homicides;2018;1;;0.704960099258382;;141852;s1;petit effectif (moins de 20)
@@ -897,8 +897,8 @@ p2-homicides;90;departement;Territoire de Belfort (90);homicides;2020;3;;2.14102
 p2-homicides;90;departement;Territoire de Belfort (90);homicides;2021;2;;1.4321107880905666;;139654;s1;petit effectif (moins de 20)
 p2-homicides;90;departement;Territoire de Belfort (90);homicides;2022;2;;1.4277351836781313;;140082;s1;petit effectif (moins de 20)
 p2-homicides;90;departement;Territoire de Belfort (90);homicides;2023;2;;1.4259741185697479;;140255;s1;petit effectif (moins de 20)
-p2-homicides;90;departement;Territoire de Belfort (90);homicides;2024;1;;0.7133990611668355;;140174;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;90;departement;Territoire de Belfort (90);homicides;2025;2;;1.427439672830827;;140111;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;90;departement;Territoire de Belfort (90);homicides;2024;1;;0.7133990611668355;;140174;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;90;departement;Territoire de Belfort (90);homicides;2025;2;;1.427439672830827;;140111;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;91;departement;Essonne (91);homicides;2016;20;;1.5536031942081672;;1287330;s1;
 p2-homicides;91;departement;Essonne (91);homicides;2017;13;;1.0029858116084034;;1296130;s1;petit effectif (moins de 20)
 p2-homicides;91;departement;Essonne (91);homicides;2018;12;;0.9254681905014572;;1296641;s1;petit effectif (moins de 20)
@@ -907,8 +907,8 @@ p2-homicides;91;departement;Essonne (91);homicides;2020;10;;0.7656276079190395;;
 p2-homicides;91;departement;Essonne (91);homicides;2021;18;;1.3701049195900645;;1313768;s1;petit effectif (moins de 20)
 p2-homicides;91;departement;Essonne (91);homicides;2022;21;;1.5854489009819215;;1324546;s1;
 p2-homicides;91;departement;Essonne (91);homicides;2023;15;;1.1206700112440557;;1338485;s1;petit effectif (moins de 20)
-p2-homicides;91;departement;Essonne (91);homicides;2024;23;;1.7068860980064313;;1347483;s1;population provisoire
-p2-homicides;91;departement;Essonne (91);homicides;2025;19;;1.4010621525918914;;1356114;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;91;departement;Essonne (91);homicides;2024;23;;1.7068860980064313;;1347483;s1;population provisoire | donnée révisable
+p2-homicides;91;departement;Essonne (91);homicides;2025;19;;1.4010621525918914;;1356114;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;92;departement;Hauts-de-Seine (92);homicides;2016;5;;0.3118630197820951;;1603268;s1;petit effectif (moins de 20)
 p2-homicides;92;departement;Hauts-de-Seine (92);homicides;2017;10;;0.6213858644658008;;1609306;s1;petit effectif (moins de 20)
 p2-homicides;92;departement;Hauts-de-Seine (92);homicides;2018;18;;1.1117150056820988;;1619120;s1;petit effectif (moins de 20)
@@ -917,8 +917,8 @@ p2-homicides;92;departement;Hauts-de-Seine (92);homicides;2020;12;;0.73791071649
 p2-homicides;92;departement;Hauts-de-Seine (92);homicides;2021;19;;1.1618727186782047;;1635291;s1;petit effectif (moins de 20)
 p2-homicides;92;departement;Hauts-de-Seine (92);homicides;2022;13;;0.7891054882286707;;1647435;s1;petit effectif (moins de 20)
 p2-homicides;92;departement;Hauts-de-Seine (92);homicides;2023;15;;0.9065021586838072;;1654712;s1;petit effectif (moins de 20)
-p2-homicides;92;departement;Hauts-de-Seine (92);homicides;2024;8;;0.4815027701456245;;1661465;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;92;departement;Hauts-de-Seine (92);homicides;2025;13;;0.7792480256552426;;1668275;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;92;departement;Hauts-de-Seine (92);homicides;2024;8;;0.4815027701456245;;1661465;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;92;departement;Hauts-de-Seine (92);homicides;2025;13;;0.7792480256552426;;1668275;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;93;departement;Seine-Saint-Denis (93);homicides;2016;29;;1.8049867426835797;;1606660;s1;
 p2-homicides;93;departement;Seine-Saint-Denis (93);homicides;2017;26;;1.601862103084755;;1623111;s1;
 p2-homicides;93;departement;Seine-Saint-Denis (93);homicides;2018;26;;1.5924766503111147;;1632677;s1;
@@ -927,8 +927,8 @@ p2-homicides;93;departement;Seine-Saint-Denis (93);homicides;2020;32;;1.93304184
 p2-homicides;93;departement;Seine-Saint-Denis (93);homicides;2021;27;;1.6180550977724772;;1668670;s1;
 p2-homicides;93;departement;Seine-Saint-Denis (93);homicides;2022;19;;1.129792326331594;;1681725;s1;petit effectif (moins de 20)
 p2-homicides;93;departement;Seine-Saint-Denis (93);homicides;2023;30;;1.7602369513634797;;1704316;s1;
-p2-homicides;93;departement;Seine-Saint-Denis (93);homicides;2024;42;;2.4443261080217544;;1718265;s1;population provisoire
-p2-homicides;93;departement;Seine-Saint-Denis (93);homicides;2025;23;;1.3281063686165;;1731789;s1;population provisoire
+p2-homicides;93;departement;Seine-Saint-Denis (93);homicides;2024;42;;2.4443261080217544;;1718265;s1;population provisoire | donnée révisable
+p2-homicides;93;departement;Seine-Saint-Denis (93);homicides;2025;23;;1.3281063686165;;1731789;s1;population provisoire | donnée révisable
 p2-homicides;94;departement;Val-de-Marne (94);homicides;2016;14;;1.01585385055774;;1378151;s1;petit effectif (moins de 20)
 p2-homicides;94;departement;Val-de-Marne (94);homicides;2017;15;;1.0807492618482542;;1387926;s1;petit effectif (moins de 20)
 p2-homicides;94;departement;Val-de-Marne (94);homicides;2018;10;;0.7158641948353262;;1396913;s1;petit effectif (moins de 20)
@@ -937,8 +937,8 @@ p2-homicides;94;departement;Val-de-Marne (94);homicides;2020;21;;1.4915069333765
 p2-homicides;94;departement;Val-de-Marne (94);homicides;2021;20;;1.4130610647273818;;1415367;s1;
 p2-homicides;94;departement;Val-de-Marne (94);homicides;2022;16;;1.1271328347179455;;1419531;s1;petit effectif (moins de 20)
 p2-homicides;94;departement;Val-de-Marne (94);homicides;2023;18;;1.2614502893977206;;1426929;s1;petit effectif (moins de 20)
-p2-homicides;94;departement;Val-de-Marne (94);homicides;2024;9;;0.6289462006408263;;1430965;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;94;departement;Val-de-Marne (94);homicides;2025;16;;1.1150797107762;;1434875;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;94;departement;Val-de-Marne (94);homicides;2024;9;;0.6289462006408263;;1430965;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;94;departement;Val-de-Marne (94);homicides;2025;16;;1.1150797107762;;1434875;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;95;departement;Val-d'Oise (95);homicides;2016;10;;0.8183821730174488;;1221923;s1;petit effectif (moins de 20)
 p2-homicides;95;departement;Val-d'Oise (95);homicides;2017;7;;0.5697458445179869;;1228618;s1;petit effectif (moins de 20)
 p2-homicides;95;departement;Val-d'Oise (95);homicides;2018;10;;0.807375537005654;;1238581;s1;petit effectif (moins de 20)
@@ -947,8 +947,8 @@ p2-homicides;95;departement;Val-d'Oise (95);homicides;2020;14;;1.118385945403593
 p2-homicides;95;departement;Val-d'Oise (95);homicides;2021;23;;1.8303256308456024;;1256607;s1;
 p2-homicides;95;departement;Val-d'Oise (95);homicides;2022;16;;1.2590048353654457;;1270845;s1;petit effectif (moins de 20)
 p2-homicides;95;departement;Val-d'Oise (95);homicides;2023;19;;1.4824605411917267;;1281653;s1;petit effectif (moins de 20)
-p2-homicides;95;departement;Val-d'Oise (95);homicides;2024;16;;1.2406553451697022;;1289641;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;95;departement;Val-d'Oise (95);homicides;2025;17;;1.3105048527223813;;1297210;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;95;departement;Val-d'Oise (95);homicides;2024;16;;1.2406553451697022;;1289641;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;95;departement;Val-d'Oise (95);homicides;2025;17;;1.3105048527223813;;1297210;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;2A;departement;Corse-du-Sud (2A);homicides;2016;7;;4.53652877779434;;154303;s1;petit effectif (moins de 20)
 p2-homicides;2A;departement;Corse-du-Sud (2A);homicides;2017;3;;1.9078022753721806;;157249;s1;petit effectif (moins de 20)
 p2-homicides;2A;departement;Corse-du-Sud (2A);homicides;2018;5;;3.1675039435424095;;157853;s1;petit effectif (moins de 20)
@@ -957,8 +957,8 @@ p2-homicides;2A;departement;Corse-du-Sud (2A);homicides;2020;3;;1.86550922183392
 p2-homicides;2A;departement;Corse-du-Sud (2A);homicides;2021;8;;4.909722477936935;;162942;s1;petit effectif (moins de 20)
 p2-homicides;2A;departement;Corse-du-Sud (2A);homicides;2022;5;;3.0112318949682315;;166045;s1;petit effectif (moins de 20)
 p2-homicides;2A;departement;Corse-du-Sud (2A);homicides;2023;6;;3.56493529642437;;168306;s1;petit effectif (moins de 20)
-p2-homicides;2A;departement;Corse-du-Sud (2A);homicides;2024;5;;2.931725965710533;;170548;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;2A;departement;Corse-du-Sud (2A);homicides;2025;2;;1.1570458305853495;;172854;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;2A;departement;Corse-du-Sud (2A);homicides;2024;5;;2.931725965710533;;170548;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;2A;departement;Corse-du-Sud (2A);homicides;2025;2;;1.1570458305853495;;172854;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;2B;departement;Haute-Corse (2B);homicides;2016;7;;3.9738407738771064;;176152;s1;petit effectif (moins de 20)
 p2-homicides;2B;departement;Haute-Corse (2B);homicides;2017;14;;7.87893454293738;;177689;s1;petit effectif (moins de 20)
 p2-homicides;2B;departement;Haute-Corse (2B);homicides;2018;5;;2.7670018428232273;;180701;s1;petit effectif (moins de 20)
@@ -967,8 +967,8 @@ p2-homicides;2B;departement;Haute-Corse (2B);homicides;2020;5;;2.733928600720663
 p2-homicides;2B;departement;Haute-Corse (2B);homicides;2021;6;;3.2493027537840837;;184655;s1;petit effectif (moins de 20)
 p2-homicides;2B;departement;Haute-Corse (2B);homicides;2022;7;;3.7790650593043282;;185231;s1;petit effectif (moins de 20)
 p2-homicides;2B;departement;Haute-Corse (2B);homicides;2023;6;;3.20547066994337;;187180;s1;petit effectif (moins de 20)
-p2-homicides;2B;departement;Haute-Corse (2B);homicides;2024;13;;6.904426799798178;;188285;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;2B;departement;Haute-Corse (2B);homicides;2025;10;;5.279858922169599;;189399;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;2B;departement;Haute-Corse (2B);homicides;2024;13;;6.904426799798178;;188285;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;2B;departement;Haute-Corse (2B);homicides;2025;10;;5.279858922169599;;189399;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;971;departement;Guadeloupe (971);homicides;2016;32;;8.11956052878638;;394110;s1;
 p2-homicides;971;departement;Guadeloupe (971);homicides;2017;35;;8.968540920889781;;390253;s1;
 p2-homicides;971;departement;Guadeloupe (971);homicides;2018;20;;5.159572684190295;;387629;s1;
@@ -977,8 +977,8 @@ p2-homicides;971;departement;Guadeloupe (971);homicides;2020;23;;5.9964699042389
 p2-homicides;971;departement;Guadeloupe (971);homicides;2021;23;;5.984674030417756;;384315;s1;
 p2-homicides;971;departement;Guadeloupe (971);homicides;2022;27;;7.03915071343096;;383569;s1;
 p2-homicides;971;departement;Guadeloupe (971);homicides;2023;37;;9.6314035818409;;384160;s1;
-p2-homicides;971;departement;Guadeloupe (971);homicides;2024;28;;7.2937750235094;;383889;s1;population provisoire
-p2-homicides;971;departement;Guadeloupe (971);homicides;2025;45;;11.743613431562135;;383187;s1;population provisoire
+p2-homicides;971;departement;Guadeloupe (971);homicides;2024;28;;7.2937750235094;;383889;s1;population provisoire | donnée révisable
+p2-homicides;971;departement;Guadeloupe (971);homicides;2025;45;;11.743613431562135;;383187;s1;population provisoire | donnée révisable
 p2-homicides;972;departement;Martinique (972);homicides;2016;18;;4.781130471738207;;376480;s1;petit effectif (moins de 20)
 p2-homicides;972;departement;Martinique (972);homicides;2017;11;;2.9522751305710773;;372594;s1;petit effectif (moins de 20)
 p2-homicides;972;departement;Martinique (972);homicides;2018;14;;3.7962704354593355;;368783;s1;petit effectif (moins de 20)
@@ -987,8 +987,8 @@ p2-homicides;972;departement;Martinique (972);homicides;2020;19;;5.2598795764412
 p2-homicides;972;departement;Martinique (972);homicides;2021;17;;4.712417775239849;;360749;s1;petit effectif (moins de 20)
 p2-homicides;972;departement;Martinique (972);homicides;2022;29;;8.032818217323742;;361019;s1;
 p2-homicides;972;departement;Martinique (972);homicides;2023;25;;6.9323128968749135;;360630;s1;
-p2-homicides;972;departement;Martinique (972);homicides;2024;34;;9.438492950278574;;360227;s1;population provisoire
-p2-homicides;972;departement;Martinique (972);homicides;2025;39;;10.85084539214677;;359419;s1;population provisoire
+p2-homicides;972;departement;Martinique (972);homicides;2024;34;;9.438492950278574;;360227;s1;population provisoire | donnée révisable
+p2-homicides;972;departement;Martinique (972);homicides;2025;39;;10.85084539214677;;359419;s1;population provisoire | donnée révisable
 p2-homicides;973;departement;Guyane (973);homicides;2016;41;;15.221717306721315;;269352;s1;
 p2-homicides;973;departement;Guyane (973);homicides;2017;22;;8.187569780424266;;268700;s1;
 p2-homicides;973;departement;Guyane (973);homicides;2018;24;;8.691621277088887;;276128;s1;
@@ -997,8 +997,8 @@ p2-homicides;973;departement;Guyane (973);homicides;2020;41;;14.379254593470415;
 p2-homicides;973;departement;Guyane (973);homicides;2021;28;;9.769100335638376;;286618;s1;
 p2-homicides;973;departement;Guyane (973);homicides;2022;48;;16.644589468136015;;288382;s1;
 p2-homicides;973;departement;Guyane (973);homicides;2023;60;;20.40844093116913;;293996;s1;
-p2-homicides;973;departement;Guyane (973);homicides;2024;53;;17.89627588628774;;296151;s1;population provisoire
-p2-homicides;973;departement;Guyane (973);homicides;2025;41;;13.783597518952446;;297455;s1;population provisoire
+p2-homicides;973;departement;Guyane (973);homicides;2024;53;;17.89627588628774;;296151;s1;population provisoire | donnée révisable
+p2-homicides;973;departement;Guyane (973);homicides;2025;41;;13.783597518952446;;297455;s1;population provisoire | donnée révisable
 p2-homicides;974;departement;La Réunion (974);homicides;2016;14;;1.641412364993833;;852924;s1;petit effectif (moins de 20)
 p2-homicides;974;departement;La Réunion (974);homicides;2017;17;;1.9914274903679339;;853659;s1;petit effectif (moins de 20)
 p2-homicides;974;departement;La Réunion (974);homicides;2018;18;;2.102899547993425;;855961;s1;petit effectif (moins de 20)
@@ -1007,8 +1007,8 @@ p2-homicides;974;departement;La Réunion (974);homicides;2020;11;;1.274500830163
 p2-homicides;974;departement;La Réunion (974);homicides;2021;16;;1.8366379424145132;;871157;s1;petit effectif (moins de 20)
 p2-homicides;974;departement;La Réunion (974);homicides;2022;16;;1.8154009539932012;;881348;s1;petit effectif (moins de 20)
 p2-homicides;974;departement;La Réunion (974);homicides;2023;19;;2.13560171702378;;889679;s1;petit effectif (moins de 20)
-p2-homicides;974;departement;La Réunion (974);homicides;2024;18;;2.005318550422064;;897613;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;974;departement;La Réunion (974);homicides;2025;15;;1.6589617111637063;;904180;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;974;departement;La Réunion (974);homicides;2024;18;;2.005318550422064;;897613;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;974;departement;La Réunion (974);homicides;2025;15;;1.6589617111637063;;904180;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
 p2-homicides;976;departement;Mayotte (976);homicides;2016;10;;4.149601430782574;;240987;s1;petit effectif (moins de 20)
 p2-homicides;976;departement;Mayotte (976);homicides;2017;2;;0.7995426615975662;;250143;s1;petit effectif (moins de 20)
 p2-homicides;976;departement;Mayotte (976);homicides;2018;7;;2.696237977667446;;259621;s1;petit effectif (moins de 20)
@@ -1017,5 +1017,5 @@ p2-homicides;976;departement;Mayotte (976);homicides;2020;12;;4.290372404324695;
 p2-homicides;976;departement;Mayotte (976);homicides;2021;12;;4.1516888724359;;289039;s1;petit effectif (moins de 20)
 p2-homicides;976;departement;Mayotte (976);homicides;2022;14;;4.6723669543509745;;299634;s1;petit effectif (moins de 20)
 p2-homicides;976;departement;Mayotte (976);homicides;2023;14;;4.507942027865521;;310563;s1;petit effectif (moins de 20)
-p2-homicides;976;departement;Mayotte (976);homicides;2024;18;;5.613667408918246;;320646;s1;population provisoire | petit effectif (moins de 20)
-p2-homicides;976;departement;Mayotte (976);homicides;2025;18;;5.467667857403222;;329208;s1;population provisoire | petit effectif (moins de 20)
+p2-homicides;976;departement;Mayotte (976);homicides;2024;18;;5.613667408918246;;320646;s1;population provisoire | petit effectif (moins de 20) | donnée révisable
+p2-homicides;976;departement;Mayotte (976);homicides;2025;18;;5.467667857403222;;329208;s1;population provisoire | petit effectif (moins de 20) | donnée révisable

@@ -20,6 +20,153 @@ p1-tues-route;FM;france_metropolitaine;France métropolitaine;;2022;3267;;49.615
 p1-tues-route;FM;france_metropolitaine;France métropolitaine;;2023;3167;;47.86459593976134;;66165815;s1;
 p1-tues-route;FM;france_metropolitaine;France métropolitaine;;2024;3193;;48.101945875112015;;66379851;s1;population provisoire
 p1-tues-route;FM;france_metropolitaine;France métropolitaine;;2025;3263;;49.00978088332267;;66578547;s1;population provisoire
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 0-14 ans;0-14 ans;2005;130;;11.566035926242856;;11239806;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 0-14 ans;0-14 ans;2006;120;;10.658379658056088;;11258747;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 0-14 ans;0-14 ans;2007;150;;13.249961045114526;;11320788;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 0-14 ans;0-14 ans;2008;114;;10.02649809953885;;11369872;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 0-14 ans;0-14 ans;2009;113;;9.858947256377125;;11461670;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 0-14 ans;0-14 ans;2010;119;;10.308375485782195;;11544011;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 0-14 ans;0-14 ans;2011;112;;9.647600710614704;;11609104;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 0-14 ans;0-14 ans;2012;106;;9.077625861710763;;11677062;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 0-14 ans;0-14 ans;2013;92;;7.8332745412021305;;11744769;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 0-14 ans;0-14 ans;2014;102;;8.659863975611106;;11778476;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 0-14 ans;0-14 ans;2015;92;;7.798513535506971;;11797120;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 0-14 ans;0-14 ans;2016;103;;8.774825621638891;;11738125;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 0-14 ans;0-14 ans;2017;98;;8.388085563265937;;11683238;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 0-14 ans;0-14 ans;2018;79;;6.786940997685481;;11640001;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 0-14 ans;0-14 ans;2019;63;;5.441837938438302;;11576971;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 0-14 ans;0-14 ans;2020;68;;5.912202917237418;;11501635;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 0-14 ans;0-14 ans;2021;91;;7.963132272702453;;11427664;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 0-14 ans;0-14 ans;2022;64;;5.644720581039313;;11338028;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 0-14 ans;0-14 ans;2023;53;;4.724735147393907;;11217560;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 0-14 ans;0-14 ans;2024;46;;4.1596653169456985;;11058582;s1;population provisoire
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 0-14 ans;0-14 ans;2025;67;;6.15322164776847;;10888605;s1;population provisoire
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 15-24 ans;15-24 ans;2005;1424;;179.6759045401098;;7925381;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 15-24 ans;15-24 ans;2006;1220;;153.4063824348183;;7952733;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 15-24 ans;15-24 ans;2007;1150;;145.44461153008996;;7906790;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 15-24 ans;15-24 ans;2008;1092;;139.0287593465648;;7854490;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 15-24 ans;15-24 ans;2009;1055;;134.9211830093946;;7819380;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 15-24 ans;15-24 ans;2010;956;;122.96229546424762;;7774741;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 15-24 ans;15-24 ans;2011;936;;121.12862371613042;;7727323;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 15-24 ans;15-24 ans;2012;851;;111.27937412609404;;7647419;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 15-24 ans;15-24 ans;2013;703;;92.41927905600346;;7606638;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 15-24 ans;15-24 ans;2014;682;;89.94408036727782;;7582489;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 15-24 ans;15-24 ans;2015;713;;94.29485697599436;;7561388;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 15-24 ans;15-24 ans;2016;671;;88.6884198697483;;7565813;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 15-24 ans;15-24 ans;2017;634;;83.86447500838645;;7559816;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 15-24 ans;15-24 ans;2018;582;;76.81645170818935;;7576502;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 15-24 ans;15-24 ans;2019;604;;78.89452572568922;;7655791;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 15-24 ans;15-24 ans;2020;510;;66.33665697327687;;7688057;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 15-24 ans;15-24 ans;2021;573;;74.10782520434296;;7731977;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 15-24 ans;15-24 ans;2022;604;;77.3532286520457;;7808336;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 15-24 ans;15-24 ans;2023;592;;75.31748163277612;;7860061;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 15-24 ans;15-24 ans;2024;593;;75.08274612421724;;7897953;s1;population provisoire
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 15-24 ans;15-24 ans;2025;627;;79.07611852034583;;7929069;s1;population provisoire
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 25-44 ans;25-44 ans;2005;1697;;101.54683292661743;;16711501;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 25-44 ans;25-44 ans;2006;1442;;86.38671738920888;;16692381;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 25-44 ans;25-44 ans;2007;1510;;90.48315548199987;;16688189;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 25-44 ans;25-44 ans;2008;1358;;81.48508792889028;;16665626;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 25-44 ans;25-44 ans;2009;1396;;84.27193515165929;;16565420;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 25-44 ans;25-44 ans;2010;1270;;77.14308189041856;;16462915;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 25-44 ans;25-44 ans;2011;1279;;78.0213540602947;;16392948;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 25-44 ans;25-44 ans;2012;1104;;67.55403129293643;;16342474;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 25-44 ans;25-44 ans;2013;1031;;63.24651670269346;;16301293;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 25-44 ans;25-44 ans;2014;1053;;64.7675524526451;;16258141;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 25-44 ans;25-44 ans;2015;1043;;64.41071880818309;;16192957;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 25-44 ans;25-44 ans;2016;1001;;62.20842132986939;;16091069;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 25-44 ans;25-44 ans;2017;1022;;63.96411000074479;;15977710;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 25-44 ans;25-44 ans;2018;941;;59.2604833274944;;15879047;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 25-44 ans;25-44 ans;2019;918;;58.27699308744717;;15752357;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 25-44 ans;25-44 ans;2020;691;;44.0237700325674;;15696066;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 25-44 ans;25-44 ans;2021;774;;49.09979895725729;;15763812;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 25-44 ans;25-44 ans;2022;897;;56.34618897494159;;15919444;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 25-44 ans;25-44 ans;2023;833;;51.99520520566257;;16020708;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 25-44 ans;25-44 ans;2024;862;;53.485332609275126;;16116568;s1;population provisoire
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 25-44 ans;25-44 ans;2025;827;;51.05632259397234;;16197798;s1;population provisoire
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 45-64 ans;45-64 ans;2005;1033;;68.77690821631715;;15019576;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 45-64 ans;45-64 ans;2006;941;;61.370751273867015;;15333037;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 45-64 ans;45-64 ans;2007;906;;57.81313582085942;;15671179;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 45-64 ans;45-64 ans;2008;888;;55.695068496467094;;15943961;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 45-64 ans;45-64 ans;2009;901;;55.62478642952769;;16197815;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 45-64 ans;45-64 ans;2010;870;;52.90779412081294;;16443702;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 45-64 ans;45-64 ans;2011;864;;51.81798979065652;;16673746;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 45-64 ans;45-64 ans;2012;836;;49.95129151573729;;16736304;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 45-64 ans;45-64 ans;2013;745;;44.49556955523543;;16743240;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 45-64 ans;45-64 ans;2014;760;;45.34687916214242;;16759698;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 45-64 ans;45-64 ans;2015;773;;46.11995723313668;;16760640;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 45-64 ans;45-64 ans;2016;803;;47.904200190161184;;16762622;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 45-64 ans;45-64 ans;2017;813;;48.39896463125108;;16797880;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 45-64 ans;45-64 ans;2018;793;;47.0576757982492;;16851661;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 45-64 ans;45-64 ans;2019;798;;47.132982757656315;;16930819;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 45-64 ans;45-64 ans;2020;619;;36.55752385437491;;16932219;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 45-64 ans;45-64 ans;2021;720;;42.558632052076156;;16917837;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 45-64 ans;45-64 ans;2022;802;;47.482298486634946;;16890505;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 45-64 ans;45-64 ans;2023;789;;46.69828339714446;;16895696;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 45-64 ans;45-64 ans;2024;777;;46.03135380936705;;16879799;s1;population provisoire
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 45-64 ans;45-64 ans;2025;804;;47.66275259035797;;16868518;s1;population provisoire
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 65-74 ans;65-74 ans;2005;384;;74.64539065684639;;5144323;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 65-74 ans;65-74 ans;2006;340;;66.9707796639682;;5076841;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 65-74 ans;65-74 ans;2007;354;;71.05608613442848;;4981980;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 65-74 ans;65-74 ans;2008;285;;57.69888349623651;;4939437;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 65-74 ans;65-74 ans;2009;286;;57.756215457340375;;4951848;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 65-74 ans;65-74 ans;2010;263;;52.98395351756035;;4963767;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 65-74 ans;65-74 ans;2011;277;;55.40985187166278;;4999111;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 65-74 ans;65-74 ans;2012;264;;50.56444476792069;;5221060;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 65-74 ans;65-74 ans;2013;259;;47.23761193626971;;5482919;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 65-74 ans;65-74 ans;2014;284;;49.338482139816925;;5756156;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 65-74 ans;65-74 ans;2015;311;;51.65320140230968;;6020924;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 65-74 ans;65-74 ans;2016;320;;50.66219446145058;;6316347;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 65-74 ans;65-74 ans;2017;341;;51.76464301827034;;6587508;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 65-74 ans;65-74 ans;2018;330;;48.32742445142149;;6828421;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 65-74 ans;65-74 ans;2019;322;;45.80313159709119;;7030087;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 65-74 ans;65-74 ans;2020;290;;40.12384709659692;;7227622;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 65-74 ans;65-74 ans;2021;319;;43.048532429647025;;7410241;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 65-74 ans;65-74 ans;2022;384;;51.634348136524444;;7436910;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 65-74 ans;65-74 ans;2023;364;;48.94376925648229;;7437106;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 65-74 ans;65-74 ans;2024;364;;49.03089229084856;;7423891;s1;population provisoire
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 65-74 ans;65-74 ans;2025;386;;51.97993036035962;;7425943;s1;population provisoire
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 75 ans et plus;75 ans et plus;2005;630;;127.97914630596321;;4922677;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 75 ans et plus;75 ans et plus;2006;581;;114.23529009275276;;5085994;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 75 ans et plus;75 ans et plus;2007;542;;103.70601678583293;;5226312;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 75 ans et plus;75 ans et plus;2008;538;;100.34542700896021;;5361480;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 75 ans et plus;75 ans et plus;2009;522;;95.43701376486952;;5469576;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 75 ans et plus;75 ans et plus;2010;513;;91.99980129477615;;5576099;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 75 ans et plus;75 ans et plus;2011;494;;87.15424113002706;;5668112;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 75 ans et plus;75 ans et plus;2012;492;;85.54064119317373;;5751652;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 75 ans et plus;75 ans et plus;2013;438;;75.27058745084642;;5819006;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 75 ans et plus;75 ans et plus;2014;502;;85.185842588102;;5892998;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 75 ans et plus;75 ans et plus;2015;529;;88.64249960454386;;5967792;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 75 ans et plus;75 ans et plus;2016;579;;96.58344809915766;;5994816;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 75 ans et plus;75 ans et plus;2017;540;;89.50798949971829;;6032981;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 75 ans et plus;75 ans et plus;2018;523;;86.18409615047118;;6068405;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 75 ans et plus;75 ans et plus;2019;539;;87.63168937476334;;6150743;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 75 ans et plus;75 ans et plus;2020;363;;58.32679232367995;;6223555;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 75 ans et plus;75 ans et plus;2021;467;;74.67600687083225;;6253682;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 75 ans et plus;75 ans et plus;2022;516;;79.96241146797351;;6453032;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 75 ans et plus;75 ans et plus;2023;536;;79.58799551693889;;6734684;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 75 ans et plus;75 ans et plus;2024;551;;78.67991383192886;;7003058;s1;population provisoire
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — 75 ans et plus;75 ans et plus;2025;552;;75.94295143475772;;7268614;s1;population provisoire
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — âge non renseigné;âge non renseigné;2005;20;;;;;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — âge non renseigné;âge non renseigné;2006;65;;;;;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — âge non renseigné;âge non renseigné;2007;8;;;;;s1;petit effectif (moins de 20)
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — âge non renseigné;âge non renseigné;2008;0;;;;;s1;petit effectif (moins de 20)
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — âge non renseigné;âge non renseigné;2009;0;;;;;s1;petit effectif (moins de 20)
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — âge non renseigné;âge non renseigné;2010;1;;;;;s1;petit effectif (moins de 20)
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — âge non renseigné;âge non renseigné;2011;1;;;;;s1;petit effectif (moins de 20)
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — âge non renseigné;âge non renseigné;2012;0;;;;;s1;petit effectif (moins de 20)
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — âge non renseigné;âge non renseigné;2013;0;;;;;s1;petit effectif (moins de 20)
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — âge non renseigné;âge non renseigné;2014;1;;;;;s1;petit effectif (moins de 20)
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — âge non renseigné;âge non renseigné;2015;0;;;;;s1;petit effectif (moins de 20)
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — âge non renseigné;âge non renseigné;2016;0;;;;;s1;petit effectif (moins de 20)
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — âge non renseigné;âge non renseigné;2017;0;;;;;s1;petit effectif (moins de 20)
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — âge non renseigné;âge non renseigné;2018;0;;;;;s1;petit effectif (moins de 20)
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — âge non renseigné;âge non renseigné;2019;0;;;;;s1;petit effectif (moins de 20)
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — âge non renseigné;âge non renseigné;2020;0;;;;;s1;petit effectif (moins de 20)
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — âge non renseigné;âge non renseigné;2021;0;;;;;s1;petit effectif (moins de 20)
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — âge non renseigné;âge non renseigné;2022;0;;;;;s1;petit effectif (moins de 20)
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — âge non renseigné;âge non renseigné;2023;0;;;;;s1;petit effectif (moins de 20)
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — âge non renseigné;âge non renseigné;2024;0;;;;;s1;petit effectif (moins de 20)
+p1-tues-route;FM;france_metropolitaine;France métropolitaine — âge non renseigné;âge non renseigné;2025;0;;;;;s1;petit effectif (moins de 20)
 p1-tues-route;01;departement;Ain (01);;2005;77;;137.75386068612156;;558968;s1;
 p1-tues-route;01;departement;Ain (01);;2006;68;;119.98447259766384;;566740;s1;
 p1-tues-route;01;departement;Ain (01);;2007;49;;85.30982264261975;;574377;s1;

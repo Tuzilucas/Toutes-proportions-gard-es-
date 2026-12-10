@@ -167,3 +167,28 @@ thead th { background: var(--surface-2); font-weight: 700; }
   .entete nav, .evitement, .pied { display: none; }
   details.donnees > *:not(summary) { display: block; }
 }
+
+/* Cartes des départements : une teinte, du clair (taux faible) au foncé (taux élevé) ; teintes propres au mode sombre. */
+:root { --k1: #e6e1fc; --k2: #bdb0f6; --k3: #9179ee; --k4: #6646e2; --k5: #3d21ad; --k-nd: #d9d7de; --hachure: #1d1b22; }
+@media (prefers-color-scheme: dark) {
+  :root { --k1: #2c2466; --k2: #43349c; --k3: #6049d0; --k4: #8f78ff; --k5: #cbbfff; --k-nd: #3b3a42; --hachure: #f4f3f7; }
+}
+.carte { margin: 1.5rem 0; }
+.carte-svg { display: block; width: 100%; max-width: 40rem; height: auto; }
+.carte-svg path { stroke: var(--papier); stroke-width: 0.6; stroke-linejoin: round; }
+.carte-svg path:hover { stroke: var(--encre); stroke-width: 1.5; }
+.carte-svg .encart { fill: none; stroke: var(--trait-fort); stroke-width: 1; }
+.carte-svg .hachure { stroke: none; pointer-events: none; }
+.hachure-trait { stroke: var(--hachure); stroke-width: 1.2; opacity: 0.55; }
+.k1 { fill: var(--k1); } .k2 { fill: var(--k2); } .k3 { fill: var(--k3); } .k4 { fill: var(--k4); } .k5 { fill: var(--k5); } .k-nd { fill: var(--k-nd); }
+.legende-carte { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; font-size: 0.9rem; }
+.legende-carte li { display: flex; align-items: center; gap: 0.4rem; }
+.pastille { display: inline-block; width: 1rem; height: 1rem; border-radius: 3px; border: 1px solid var(--trait-fort); }
+.pastille.k1 { background: var(--k1); } .pastille.k2 { background: var(--k2); } .pastille.k3 { background: var(--k3); }
+.pastille.k4 { background: var(--k4); } .pastille.k5 { background: var(--k5); } .pastille.k-nd { background: var(--k-nd); }
+.pastille-hachure { background-image: repeating-linear-gradient(45deg, transparent 0 3px, var(--hachure) 3px 4px) !important; background-color: var(--k3); }
+.note-carte { font-size: 0.85rem; color: var(--discret); }
+@media (forced-colors: active) {
+  .carte-svg path { stroke: CanvasText; } .pastille { forced-color-adjust: none; }
+}
+.avertissement-licence { padding: 0.75rem 1rem; border-radius: 8px; background: var(--alerte-fond); color: var(--encre); border-left: 4px solid var(--alerte); }
