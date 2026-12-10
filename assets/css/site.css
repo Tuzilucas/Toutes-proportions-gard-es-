@@ -139,13 +139,24 @@ details.donnees summary { cursor: pointer; display: inline-flex; align-items: ce
 details.donnees summary::before { content: "▸"; margin-right: 0.4em; }
 details.donnees[open] summary::before { content: "▾"; }
 .defilement { overflow-x: auto; max-width: 100%; margin: 0.5rem 0 1rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); }
+/* Ombre au bord qui reste à faire défiler (tableau plus large que l'écran) : elle disparaît en fin de défilement. */
+.defilement {
+  background:
+    linear-gradient(to right, var(--surface) 30%, transparent) left / 2.5rem 100% no-repeat local,
+    linear-gradient(to left, var(--surface) 30%, transparent) right / 2.5rem 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, var(--ombre-defilement), transparent) left / 0.9rem 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, var(--ombre-defilement), transparent) right / 0.9rem 100% no-repeat scroll,
+    var(--surface);
+}
+:root { --ombre-defilement: rgb(0 0 0 / 0.22); }
+@media (prefers-color-scheme: dark) { :root { --ombre-defilement: rgb(0 0 0 / 0.6); } }
 table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; font-size: 0.95rem; }
 caption { text-align: left; padding: 0.6rem 0.75rem; font-weight: 600; }
 th, td { padding: 0.45rem 0.75rem; border-top: 1px solid var(--trait); text-align: left; vertical-align: top; }
 td { white-space: nowrap; }
 td:last-child { white-space: normal; min-width: 10rem; }
 thead th { background: var(--surface-2); font-weight: 700; }
-.alerte { display: inline-block; margin-left: 0.25rem; padding: 0 0.4rem; border-radius: 4px; background: var(--alerte-fond); color: var(--alerte); font-size: 0.85rem; white-space: normal; }
+.alerte { display: block; width: fit-content; margin: 0.2rem 0 0; padding: 0 0.4rem; border-radius: 4px; background: var(--alerte-fond); color: var(--alerte); font-size: 0.85rem; white-space: nowrap; }
 .note { color: var(--discret); font-size: 0.95rem; }
 .bouton { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1rem; border-radius: 8px; background: var(--lien); color: var(--surface); text-decoration: none; font-weight: 700; }
 .bouton:hover { background: var(--lien-survol); color: var(--surface); }

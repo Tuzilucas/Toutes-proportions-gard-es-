@@ -7,8 +7,8 @@ p4-mortalite-causes;F;france;Toutes causes de décès;toutes-causes;2019;611413;
 p4-mortalite-causes;F;france;Toutes causes de décès;toutes-causes;2020;667497;;904.3;;;s1;
 p4-mortalite-causes;F;france;Toutes causes de décès;toutes-causes;2021;660168;;849.9;;;s1;
 p4-mortalite-causes;F;france;Toutes causes de décès;toutes-causes;2022;673190;;848.3;;;s1;
-p4-mortalite-causes;F;france;Toutes causes de décès;toutes-causes;2023;637082;;788.6;;;s1;donnée provisoire
-p4-mortalite-causes;F;france;Toutes causes de décès;toutes-causes;2024;641046;;777.9;;;s1;donnée provisoire
+p4-mortalite-causes;F;france;Toutes causes de décès;toutes-causes;2023;637082;;788.6;;;s1;taux provisoire
+p4-mortalite-causes;F;france;Toutes causes de décès;toutes-causes;2024;641046;;777.9;;;s1;taux provisoire
 p4-mortalite-causes;F;france;Cancers et autres tumeurs;tumeurs;2015;169159;;269.3;;;s1;
 p4-mortalite-causes;F;france;Cancers et autres tumeurs;tumeurs;2016;171202;;267.1;;;s2;
 p4-mortalite-causes;F;france;Cancers et autres tumeurs;tumeurs;2017;171217;;261.9;;;s2;
@@ -17,8 +17,8 @@ p4-mortalite-causes;F;france;Cancers et autres tumeurs;tumeurs;2019;171073;;252.
 p4-mortalite-causes;F;france;Cancers et autres tumeurs;tumeurs;2020;170805;;248;;;s3;
 p4-mortalite-causes;F;france;Cancers et autres tumeurs;tumeurs;2021;169910;;232.4;;;s3;
 p4-mortalite-causes;F;france;Cancers et autres tumeurs;tumeurs;2022;171630;;230.7;;;s3;
-p4-mortalite-causes;F;france;Cancers et autres tumeurs;tumeurs;2023;171870;;226.8;;;s3;donnée provisoire
-p4-mortalite-causes;F;france;Cancers et autres tumeurs;tumeurs;2024;173502;;224.6;;;s3;donnée provisoire
+p4-mortalite-causes;F;france;Cancers et autres tumeurs;tumeurs;2023;171870;;226.8;;;s3;taux provisoire
+p4-mortalite-causes;F;france;Cancers et autres tumeurs;tumeurs;2024;173502;;224.6;;;s3;taux provisoire
 p4-mortalite-causes;F;france;Maladies cardiovasculaires (cœur et vaisseaux);appareil-circulatoire;2015;144787;;213;;;s1;
 p4-mortalite-causes;F;france;Maladies cardiovasculaires (cœur et vaisseaux);appareil-circulatoire;2016;143530;;204.4;;;s2;
 p4-mortalite-causes;F;france;Maladies cardiovasculaires (cœur et vaisseaux);appareil-circulatoire;2017;143622;;198.4;;;s2;
@@ -27,8 +27,8 @@ p4-mortalite-causes;F;france;Maladies cardiovasculaires (cœur et vaisseaux);app
 p4-mortalite-causes;F;france;Maladies cardiovasculaires (cœur et vaisseaux);appareil-circulatoire;2020;134761;;176.1;;;s3;
 p4-mortalite-causes;F;france;Maladies cardiovasculaires (cœur et vaisseaux);appareil-circulatoire;2021;137716;;170.4;;;s3;
 p4-mortalite-causes;F;france;Maladies cardiovasculaires (cœur et vaisseaux);appareil-circulatoire;2022;140173;;170;;;s3;
-p4-mortalite-causes;F;france;Maladies cardiovasculaires (cœur et vaisseaux);appareil-circulatoire;2023;136239;;161.7;;;s3;donnée provisoire
-p4-mortalite-causes;F;france;Maladies cardiovasculaires (cœur et vaisseaux);appareil-circulatoire;2024;136081;;158;;;s3;donnée provisoire
+p4-mortalite-causes;F;france;Maladies cardiovasculaires (cœur et vaisseaux);appareil-circulatoire;2023;136239;;161.7;;;s3;taux provisoire
+p4-mortalite-causes;F;france;Maladies cardiovasculaires (cœur et vaisseaux);appareil-circulatoire;2024;136081;;158;;;s3;taux provisoire
 p4-mortalite-causes;F;france;Maladies respiratoires;appareil-respiratoire;2015;42734;;65.4;;;s1;
 p4-mortalite-causes;F;france;Maladies respiratoires;appareil-respiratoire;2016;41333;;61.2;;;s2;
 p4-mortalite-causes;F;france;Maladies respiratoires;appareil-respiratoire;2017;44757;;64;;;s2;
@@ -37,8 +37,8 @@ p4-mortalite-causes;F;france;Maladies respiratoires;appareil-respiratoire;2019;4
 p4-mortalite-causes;F;france;Maladies respiratoires;appareil-respiratoire;2020;38709;;53;;;s3;
 p4-mortalite-causes;F;france;Maladies respiratoires;appareil-respiratoire;2021;36349;;45.6;;;s3;
 p4-mortalite-causes;F;france;Maladies respiratoires;appareil-respiratoire;2022;45071;;55.1;;;s3;
-p4-mortalite-causes;F;france;Maladies respiratoires;appareil-respiratoire;2023;47048;;56;;;s3;donnée provisoire
-p4-mortalite-causes;F;france;Maladies respiratoires;appareil-respiratoire;2024;52667;;61.3;;;s3;donnée provisoire
+p4-mortalite-causes;F;france;Maladies respiratoires;appareil-respiratoire;2023;47048;;56;;;s3;taux provisoire
+p4-mortalite-causes;F;france;Maladies respiratoires;appareil-respiratoire;2024;52667;;61.3;;;s3;taux provisoire
 p4-mortalite-causes;F;france;Causes externes (accidents, suicides, agressions…);causes-externes;2015;38991;;59.9;;;s1;
 p4-mortalite-causes;F;france;Causes externes (accidents, suicides, agressions…);causes-externes;2016;38461;;58;;;s2;
 p4-mortalite-causes;F;france;Causes externes (accidents, suicides, agressions…);causes-externes;2017;39402;;57.9;;;s2;
@@ -47,8 +47,8 @@ p4-mortalite-causes;F;france;Causes externes (accidents, suicides, agressions…
 p4-mortalite-causes;F;france;Causes externes (accidents, suicides, agressions…);causes-externes;2020;40032;;56.4;;;s3;
 p4-mortalite-causes;F;france;Causes externes (accidents, suicides, agressions…);causes-externes;2021;40904;;54.5;;;s3;
 p4-mortalite-causes;F;france;Causes externes (accidents, suicides, agressions…);causes-externes;2022;44800;;58.9;;;s3;
-p4-mortalite-causes;F;france;Causes externes (accidents, suicides, agressions…);causes-externes;2023;45269;;58.7;;;s3;donnée provisoire
-p4-mortalite-causes;F;france;Causes externes (accidents, suicides, agressions…);causes-externes;2024;46583;;59.4;;;s3;donnée provisoire
+p4-mortalite-causes;F;france;Causes externes (accidents, suicides, agressions…);causes-externes;2023;45269;;58.7;;;s3;taux provisoire
+p4-mortalite-causes;F;france;Causes externes (accidents, suicides, agressions…);causes-externes;2024;46583;;59.4;;;s3;taux provisoire
 p4-mortalite-causes;F;france;Suicides;suicides;2015;9118;;14.8;;;s1;
 p4-mortalite-causes;F;france;Suicides;suicides;2016;8592;;13.9;;;s2;
 p4-mortalite-causes;F;france;Suicides;suicides;2017;8367;;13.4;;;s2;
@@ -57,8 +57,8 @@ p4-mortalite-causes;F;france;Suicides;suicides;2019;8822;;13.9;;;s3;
 p4-mortalite-causes;F;france;Suicides;suicides;2020;8986;;14.1;;;s3;
 p4-mortalite-causes;F;france;Suicides;suicides;2021;8951;;13.3;;;s3;
 p4-mortalite-causes;F;france;Suicides;suicides;2022;9200;;13.5;;;s3;
-p4-mortalite-causes;F;france;Suicides;suicides;2023;8868;;12.9;;;s3;donnée provisoire
-p4-mortalite-causes;F;france;Suicides;suicides;2024;8744;;12.6;;;s3;donnée provisoire
+p4-mortalite-causes;F;france;Suicides;suicides;2023;8868;;12.9;;;s3;taux provisoire
+p4-mortalite-causes;F;france;Suicides;suicides;2024;8744;;12.6;;;s3;taux provisoire
 p4-mortalite-causes;F;france;Accidents de transport;accidents-transport;2015;3199;;5;;;s1;
 p4-mortalite-causes;F;france;Accidents de transport;accidents-transport;2016;3186;;5;;;s2;
 p4-mortalite-causes;F;france;Accidents de transport;accidents-transport;2017;3054;;4.8;;;s2;
@@ -67,10 +67,10 @@ p4-mortalite-causes;F;france;Accidents de transport;accidents-transport;2019;256
 p4-mortalite-causes;F;france;Accidents de transport;accidents-transport;2020;2144;;3.3;;;s3;
 p4-mortalite-causes;F;france;Accidents de transport;accidents-transport;2021;2377;;3.5;;;s3;
 p4-mortalite-causes;F;france;Accidents de transport;accidents-transport;2022;2531;;3.7;;;s3;
-p4-mortalite-causes;F;france;Accidents de transport;accidents-transport;2023;2450;;3.6;;;s3;donnée provisoire
-p4-mortalite-causes;F;france;Accidents de transport;accidents-transport;2024;2420;;3.5;;;s3;donnée provisoire
+p4-mortalite-causes;F;france;Accidents de transport;accidents-transport;2023;2450;;3.6;;;s3;taux provisoire
+p4-mortalite-causes;F;france;Accidents de transport;accidents-transport;2024;2420;;3.5;;;s3;taux provisoire
 p4-mortalite-causes;F;france;COVID-19;covid-19;2020;69249;;93.4;;;s3;
 p4-mortalite-causes;F;france;COVID-19;covid-19;2021;60895;;77.5;;;s3;
 p4-mortalite-causes;F;france;COVID-19;covid-19;2022;41291;;49.9;;;s3;
-p4-mortalite-causes;F;france;COVID-19;covid-19;2023;14222;;16.6;;;s3;donnée provisoire
-p4-mortalite-causes;F;france;COVID-19;covid-19;2024;8549;;9.7;;;s3;donnée provisoire
+p4-mortalite-causes;F;france;COVID-19;covid-19;2023;14222;;16.6;;;s3;taux provisoire
+p4-mortalite-causes;F;france;COVID-19;covid-19;2024;8549;;9.7;;;s3;taux provisoire
