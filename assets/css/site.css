@@ -110,6 +110,7 @@ main { padding-bottom: 3rem; }
 .chiffre-valeur { font: 800 2rem/1.1 var(--titres); font-variant-numeric: tabular-nums; }
 .chiffre-unite { color: var(--discret); }
 .chiffre-contexte { display: block; margin: 0.25rem 0 0; color: var(--discret); font-size: 0.95rem; }
+.chiffre-reperes { margin: 0.25rem 0 0; font-size: 0.95rem; }
 .chiffre-grand { background: var(--surface); border: 1px solid var(--trait); border-left: 6px solid var(--lien); border-radius: var(--rayon); padding: 1rem 1.25rem; max-width: 40rem; }
 .chiffre-grand .chiffre-valeur { font-size: clamp(2.2rem, 1.8rem + 2vw, 3rem); }
 .vide { padding: 1rem 1.25rem; background: var(--surface); border: 1px dashed var(--trait-fort); border-radius: var(--rayon); }
@@ -203,3 +204,4 @@ thead th { background: var(--surface-2); font-weight: 700; }
   .carte-svg path { stroke: CanvasText; } .pastille { forced-color-adjust: none; }
 }
 .avertissement-licence { padding: 0.75rem 1rem; border-radius: 8px; background: var(--alerte-fond); color: var(--encre); border-left: 4px solid var(--alerte); }
+td a { display: inline-block; padding-block: 0.15rem; } /* cible d'au moins 24 px (liens de tableau, page Corrections) */
