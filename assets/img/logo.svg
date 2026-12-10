@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Toutes proportions gardées">
+  <rect width="64" height="64" rx="14" fill="#4b2fd8"/>
+  <!-- Trois barres partant d'une même ligne de base : comparer en proportion. -->
+  <rect x="14" y="34" width="9" height="16" rx="2" fill="#efecfd"/>
+  <rect x="27.5" y="22" width="9" height="28" rx="2" fill="#efecfd"/>
+  <rect x="41" y="14" width="9" height="36" rx="2" fill="#ffd23f"/>
+  <rect x="11" y="50" width="42" height="3" rx="1.5" fill="#ffffff"/>
+</svg>

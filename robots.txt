@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tuzilucas.github.io/Toutes-proportions-gard-es-/sitemap.xml

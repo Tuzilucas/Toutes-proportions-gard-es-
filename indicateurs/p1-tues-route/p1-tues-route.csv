@@ -1,0 +1,2143 @@
+﻿indicateur;territoire;niveau;libelle;composante;annee;nombre;raison_absence;taux;raison_absence_taux;denominateur;periode_de_serie;remarques
+p1-tues-route;FM;france_metropolitaine;France métropolitaine;;2005;5318;;87.23286207247696;;60963264;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine;;2006;4709;;76.69414458202937;;61399733;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine;;2007;4620;;74.76304242084156;;61795238;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine;;2008;4275;;68.80195090466599;;62134866;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine;;2009;4273;;68.40553110507399;;62465709;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine;;2010;3992;;63.60208800301633;;62765235;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine;;2011;3963;;62.834602582792314;;63070344;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine;;2012;3653;;57.640142507639055;;63375971;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine;;2013;3268;;51.304702284762605;;63697865;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine;;2014;3384;;52.851911972579224;;64027958;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine;;2015;3461;;53.82512923124263;;64300821;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine;;2016;3477;;53.93307198931228;;64468792;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine;;2017;3448;;53.34229962521311;;64639133;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine;;2018;3248;;50.08941685725088;;64844037;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine;;2019;3244;;49.8335032547238;;65096768;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine;;2020;2541;;38.931100593091806;;65269154;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine;;2021;2944;;44.94298797257555;;65505213;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine;;2022;3267;;49.61557798541466;;65846255;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine;;2023;3167;;47.86459593976134;;66165815;s1;
+p1-tues-route;FM;france_metropolitaine;France métropolitaine;;2024;3193;;48.101945875112015;;66379851;s1;population provisoire
+p1-tues-route;FM;france_metropolitaine;France métropolitaine;;2025;3263;;49.00978088332267;;66578547;s1;population provisoire
+p1-tues-route;01;departement;Ain (01);;2005;77;;137.75386068612156;;558968;s1;
+p1-tues-route;01;departement;Ain (01);;2006;68;;119.98447259766384;;566740;s1;
+p1-tues-route;01;departement;Ain (01);;2007;49;;85.30982264261975;;574377;s1;
+p1-tues-route;01;departement;Ain (01);;2008;49;;84.28584943795099;;581355;s1;
+p1-tues-route;01;departement;Ain (01);;2009;51;;86.60905183466842;;588853;s1;
+p1-tues-route;01;departement;Ain (01);;2010;54;;90.40062543840118;;597341;s1;
+p1-tues-route;01;departement;Ain (01);;2011;45;;74.52465689676016;;603827;s1;
+p1-tues-route;01;departement;Ain (01);;2012;39;;63.70560821704337;;612191;s1;
+p1-tues-route;01;departement;Ain (01);;2013;39;;62.954300020823354;;619497;s1;
+p1-tues-route;01;departement;Ain (01);;2014;43;;68.67616314262123;;626127;s1;
+p1-tues-route;01;departement;Ain (01);;2015;38;;60.138286407006426;;631877;s1;
+p1-tues-route;01;departement;Ain (01);;2016;59;;92.41492736030074;;638425;s1;
+p1-tues-route;01;departement;Ain (01);;2017;44;;68.39201056967435;;643350;s1;
+p1-tues-route;01;departement;Ain (01);;2018;36;;55.586951889493136;;647634;s1;
+p1-tues-route;01;departement;Ain (01);;2019;34;;52.11271059665988;;652432;s1;
+p1-tues-route;01;departement;Ain (01);;2020;43;;65.36384862340694;;657856;s1;
+p1-tues-route;01;departement;Ain (01);;2021;35;;52.774267870121015;;663202;s1;
+p1-tues-route;01;departement;Ain (01);;2022;45;;67.03521136202143;;671289;s1;
+p1-tues-route;01;departement;Ain (01);;2023;41;;60.35233990437834;;679344;s1;
+p1-tues-route;01;departement;Ain (01);;2024;44;;64.15237939717176;;685867;s1;population provisoire
+p1-tues-route;01;departement;Ain (01);;2025;51;;73.68174686419154;;692166;s1;population provisoire
+p1-tues-route;02;departement;Aisne (02);;2005;60;;111.77388887439967;;536798;s1;
+p1-tues-route;02;departement;Aisne (02);;2006;55;;102.40922353326718;;537061;s1;
+p1-tues-route;02;departement;Aisne (02);;2007;69;;128.2957123201071;;537820;s1;
+p1-tues-route;02;departement;Aisne (02);;2008;51;;94.65654522170048;;538790;s1;
+p1-tues-route;02;departement;Aisne (02);;2009;49;;90.76259099412822;;539870;s1;
+p1-tues-route;02;departement;Aisne (02);;2010;41;;75.85456644489999;;540508;s1;
+p1-tues-route;02;departement;Aisne (02);;2011;49;;90.52248098104201;;541302;s1;
+p1-tues-route;02;departement;Aisne (02);;2012;38;;70.25484018872669;;540888;s1;
+p1-tues-route;02;departement;Aisne (02);;2013;41;;75.91650665565568;;540067;s1;
+p1-tues-route;02;departement;Aisne (02);;2014;31;;57.43048595454099;;539783;s1;
+p1-tues-route;02;departement;Aisne (02);;2015;36;;66.8326343753655;;538659;s1;
+p1-tues-route;02;departement;Aisne (02);;2016;35;;65.2819433874987;;536136;s1;
+p1-tues-route;02;departement;Aisne (02);;2017;40;;74.83769574734794;;534490;s1;
+p1-tues-route;02;departement;Aisne (02);;2018;31;;58.12688912389653;;533316;s1;
+p1-tues-route;02;departement;Aisne (02);;2019;31;;58.3425081632461;;531345;s1;
+p1-tues-route;02;departement;Aisne (02);;2020;32;;60.448756455738284;;529374;s1;
+p1-tues-route;02;departement;Aisne (02);;2021;39;;73.93813463565562;;527468;s1;
+p1-tues-route;02;departement;Aisne (02);;2022;29;;55.17944736832091;;525558;s1;
+p1-tues-route;02;departement;Aisne (02);;2023;30;;57.32389145147915;;523342;s1;
+p1-tues-route;02;departement;Aisne (02);;2024;30;;57.57306501726232;;521077;s1;population provisoire
+p1-tues-route;02;departement;Aisne (02);;2025;44;;84.84659157743313;;518583;s1;population provisoire
+p1-tues-route;03;departement;Allier (03);;2005;48;;139.7144004796861;;343558;s1;
+p1-tues-route;03;departement;Allier (03);;2006;42;;122.33876769906995;;343309;s1;
+p1-tues-route;03;departement;Allier (03);;2007;38;;110.75036285316251;;343114;s1;
+p1-tues-route;03;departement;Allier (03);;2008;24;;70.01023899745338;;342807;s1;
+p1-tues-route;03;departement;Allier (03);;2009;36;;104.94219434128368;;343046;s1;
+p1-tues-route;03;departement;Allier (03);;2010;42;;122.4818318616072;;342908;s1;
+p1-tues-route;03;departement;Allier (03);;2011;45;;131.29907302854443;;342729;s1;
+p1-tues-route;03;departement;Allier (03);;2012;22;;64.15658873585274;;342911;s1;
+p1-tues-route;03;departement;Allier (03);;2013;30;;87.35379159132403;;343431;s1;
+p1-tues-route;03;departement;Allier (03);;2014;25;;72.8731249744944;;343062;s1;
+p1-tues-route;03;departement;Allier (03);;2015;30;;87.81867200604192;;341613;s1;
+p1-tues-route;03;departement;Allier (03);;2016;41;;120.80710935105957;;339384;s1;
+p1-tues-route;03;departement;Allier (03);;2017;25;;73.96712309312755;;337988;s1;
+p1-tues-route;03;departement;Allier (03);;2018;25;;74.1463530374795;;337171;s1;
+p1-tues-route;03;departement;Allier (03);;2019;23;;68.45747451447279;;335975;s1;
+p1-tues-route;03;departement;Allier (03);;2020;28;;83.42569749842087;;335628;s1;
+p1-tues-route;03;departement;Allier (03);;2021;26;;77.64160634511097;;334872;s1;
+p1-tues-route;03;departement;Allier (03);;2022;22;;65.72755926683895;;334715;s1;
+p1-tues-route;03;departement;Allier (03);;2023;20;;60.006360674231466;;333298;s1;
+p1-tues-route;03;departement;Allier (03);;2024;27;;81.2712020010776;;332221;s1;population provisoire
+p1-tues-route;03;departement;Allier (03);;2025;22;;66.42331579153948;;331209;s1;population provisoire
+p1-tues-route;04;departement;Alpes-de-Haute-Provence (04);;2005;28;;183.75597206909225;;152376;s1;
+p1-tues-route;04;departement;Alpes-de-Haute-Provence (04);;2006;27;;174.75615044562818;;154501;s1;
+p1-tues-route;04;departement;Alpes-de-Haute-Provence (04);;2007;25;;160.1876117308592;;156067;s1;
+p1-tues-route;04;departement;Alpes-de-Haute-Provence (04);;2008;14;;88.62722755040673;;157965;s1;petit effectif (moins de 20)
+p1-tues-route;04;departement;Alpes-de-Haute-Provence (04);;2009;19;;119.15961116337411;;159450;s1;petit effectif (moins de 20)
+p1-tues-route;04;departement;Alpes-de-Haute-Provence (04);;2010;19;;118.63951694984047;;160149;s1;petit effectif (moins de 20)
+p1-tues-route;04;departement;Alpes-de-Haute-Provence (04);;2011;28;;173.95734317434875;;160959;s1;
+p1-tues-route;04;departement;Alpes-de-Haute-Provence (04);;2012;12;;74.42275847954305;;161241;s1;petit effectif (moins de 20)
+p1-tues-route;04;departement;Alpes-de-Haute-Provence (04);;2013;19;;117.34479606709651;;161916;s1;petit effectif (moins de 20)
+p1-tues-route;04;departement;Alpes-de-Haute-Provence (04);;2014;20;;123.77156719558383;;161588;s1;
+p1-tues-route;04;departement;Alpes-de-Haute-Provence (04);;2015;22;;135.97117411108846;;161799;s1;
+p1-tues-route;04;departement;Alpes-de-Haute-Provence (04);;2016;26;;159.93602558976409;;162565;s1;
+p1-tues-route;04;departement;Alpes-de-Haute-Provence (04);;2017;30;;183.02168807003628;;163915;s1;
+p1-tues-route;04;departement;Alpes-de-Haute-Provence (04);;2018;19;;115.80564156325426;;164068;s1;petit effectif (moins de 20)
+p1-tues-route;04;departement;Alpes-de-Haute-Provence (04);;2019;17;;103.46422572242375;;164308;s1;petit effectif (moins de 20)
+p1-tues-route;04;departement;Alpes-de-Haute-Provence (04);;2020;15;;90.66128340112782;;165451;s1;petit effectif (moins de 20)
+p1-tues-route;04;departement;Alpes-de-Haute-Provence (04);;2021;17;;102.36215731257188;;166077;s1;petit effectif (moins de 20)
+p1-tues-route;04;departement;Alpes-de-Haute-Provence (04);;2022;17;;101.68741289276763;;167179;s1;petit effectif (moins de 20)
+p1-tues-route;04;departement;Alpes-de-Haute-Provence (04);;2023;14;;83.30655622597497;;168054;s1;petit effectif (moins de 20)
+p1-tues-route;04;departement;Alpes-de-Haute-Provence (04);;2024;11;;65.1523676962715;;168835;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;04;departement;Alpes-de-Haute-Provence (04);;2025;27;;159.23285150651972;;169563;s1;population provisoire
+p1-tues-route;05;departement;Hautes-Alpes (05);;2005;8;;61.798490571867774;;129453;s1;petit effectif (moins de 20)
+p1-tues-route;05;departement;Hautes-Alpes (05);;2006;16;;122.36906510034264;;130752;s1;petit effectif (moins de 20)
+p1-tues-route;05;departement;Hautes-Alpes (05);;2007;11;;83.03014749173472;;132482;s1;petit effectif (moins de 20)
+p1-tues-route;05;departement;Hautes-Alpes (05);;2008;14;;104.31802093811706;;134205;s1;petit effectif (moins de 20)
+p1-tues-route;05;departement;Hautes-Alpes (05);;2009;11;;80.98000530050943;;135836;s1;petit effectif (moins de 20)
+p1-tues-route;05;departement;Hautes-Alpes (05);;2010;15;;109.51223251637208;;136971;s1;petit effectif (moins de 20)
+p1-tues-route;05;departement;Hautes-Alpes (05);;2011;17;;122.6506980267667;;138605;s1;petit effectif (moins de 20)
+p1-tues-route;05;departement;Hautes-Alpes (05);;2012;20;;143.31369935652148;;139554;s1;
+p1-tues-route;05;departement;Hautes-Alpes (05);;2013;12;;86.15799941125367;;139279;s1;petit effectif (moins de 20)
+p1-tues-route;05;departement;Hautes-Alpes (05);;2014;8;;57.19065218789989;;139883;s1;petit effectif (moins de 20)
+p1-tues-route;05;departement;Hautes-Alpes (05);;2015;10;;70.96426239745664;;140916;s1;petit effectif (moins de 20)
+p1-tues-route;05;departement;Hautes-Alpes (05);;2016;11;;77.95502703622074;;141107;s1;petit effectif (moins de 20)
+p1-tues-route;05;departement;Hautes-Alpes (05);;2017;12;;84.93530760737238;;141284;s1;petit effectif (moins de 20)
+p1-tues-route;05;departement;Hautes-Alpes (05);;2018;19;;135.04100982245663;;140698;s1;petit effectif (moins de 20)
+p1-tues-route;05;departement;Hautes-Alpes (05);;2019;18;;127.4606996176179;;141220;s1;petit effectif (moins de 20)
+p1-tues-route;05;departement;Hautes-Alpes (05);;2020;3;;21.336367838981545;;140605;s1;petit effectif (moins de 20)
+p1-tues-route;05;departement;Hautes-Alpes (05);;2021;16;;113.49449551696743;;140976;s1;petit effectif (moins de 20)
+p1-tues-route;05;departement;Hautes-Alpes (05);;2022;13;;91.75801294493813;;141677;s1;petit effectif (moins de 20)
+p1-tues-route;05;departement;Hautes-Alpes (05);;2023;13;;90.61317236716458;;143467;s1;petit effectif (moins de 20)
+p1-tues-route;05;departement;Hautes-Alpes (05);;2024;13;;90.1125713968835;;144264;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;05;departement;Hautes-Alpes (05);;2025;17;;117.16784638606116;;145091;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;06;departement;Alpes-Maritimes (06);;2005;73;;68.6412787964269;;1063500;s1;
+p1-tues-route;06;departement;Alpes-Maritimes (06);;2006;56;;52.18117303276978;;1073184;s1;
+p1-tues-route;06;departement;Alpes-Maritimes (06);;2007;89;;82.21974844452245;;1082465;s1;
+p1-tues-route;06;departement;Alpes-Maritimes (06);;2008;65;;59.939433507803194;;1084428;s1;
+p1-tues-route;06;departement;Alpes-Maritimes (06);;2009;75;;69.50236308034474;;1079100;s1;
+p1-tues-route;06;departement;Alpes-Maritimes (06);;2010;60;;55.62101324799834;;1078729;s1;
+p1-tues-route;06;departement;Alpes-Maritimes (06);;2011;61;;56.416498033746315;;1081244;s1;
+p1-tues-route;06;departement;Alpes-Maritimes (06);;2012;61;;56.37635002874269;;1082014;s1;
+p1-tues-route;06;departement;Alpes-Maritimes (06);;2013;48;;44.41273868377297;;1080771;s1;
+p1-tues-route;06;departement;Alpes-Maritimes (06);;2014;56;;51.69332565318209;;1083312;s1;
+p1-tues-route;06;departement;Alpes-Maritimes (06);;2015;56;;51.73496914378626;;1082440;s1;
+p1-tues-route;06;departement;Alpes-Maritimes (06);;2016;59;;54.442910610277345;;1083704;s1;
+p1-tues-route;06;departement;Alpes-Maritimes (06);;2017;55;;50.770324283907655;;1083310;s1;
+p1-tues-route;06;departement;Alpes-Maritimes (06);;2018;57;;52.47560574801214;;1086219;s1;
+p1-tues-route;06;departement;Alpes-Maritimes (06);;2019;58;;53.00274243500082;;1094283;s1;
+p1-tues-route;06;departement;Alpes-Maritimes (06);;2020;43;;39.18316764017094;;1097410;s1;
+p1-tues-route;06;departement;Alpes-Maritimes (06);;2021;52;;47.10396660691106;;1103941;s1;
+p1-tues-route;06;departement;Alpes-Maritimes (06);;2022;52;;46.65438699275691;;1114579;s1;
+p1-tues-route;06;departement;Alpes-Maritimes (06);;2023;54;;47.85460706936614;;1128418;s1;
+p1-tues-route;06;departement;Alpes-Maritimes (06);;2024;55;;48.370443724066845;;1137058;s1;population provisoire
+p1-tues-route;06;departement;Alpes-Maritimes (06);;2025;51;;44.52165411039624;;1145510;s1;population provisoire
+p1-tues-route;07;departement;Ardèche (07);;2005;30;;98.97168420115005;;303117;s1;
+p1-tues-route;07;departement;Ardèche (07);;2006;37;;120.82106074360465;;306238;s1;
+p1-tues-route;07;departement;Ardèche (07);;2007;41;;132.4905640866553;;309456;s1;
+p1-tues-route;07;departement;Ardèche (07);;2008;15;;48.16151445487587;;311452;s1;petit effectif (moins de 20)
+p1-tues-route;07;departement;Ardèche (07);;2009;32;;102.04797530438998;;313578;s1;
+p1-tues-route;07;departement;Ardèche (07);;2010;25;;79.34241010504935;;315090;s1;
+p1-tues-route;07;departement;Ardèche (07);;2011;35;;110.31370064643829;;317277;s1;
+p1-tues-route;07;departement;Ardèche (07);;2012;28;;87.93776518732314;;318407;s1;
+p1-tues-route;07;departement;Ardèche (07);;2013;13;;40.576941684692194;;320379;s1;petit effectif (moins de 20)
+p1-tues-route;07;departement;Ardèche (07);;2014;26;;80.64991423191813;;322381;s1;
+p1-tues-route;07;departement;Ardèche (07);;2015;28;;86.36404294760479;;324209;s1;
+p1-tues-route;07;departement;Ardèche (07);;2016;25;;76.8859351021199;;325157;s1;
+p1-tues-route;07;departement;Ardèche (07);;2017;20;;61.40393967676966;;325712;s1;
+p1-tues-route;07;departement;Ardèche (07);;2018;12;;36.741517302192854;;326606;s1;petit effectif (moins de 20)
+p1-tues-route;07;departement;Ardèche (07);;2019;33;;100.52455540730722;;328278;s1;
+p1-tues-route;07;departement;Ardèche (07);;2020;20;;60.73028163668109;;329325;s1;
+p1-tues-route;07;departement;Ardèche (07);;2021;21;;63.364663639243844;;331415;s1;
+p1-tues-route;07;departement;Ardèche (07);;2022;15;;45.01408940998533;;333229;s1;petit effectif (moins de 20)
+p1-tues-route;07;departement;Ardèche (07);;2023;26;;77.7905101561495;;334231;s1;
+p1-tues-route;07;departement;Ardèche (07);;2024;24;;71.51114978010321;;335612;s1;population provisoire
+p1-tues-route;07;departement;Ardèche (07);;2025;19;;56.420169913795924;;336759;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;08;departement;Ardennes (08);;2005;26;;90.7741991795409;;286425;s1;
+p1-tues-route;08;departement;Ardennes (08);;2006;25;;87.51877277676061;;285653;s1;
+p1-tues-route;08;departement;Ardennes (08);;2007;17;;59.70170220088569;;284749;s1;petit effectif (moins de 20)
+p1-tues-route;08;departement;Ardennes (08);;2008;21;;73.89240562004525;;284197;s1;
+p1-tues-route;08;departement;Ardennes (08);;2009;28;;98.83655258104596;;283296;s1;
+p1-tues-route;08;departement;Ardennes (08);;2010;15;;52.9567519858782;;283250;s1;petit effectif (moins de 20)
+p1-tues-route;08;departement;Ardennes (08);;2011;20;;70.64391932464413;;283110;s1;
+p1-tues-route;08;departement;Ardennes (08);;2012;18;;63.65417394563933;;282778;s1;petit effectif (moins de 20)
+p1-tues-route;08;departement;Ardennes (08);;2013;11;;39.15886752555116;;280907;s1;petit effectif (moins de 20)
+p1-tues-route;08;departement;Ardennes (08);;2014;12;;42.900809752784085;;279715;s1;petit effectif (moins de 20)
+p1-tues-route;08;departement;Ardennes (08);;2015;9;;32.403006999049516;;277752;s1;petit effectif (moins de 20)
+p1-tues-route;08;departement;Ardennes (08);;2016;17;;61.734895831441946;;275371;s1;petit effectif (moins de 20)
+p1-tues-route;08;departement;Ardennes (08);;2017;18;;65.79452370247716;;273579;s1;petit effectif (moins de 20)
+p1-tues-route;08;departement;Ardennes (08);;2018;12;;44.14280196435468;;271845;s1;petit effectif (moins de 20)
+p1-tues-route;08;departement;Ardennes (08);;2019;22;;81.30622140423236;;270582;s1;
+p1-tues-route;08;departement;Ardennes (08);;2020;14;;51.90933663575589;;269701;s1;petit effectif (moins de 20)
+p1-tues-route;08;departement;Ardennes (08);;2021;12;;44.63306045176096;;268859;s1;petit effectif (moins de 20)
+p1-tues-route;08;departement;Ardennes (08);;2022;16;;59.87934312360593;;267204;s1;petit effectif (moins de 20)
+p1-tues-route;08;departement;Ardennes (08);;2023;19;;71.45731553670086;;265893;s1;petit effectif (moins de 20)
+p1-tues-route;08;departement;Ardennes (08);;2024;13;;49.166811645726646;;264406;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;08;departement;Ardennes (08);;2025;17;;64.64074952850277;;262992;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;09;departement;Ariège (09);;2005;24;;165.6451880072884;;144888;s1;
+p1-tues-route;09;departement;Ariège (09);;2006;14;;95.70097546637136;;146289;s1;petit effectif (moins de 20)
+p1-tues-route;09;departement;Ariège (09);;2007;21;;141.34941575574823;;148568;s1;
+p1-tues-route;09;departement;Ariège (09);;2008;13;;86.55068874375004;;150201;s1;petit effectif (moins de 20)
+p1-tues-route;09;departement;Ariège (09);;2009;9;;59.55650257747308;;151117;s1;petit effectif (moins de 20)
+p1-tues-route;09;departement;Ariège (09);;2010;19;;124.96875781054737;;152038;s1;petit effectif (moins de 20)
+p1-tues-route;09;departement;Ariège (09);;2011;17;;111.63206072784104;;152286;s1;petit effectif (moins de 20)
+p1-tues-route;09;departement;Ariège (09);;2012;10;;65.63144008505834;;152366;s1;petit effectif (moins de 20)
+p1-tues-route;09;departement;Ariège (09);;2013;11;;72.04422205339132;;152684;s1;petit effectif (moins de 20)
+p1-tues-route;09;departement;Ariège (09);;2014;14;;91.7587531296289;;152574;s1;petit effectif (moins de 20)
+p1-tues-route;09;departement;Ariège (09);;2015;6;;39.34452029193634;;152499;s1;petit effectif (moins de 20)
+p1-tues-route;09;departement;Ariège (09);;2016;26;;169.8602572729589;;153067;s1;
+p1-tues-route;09;departement;Ariège (09);;2017;17;;111.000111000111;;153153;s1;petit effectif (moins de 20)
+p1-tues-route;09;departement;Ariège (09);;2018;12;;78.39755399631531;;153066;s1;petit effectif (moins de 20)
+p1-tues-route;09;departement;Ariège (09);;2019;11;;71.76081468095794;;153287;s1;petit effectif (moins de 20)
+p1-tues-route;09;departement;Ariège (09);;2020;10;;64.95446691868999;;153954;s1;petit effectif (moins de 20)
+p1-tues-route;09;departement;Ariège (09);;2021;12;;77.62167197081425;;154596;s1;petit effectif (moins de 20)
+p1-tues-route;09;departement;Ariège (09);;2022;18;;115.87560110468073;;155339;s1;petit effectif (moins de 20)
+p1-tues-route;09;departement;Ariège (09);;2023;8;;51.373601674779415;;155722;s1;petit effectif (moins de 20)
+p1-tues-route;09;departement;Ariège (09);;2024;15;;96.05655810141012;;156158;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;09;departement;Ariège (09);;2025;18;;114.95280548708058;;156586;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;10;departement;Aube (10);;2005;41;;137.36125675499108;;298483;s1;
+p1-tues-route;10;departement;Aube (10);;2006;34;;113.4452659957825;;299704;s1;
+p1-tues-route;10;departement;Aube (10);;2007;34;;113.01688605238665;;300840;s1;
+p1-tues-route;10;departement;Aube (10);;2008;17;;56.41711496148702;;301327;s1;petit effectif (moins de 20)
+p1-tues-route;10;departement;Aube (10);;2009;29;;95.61553323793761;;303298;s1;
+p1-tues-route;10;departement;Aube (10);;2010;16;;52.7483540865139;;303327;s1;petit effectif (moins de 20)
+p1-tues-route;10;departement;Aube (10);;2011;34;;111.84320897903598;;303997;s1;
+p1-tues-route;10;departement;Aube (10);;2012;22;;71.98811541658213;;305606;s1;
+p1-tues-route;10;departement;Aube (10);;2013;23;;75.0209569412325;;306581;s1;
+p1-tues-route;10;departement;Aube (10);;2014;20;;64.91525313702961;;308094;s1;
+p1-tues-route;10;departement;Aube (10);;2015;24;;77.65582936425761;;309056;s1;
+p1-tues-route;10;departement;Aube (10);;2016;18;;58.26939885403515;;308910;s1;petit effectif (moins de 20)
+p1-tues-route;10;departement;Aube (10);;2017;25;;80.63995871234114;;310020;s1;
+p1-tues-route;10;departement;Aube (10);;2018;18;;58.06077027288562;;310020;s1;petit effectif (moins de 20)
+p1-tues-route;10;departement;Aube (10);;2019;22;;70.91238452562838;;310242;s1;
+p1-tues-route;10;departement;Aube (10);;2020;21;;67.42980076099346;;311435;s1;
+p1-tues-route;10;departement;Aube (10);;2021;22;;70.66479512027469;;311329;s1;
+p1-tues-route;10;departement;Aube (10);;2022;17;;54.64902467564197;;311076;s1;petit effectif (moins de 20)
+p1-tues-route;10;departement;Aube (10);;2023;36;;115.9618227910078;;310447;s1;
+p1-tues-route;10;departement;Aube (10);;2024;36;;116.22538685297167;;309743;s1;population provisoire
+p1-tues-route;10;departement;Aube (10);;2025;30;;97.17102748644464;;308734;s1;population provisoire
+p1-tues-route;11;departement;Aude (11);;2005;59;;175.4714680418871;;336237;s1;
+p1-tues-route;11;departement;Aude (11);;2006;51;;149.5504688847054;;341022;s1;
+p1-tues-route;11;departement;Aude (11);;2007;58;;167.73719630168404;;345779;s1;
+p1-tues-route;11;departement;Aude (11);;2008;58;;166.0763321183036;;349237;s1;
+p1-tues-route;11;departement;Aude (11);;2009;52;;146.90095485620657;;353980;s1;
+p1-tues-route;11;departement;Aude (11);;2010;36;;100.99111558713709;;356467;s1;
+p1-tues-route;11;departement;Aude (11);;2011;51;;141.67965396828043;;359967;s1;
+p1-tues-route;11;departement;Aude (11);;2012;38;;104.87416480147044;;362339;s1;
+p1-tues-route;11;departement;Aude (11);;2013;38;;104.14468437309012;;364877;s1;
+p1-tues-route;11;departement;Aude (11);;2014;36;;98.50114097154959;;365478;s1;
+p1-tues-route;11;departement;Aude (11);;2015;34;;92.65390767855635;;366957;s1;
+p1-tues-route;11;departement;Aude (11);;2016;43;;116.83988859452482;;368025;s1;
+p1-tues-route;11;departement;Aude (11);;2017;28;;75.62253551558365;;370260;s1;
+p1-tues-route;11;departement;Aude (11);;2018;33;;88.51788866059023;;372806;s1;
+p1-tues-route;11;departement;Aude (11);;2019;36;;96.2386719063277;;374070;s1;
+p1-tues-route;11;departement;Aude (11);;2020;27;;71.95836009562467;;375217;s1;
+p1-tues-route;11;departement;Aude (11);;2021;30;;79.78129288244493;;376028;s1;
+p1-tues-route;11;departement;Aude (11);;2022;29;;76.76567674238234;;377773;s1;
+p1-tues-route;11;departement;Aude (11);;2023;30;;79.0205664194201;;379648;s1;
+p1-tues-route;11;departement;Aude (11);;2024;42;;110.336131142373;;380655;s1;population provisoire
+p1-tues-route;11;departement;Aude (11);;2025;57;;149.47447919944617;;381336;s1;population provisoire
+p1-tues-route;12;departement;Aveyron (12);;2005;39;;143.39342375698124;;271979;s1;
+p1-tues-route;12;departement;Aveyron (12);;2006;31;;113.3965183610911;;273377;s1;
+p1-tues-route;12;departement;Aveyron (12);;2007;20;;72.87965746560991;;274425;s1;
+p1-tues-route;12;departement;Aveyron (12);;2008;27;;97.86544588584539;;275889;s1;
+p1-tues-route;12;departement;Aveyron (12);;2009;31;;111.89396783228898;;277048;s1;
+p1-tues-route;12;departement;Aveyron (12);;2010;19;;68.64037860587779;;276805;s1;petit effectif (moins de 20)
+p1-tues-route;12;departement;Aveyron (12);;2011;30;;108.76934734765946;;275813;s1;
+p1-tues-route;12;departement;Aveyron (12);;2012;15;;54.30277052735231;;276229;s1;petit effectif (moins de 20)
+p1-tues-route;12;departement;Aveyron (12);;2013;34;;122.41664866421834;;277740;s1;
+p1-tues-route;12;departement;Aveyron (12);;2014;32;;114.84187709048105;;278644;s1;
+p1-tues-route;12;departement;Aveyron (12);;2015;29;;103.87972876644614;;279169;s1;
+p1-tues-route;12;departement;Aveyron (12);;2016;25;;89.70315432171856;;278697;s1;
+p1-tues-route;12;departement;Aveyron (12);;2017;22;;78.79486830512239;;279206;s1;
+p1-tues-route;12;departement;Aveyron (12);;2018;24;;85.93710835953222;;279274;s1;
+p1-tues-route;12;departement;Aveyron (12);;2019;18;;64.37883367013;;279595;s1;petit effectif (moins de 20)
+p1-tues-route;12;departement;Aveyron (12);;2020;18;;64.38827561043662;;279554;s1;petit effectif (moins de 20)
+p1-tues-route;12;departement;Aveyron (12);;2021;16;;57.214579705273394;;279649;s1;petit effectif (moins de 20)
+p1-tues-route;12;departement;Aveyron (12);;2022;36;;128.69276746646838;;279736;s1;
+p1-tues-route;12;departement;Aveyron (12);;2023;18;;64.37561022713861;;279609;s1;petit effectif (moins de 20)
+p1-tues-route;12;departement;Aveyron (12);;2024;23;;82.38294458135137;;279184;s1;population provisoire
+p1-tues-route;12;departement;Aveyron (12);;2025;24;;86.11688213828218;;278691;s1;population provisoire
+p1-tues-route;13;departement;Bouches-du-Rhône (13);;2005;162;;84.29505141217626;;1921821;s1;
+p1-tues-route;13;departement;Bouches-du-Rhône (13);;2006;136;;70.19699030404072;;1937405;s1;
+p1-tues-route;13;departement;Bouches-du-Rhône (13);;2007;142;;72.48870044095591;;1958926;s1;
+p1-tues-route;13;departement;Bouches-du-Rhône (13);;2008;156;;79.3487300388351;;1966005;s1;
+p1-tues-route;13;departement;Bouches-du-Rhône (13);;2009;139;;70.65524864293633;;1967299;s1;
+p1-tues-route;13;departement;Bouches-du-Rhône (13);;2010;150;;76.06421442400627;;1972018;s1;
+p1-tues-route;13;departement;Bouches-du-Rhône (13);;2011;137;;69.33563304951272;;1975896;s1;
+p1-tues-route;13;departement;Bouches-du-Rhône (13);;2012;130;;65.49831115123862;;1984784;s1;
+p1-tues-route;13;departement;Bouches-du-Rhône (13);;2013;145;;72.74818041749428;;1993177;s1;
+p1-tues-route;13;departement;Bouches-du-Rhône (13);;2014;127;;63.30789220111572;;2006069;s1;
+p1-tues-route;13;departement;Bouches-du-Rhône (13);;2015;128;;63.472480216917205;;2016622;s1;
+p1-tues-route;13;departement;Bouches-du-Rhône (13);;2016;127;;62.880096567984516;;2019717;s1;
+p1-tues-route;13;departement;Bouches-du-Rhône (13);;2017;122;;60.271855711153556;;2024162;s1;
+p1-tues-route;13;departement;Bouches-du-Rhône (13);;2018;100;;49.1555808542945;;2034357;s1;
+p1-tues-route;13;departement;Bouches-du-Rhône (13);;2019;103;;50.41334044667199;;2043110;s1;
+p1-tues-route;13;departement;Bouches-du-Rhône (13);;2020;83;;40.52595858539991;;2048070;s1;
+p1-tues-route;13;departement;Bouches-du-Rhône (13);;2021;100;;48.61583427445486;;2056943;s1;
+p1-tues-route;13;departement;Bouches-du-Rhône (13);;2022;117;;56.52690028219968;;2069811;s1;
+p1-tues-route;13;departement;Bouches-du-Rhône (13);;2023;89;;42.63150381911213;;2087658;s1;
+p1-tues-route;13;departement;Bouches-du-Rhône (13);;2024;115;;54.801544545792886;;2098481;s1;population provisoire
+p1-tues-route;13;departement;Bouches-du-Rhône (13);;2025;99;;46.94250207329384;;2108963;s1;population provisoire
+p1-tues-route;14;departement;Calvados (14);;2005;65;;97.27480881758729;;668210;s1;
+p1-tues-route;14;departement;Calvados (14);;2006;36;;53.623216469477214;;671351;s1;
+p1-tues-route;14;departement;Calvados (14);;2007;42;;62.34534272867752;;673667;s1;
+p1-tues-route;14;departement;Calvados (14);;2008;41;;60.45360849063559;;678206;s1;
+p1-tues-route;14;departement;Calvados (14);;2009;51;;74.89998648862989;;680908;s1;
+p1-tues-route;14;departement;Calvados (14);;2010;37;;54.164440312982634;;683105;s1;
+p1-tues-route;14;departement;Calvados (14);;2011;35;;51.07535511964767;;685262;s1;
+p1-tues-route;14;departement;Calvados (14);;2012;39;;56.69807837128228;;687854;s1;
+p1-tues-route;14;departement;Calvados (14);;2013;26;;37.68416323040242;;689945;s1;
+p1-tues-route;14;departement;Calvados (14);;2014;29;;41.927508783090204;;691670;s1;
+p1-tues-route;14;departement;Calvados (14);;2015;35;;50.46288887062613;;693579;s1;
+p1-tues-route;14;departement;Calvados (14);;2016;33;;47.572436242123516;;693679;s1;
+p1-tues-route;14;departement;Calvados (14);;2017;48;;69.16406580960862;;694002;s1;
+p1-tues-route;14;departement;Calvados (14);;2018;33;;47.54659566375048;;694056;s1;
+p1-tues-route;14;departement;Calvados (14);;2019;38;;54.68373374777847;;694905;s1;
+p1-tues-route;14;departement;Calvados (14);;2020;27;;38.707069201071754;;697547;s1;
+p1-tues-route;14;departement;Calvados (14);;2021;28;;39.96386125118286;;700633;s1;
+p1-tues-route;14;departement;Calvados (14);;2022;33;;46.834751385528065;;704605;s1;
+p1-tues-route;14;departement;Calvados (14);;2023;33;;46.515496003191245;;709441;s1;
+p1-tues-route;14;departement;Calvados (14);;2024;32;;44.89570867174643;;712763;s1;population provisoire
+p1-tues-route;14;departement;Calvados (14);;2025;38;;53.11112384535718;;715481;s1;population provisoire
+p1-tues-route;15;departement;Cantal (15);;2005;18;;120.13615430821598;;149830;s1;petit effectif (moins de 20)
+p1-tues-route;15;departement;Cantal (15);;2006;19;;126.93577050012695;;149682;s1;petit effectif (moins de 20)
+p1-tues-route;15;departement;Cantal (15);;2007;11;;73.79727218446634;;149057;s1;petit effectif (moins de 20)
+p1-tues-route;15;departement;Cantal (15);;2008;6;;40.339659936666735;;148737;s1;petit effectif (moins de 20)
+p1-tues-route;15;departement;Cantal (15);;2009;9;;60.655074807925594;;148380;s1;petit effectif (moins de 20)
+p1-tues-route;15;departement;Cantal (15);;2010;8;;53.994951472037364;;148162;s1;petit effectif (moins de 20)
+p1-tues-route;15;departement;Cantal (15);;2011;22;;149.0747203154963;;147577;s1;
+p1-tues-route;15;departement;Cantal (15);;2012;8;;54.26856154394058;;147415;s1;petit effectif (moins de 20)
+p1-tues-route;15;departement;Cantal (15);;2013;15;;102.01652667732174;;147035;s1;petit effectif (moins de 20)
+p1-tues-route;15;departement;Cantal (15);;2014;12;;81.84533958995485;;146618;s1;petit effectif (moins de 20)
+p1-tues-route;15;departement;Cantal (15);;2015;9;;61.551508353907494;;146219;s1;petit effectif (moins de 20)
+p1-tues-route;15;departement;Cantal (15);;2016;11;;75.35846652371394;;145969;s1;petit effectif (moins de 20)
+p1-tues-route;15;departement;Cantal (15);;2017;12;;82.67708397924805;;145143;s1;petit effectif (moins de 20)
+p1-tues-route;15;departement;Cantal (15);;2018;9;;62.16972334473111;;144765;s1;petit effectif (moins de 20)
+p1-tues-route;15;departement;Cantal (15);;2019;10;;69.11232134464932;;144692;s1;petit effectif (moins de 20)
+p1-tues-route;15;departement;Cantal (15);;2020;7;;48.483505218903026;;144379;s1;petit effectif (moins de 20)
+p1-tues-route;15;departement;Cantal (15);;2021;5;;34.66781301568372;;144226;s1;petit effectif (moins de 20)
+p1-tues-route;15;departement;Cantal (15);;2022;14;;96.9535800109419;;144399;s1;petit effectif (moins de 20)
+p1-tues-route;15;departement;Cantal (15);;2023;6;;41.61003079142279;;144196;s1;petit effectif (moins de 20)
+p1-tues-route;15;departement;Cantal (15);;2024;13;;90.28843682934792;;143983;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;15;departement;Cantal (15);;2025;12;;83.42428898173704;;143843;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;16;departement;Charente (16);;2005;58;;167.67318761184234;;345911;s1;
+p1-tues-route;16;departement;Charente (16);;2006;45;;129.66917072243018;;347037;s1;
+p1-tues-route;16;departement;Charente (16);;2007;37;;105.8549215386156;;349535;s1;
+p1-tues-route;16;departement;Charente (16);;2008;45;;127.99326470998149;;351581;s1;
+p1-tues-route;16;departement;Charente (16);;2009;25;;71.11100997545248;;351563;s1;
+p1-tues-route;16;departement;Charente (16);;2010;39;;110.928758138331;;351577;s1;
+p1-tues-route;16;departement;Charente (16);;2011;30;;85.05691725379567;;352705;s1;
+p1-tues-route;16;departement;Charente (16);;2012;25;;70.6899623081121;;353657;s1;
+p1-tues-route;16;departement;Charente (16);;2013;23;;65.06696239129575;;353482;s1;
+p1-tues-route;16;departement;Charente (16);;2014;14;;39.56445190516966;;353853;s1;petit effectif (moins de 20)
+p1-tues-route;16;departement;Charente (16);;2015;21;;59.38695692748853;;353613;s1;
+p1-tues-route;16;departement;Charente (16);;2016;16;;45.28882951020131;;353288;s1;petit effectif (moins de 20)
+p1-tues-route;16;departement;Charente (16);;2017;22;;62.44057502093178;;352335;s1;
+p1-tues-route;16;departement;Charente (16);;2018;19;;54.011336695302155;;351778;s1;petit effectif (moins de 20)
+p1-tues-route;16;departement;Charente (16);;2019;15;;42.61182051901198;;352015;s1;petit effectif (moins de 20)
+p1-tues-route;16;departement;Charente (16);;2020;15;;42.64780306950455;;351718;s1;petit effectif (moins de 20)
+p1-tues-route;16;departement;Charente (16);;2021;21;;59.85173869300903;;350867;s1;
+p1-tues-route;16;departement;Charente (16);;2022;19;;54.03821924158782;;351603;s1;petit effectif (moins de 20)
+p1-tues-route;16;departement;Charente (16);;2023;24;;68.04977841290903;;352683;s1;
+p1-tues-route;16;departement;Charente (16);;2024;25;;70.87935766290911;;352712;s1;population provisoire
+p1-tues-route;16;departement;Charente (16);;2025;27;;76.55730314140133;;352677;s1;population provisoire
+p1-tues-route;17;departement;Charente-Maritime (17);;2005;82;;138.36393088552916;;592640;s1;
+p1-tues-route;17;departement;Charente-Maritime (17);;2006;69;;115.2083350725896;;598915;s1;
+p1-tues-route;17;departement;Charente-Maritime (17);;2007;64;;105.71348342445616;;605410;s1;
+p1-tues-route;17;departement;Charente-Maritime (17);;2008;71;;116.06731250224777;;611714;s1;
+p1-tues-route;17;departement;Charente-Maritime (17);;2009;64;;103.79382653781096;;616607;s1;
+p1-tues-route;17;departement;Charente-Maritime (17);;2010;73;;117.30242976717878;;622323;s1;
+p1-tues-route;17;departement;Charente-Maritime (17);;2011;61;;97.49361496734763;;625682;s1;
+p1-tues-route;17;departement;Charente-Maritime (17);;2012;63;;100.20151638294793;;628733;s1;
+p1-tues-route;17;departement;Charente-Maritime (17);;2013;48;;75.77946281833295;;633417;s1;
+p1-tues-route;17;departement;Charente-Maritime (17);;2014;63;;98.88728262456266;;637089;s1;
+p1-tues-route;17;departement;Charente-Maritime (17);;2015;61;;95.32173429300964;;639938;s1;
+p1-tues-route;17;departement;Charente-Maritime (17);;2016;59;;91.87297859982466;;642191;s1;
+p1-tues-route;17;departement;Charente-Maritime (17);;2017;40;;62.082591575702736;;644303;s1;
+p1-tues-route;17;departement;Charente-Maritime (17);;2018;63;;97.38272337741833;;646932;s1;
+p1-tues-route;17;departement;Charente-Maritime (17);;2019;57;;87.50948019368765;;651358;s1;
+p1-tues-route;17;departement;Charente-Maritime (17);;2020;44;;67.10293743108603;;655709;s1;
+p1-tues-route;17;departement;Charente-Maritime (17);;2021;31;;46.86999171459502;;661404;s1;
+p1-tues-route;17;departement;Charente-Maritime (17);;2022;55;;82.31561302681993;;668160;s1;
+p1-tues-route;17;departement;Charente-Maritime (17);;2023;47;;69.91145045435005;;672279;s1;
+p1-tues-route;17;departement;Charente-Maritime (17);;2024;41;;60.55566468703799;;677063;s1;population provisoire
+p1-tues-route;17;departement;Charente-Maritime (17);;2025;46;;67.48360955157142;;681647;s1;population provisoire
+p1-tues-route;18;departement;Cher (18);;2005;45;;143.01968586520553;;314642;s1;
+p1-tues-route;18;departement;Cher (18);;2006;45;;143.00468737586397;;314675;s1;
+p1-tues-route;18;departement;Cher (18);;2007;29;;92.1808397356635;;314599;s1;
+p1-tues-route;18;departement;Cher (18);;2008;29;;92.57751770944067;;313251;s1;
+p1-tues-route;18;departement;Cher (18);;2009;39;;125.3930590119027;;311022;s1;
+p1-tues-route;18;departement;Cher (18);;2010;29;;93.17059536010434;;311257;s1;
+p1-tues-route;18;departement;Cher (18);;2011;28;;89.83169390491958;;311694;s1;
+p1-tues-route;18;departement;Cher (18);;2012;33;;105.80415970656979;;311897;s1;
+p1-tues-route;18;departement;Cher (18);;2013;31;;99.47055992299053;;311650;s1;
+p1-tues-route;18;departement;Cher (18);;2014;23;;74.12898443291327;;310270;s1;
+p1-tues-route;18;departement;Cher (18);;2015;21;;67.9629246064623;;308992;s1;
+p1-tues-route;18;departement;Cher (18);;2016;14;;45.58627201979747;;307110;s1;petit effectif (moins de 20)
+p1-tues-route;18;departement;Cher (18);;2017;25;;82.16764829617165;;304256;s1;
+p1-tues-route;18;departement;Cher (18);;2018;31;;102.17265200653905;;303408;s1;
+p1-tues-route;18;departement;Cher (18);;2019;22;;72.77394428162194;;302306;s1;
+p1-tues-route;18;departement;Cher (18);;2020;12;;39.87598568452114;;300933;s1;petit effectif (moins de 20)
+p1-tues-route;18;departement;Cher (18);;2021;14;;46.733183564606954;;299573;s1;petit effectif (moins de 20)
+p1-tues-route;18;departement;Cher (18);;2022;24;;80.1346261719689;;299496;s1;
+p1-tues-route;18;departement;Cher (18);;2023;41;;137.2798499966517;;298660;s1;
+p1-tues-route;18;departement;Cher (18);;2024;25;;84.07063278283884;;297369;s1;population provisoire
+p1-tues-route;18;departement;Cher (18);;2025;20;;67.50075094585428;;296293;s1;population provisoire
+p1-tues-route;19;departement;Corrèze (19);;2005;20;;83.61728369253925;;239185;s1;
+p1-tues-route;19;departement;Corrèze (19);;2006;22;;91.52823021846125;;240363;s1;
+p1-tues-route;19;departement;Corrèze (19);;2007;19;;78.50007023690495;;242038;s1;petit effectif (moins de 20)
+p1-tues-route;19;departement;Corrèze (19);;2008;26;;107.04169685791449;;242896;s1;
+p1-tues-route;19;departement;Corrèze (19);;2009;24;;98.6225714191788;;243352;s1;
+p1-tues-route;19;departement;Corrèze (19);;2010;23;;94.43607293749564;;243551;s1;
+p1-tues-route;19;departement;Corrèze (19);;2011;18;;74.2408869311292;;242454;s1;petit effectif (moins de 20)
+p1-tues-route;19;departement;Corrèze (19);;2012;16;;66.32206825369849;;241247;s1;petit effectif (moins de 20)
+p1-tues-route;19;departement;Corrèze (19);;2013;11;;45.684667810167745;;240781;s1;petit effectif (moins de 20)
+p1-tues-route;19;departement;Corrèze (19);;2014;19;;78.72710698599487;;241340;s1;petit effectif (moins de 20)
+p1-tues-route;19;departement;Corrèze (19);;2015;22;;90.95757655940564;;241871;s1;
+p1-tues-route;19;departement;Corrèze (19);;2016;12;;49.682240669054174;;241535;s1;petit effectif (moins de 20)
+p1-tues-route;19;departement;Corrèze (19);;2017;13;;53.83825332140609;;241464;s1;petit effectif (moins de 20)
+p1-tues-route;19;departement;Corrèze (19);;2018;21;;87.28796298990369;;240583;s1;
+p1-tues-route;19;departement;Corrèze (19);;2019;5;;20.826998454636716;;240073;s1;petit effectif (moins de 20)
+p1-tues-route;19;departement;Corrèze (19);;2020;16;;66.89242861323635;;239190;s1;petit effectif (moins de 20)
+p1-tues-route;19;departement;Corrèze (19);;2021;20;;83.40840089413805;;239784;s1;
+p1-tues-route;19;departement;Corrèze (19);;2022;13;;54.13959686823255;;240120;s1;petit effectif (moins de 20)
+p1-tues-route;19;departement;Corrèze (19);;2023;15;;62.285633610988846;;240826;s1;petit effectif (moins de 20)
+p1-tues-route;19;departement;Corrèze (19);;2024;16;;66.37874884355774;;241041;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;19;departement;Corrèze (19);;2025;18;;74.60397722091895;;241274;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;21;departement;Côte-d'Or (21);;2005;57;;110.50173604043201;;515829;s1;
+p1-tues-route;21;departement;Côte-d'Or (21);;2006;43;;83.14512885561366;;517168;s1;
+p1-tues-route;21;departement;Côte-d'Or (21);;2007;39;;75.12380981733357;;519143;s1;
+p1-tues-route;21;departement;Côte-d'Or (21);;2008;41;;78.6030889096793;;521608;s1;
+p1-tues-route;21;departement;Côte-d'Or (21);;2009;50;;95.39363228425776;;524144;s1;
+p1-tues-route;21;departement;Côte-d'Or (21);;2010;34;;64.84119628192953;;524358;s1;
+p1-tues-route;21;departement;Côte-d'Or (21);;2011;38;;72.2528240396554;;525931;s1;
+p1-tues-route;21;departement;Côte-d'Or (21);;2012;29;;54.98641456343631;;527403;s1;
+p1-tues-route;21;departement;Côte-d'Or (21);;2013;28;;52.854022851814314;;529761;s1;
+p1-tues-route;21;departement;Côte-d'Or (21);;2014;36;;67.74812751703114;;531380;s1;
+p1-tues-route;21;departement;Côte-d'Or (21);;2015;25;;46.891382676822715;;533147;s1;
+p1-tues-route;21;departement;Côte-d'Or (21);;2016;27;;50.63642484335528;;533213;s1;
+p1-tues-route;21;departement;Côte-d'Or (21);;2017;35;;65.56529460360159;;533819;s1;
+p1-tues-route;21;departement;Côte-d'Or (21);;2018;30;;56.26195566557894;;533220;s1;
+p1-tues-route;21;departement;Côte-d'Or (21);;2019;30;;56.16673281859643;;534124;s1;
+p1-tues-route;21;departement;Côte-d'Or (21);;2020;27;;50.45993294435578;;535078;s1;
+p1-tues-route;21;departement;Côte-d'Or (21);;2021;34;;63.4917077962215;;535503;s1;
+p1-tues-route;21;departement;Côte-d'Or (21);;2022;33;;61.386554856327564;;537577;s1;
+p1-tues-route;21;departement;Côte-d'Or (21);;2023;23;;42.584706535826705;;540100;s1;
+p1-tues-route;21;departement;Côte-d'Or (21);;2024;20;;36.9724721458638;;540943;s1;population provisoire
+p1-tues-route;21;departement;Côte-d'Or (21);;2025;23;;42.46221785702418;;541658;s1;population provisoire
+p1-tues-route;22;departement;Côtes-d'Armor (22);;2005;45;;79.40877519905133;;566688;s1;
+p1-tues-route;22;departement;Côtes-d'Armor (22);;2006;44;;77.07655628953458;;570861;s1;
+p1-tues-route;22;departement;Côtes-d'Armor (22);;2007;43;;74.64642764764803;;576049;s1;
+p1-tues-route;22;departement;Côtes-d'Armor (22);;2008;56;;96.29107416132194;;581570;s1;
+p1-tues-route;22;departement;Côtes-d'Armor (22);;2009;41;;69.78497716669588;;587519;s1;
+p1-tues-route;22;departement;Côtes-d'Armor (22);;2010;39;;65.91835251444711;;591641;s1;
+p1-tues-route;22;departement;Côtes-d'Armor (22);;2011;39;;65.61514195583597;;594375;s1;
+p1-tues-route;22;departement;Côtes-d'Armor (22);;2012;39;;65.48777477578832;;595531;s1;
+p1-tues-route;22;departement;Côtes-d'Armor (22);;2013;35;;58.618119698200424;;597085;s1;
+p1-tues-route;22;departement;Côtes-d'Armor (22);;2014;33;;55.23964800626719;;597397;s1;
+p1-tues-route;22;departement;Côtes-d'Armor (22);;2015;31;;51.80853570694418;;598357;s1;
+p1-tues-route;22;departement;Côtes-d'Armor (22);;2016;39;;65.1136232726107;;598953;s1;
+p1-tues-route;22;departement;Côtes-d'Armor (22);;2017;35;;58.44886726095248;;598814;s1;
+p1-tues-route;22;departement;Côtes-d'Armor (22);;2018;36;;60.041628862678124;;599584;s1;
+p1-tues-route;22;departement;Côtes-d'Armor (22);;2019;38;;63.27195953258673;;600582;s1;
+p1-tues-route;22;departement;Côtes-d'Armor (22);;2020;33;;54.66834537141343;;603640;s1;
+p1-tues-route;22;departement;Côtes-d'Armor (22);;2021;23;;37.95899438371922;;605917;s1;
+p1-tues-route;22;departement;Côtes-d'Armor (22);;2022;50;;82.02126647397137;;609598;s1;
+p1-tues-route;22;departement;Côtes-d'Armor (22);;2023;51;;83.35253710413673;;611859;s1;
+p1-tues-route;22;departement;Côtes-d'Armor (22);;2024;34;;55.40391901250662;;613675;s1;population provisoire
+p1-tues-route;22;departement;Côtes-d'Armor (22);;2025;44;;71.48195080742111;;615540;s1;population provisoire
+p1-tues-route;23;departement;Creuse (23);;2005;11;;89.12439334645893;;123423;s1;petit effectif (moins de 20)
+p1-tues-route;23;departement;Creuse (23);;2006;19;;153.96957885268353;;123401;s1;petit effectif (moins de 20)
+p1-tues-route;23;departement;Creuse (23);;2007;9;;72.66209702812023;;123861;s1;petit effectif (moins de 20)
+p1-tues-route;23;departement;Creuse (23);;2008;8;;64.56455244659301;;123907;s1;petit effectif (moins de 20)
+p1-tues-route;23;departement;Creuse (23);;2009;10;;80.91662351113413;;123584;s1;petit effectif (moins de 20)
+p1-tues-route;23;departement;Creuse (23);;2010;10;;81.28164904209576;;123029;s1;petit effectif (moins de 20)
+p1-tues-route;23;departement;Creuse (23);;2011;9;;73.43342036553526;;122560;s1;petit effectif (moins de 20)
+p1-tues-route;23;departement;Creuse (23);;2012;13;;106.98091625040118;;121517;s1;petit effectif (moins de 20)
+p1-tues-route;23;departement;Creuse (23);;2013;10;;82.73214640280628;;120872;s1;petit effectif (moins de 20)
+p1-tues-route;23;departement;Creuse (23);;2014;3;;24.879541552980985;;120581;s1;petit effectif (moins de 20)
+p1-tues-route;23;departement;Creuse (23);;2015;7;;58.15644082582146;;120365;s1;petit effectif (moins de 20)
+p1-tues-route;23;departement;Creuse (23);;2016;5;;41.84030392796773;;119502;s1;petit effectif (moins de 20)
+p1-tues-route;23;departement;Creuse (23);;2017;9;;75.86102260658474;;118638;s1;petit effectif (moins de 20)
+p1-tues-route;23;departement;Creuse (23);;2018;6;;51.06252606316434;;117503;s1;petit effectif (moins de 20)
+p1-tues-route;23;departement;Creuse (23);;2019;7;;60.02555373573321;;116617;s1;petit effectif (moins de 20)
+p1-tues-route;23;departement;Creuse (23);;2020;6;;51.7263675158412;;115995;s1;petit effectif (moins de 20)
+p1-tues-route;23;departement;Creuse (23);;2021;4;;34.571571796511726;;115702;s1;petit effectif (moins de 20)
+p1-tues-route;23;departement;Creuse (23);;2022;9;;77.9025179824979;;115529;s1;petit effectif (moins de 20)
+p1-tues-route;23;departement;Creuse (23);;2023;12;;103.87182217144044;;115527;s1;petit effectif (moins de 20)
+p1-tues-route;23;departement;Creuse (23);;2024;9;;77.98554667868221;;115406;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;23;departement;Creuse (23);;2025;5;;43.419361561707596;;115156;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;24;departement;Dordogne (24);;2005;51;;126.98981840455968;;401607;s1;
+p1-tues-route;24;departement;Dordogne (24);;2006;51;;126.22137744646729;;404052;s1;
+p1-tues-route;24;departement;Dordogne (24);;2007;61;;149.95341611089668;;406793;s1;
+p1-tues-route;24;departement;Dordogne (24);;2008;39;;95.26415039033874;;409388;s1;
+p1-tues-route;24;departement;Dordogne (24);;2009;41;;99.49476075150092;;412082;s1;
+p1-tues-route;24;departement;Dordogne (24);;2010;37;;89.33982697048647;;414149;s1;
+p1-tues-route;24;departement;Dordogne (24);;2011;33;;79.4858948666564;;415168;s1;
+p1-tues-route;24;departement;Dordogne (24);;2012;45;;108.07331693821088;;416384;s1;
+p1-tues-route;24;departement;Dordogne (24);;2013;33;;79.15396405450589;;416909;s1;
+p1-tues-route;24;departement;Dordogne (24);;2014;39;;93.67119010447941;;416350;s1;
+p1-tues-route;24;departement;Dordogne (24);;2015;34;;81.84547093643255;;415417;s1;
+p1-tues-route;24;departement;Dordogne (24);;2016;43;;103.6671657155807;;414789;s1;
+p1-tues-route;24;departement;Dordogne (24);;2017;31;;74.9505568101043;;413606;s1;
+p1-tues-route;24;departement;Dordogne (24);;2018;42;;101.59209323251528;;413418;s1;
+p1-tues-route;24;departement;Dordogne (24);;2019;24;;58.08001974720671;;413223;s1;
+p1-tues-route;24;departement;Dordogne (24);;2020;19;;46.0263512973375;;412807;s1;petit effectif (moins de 20)
+p1-tues-route;24;departement;Dordogne (24);;2021;31;;74.9280932008798;;413730;s1;
+p1-tues-route;24;departement;Dordogne (24);;2022;31;;74.46105806761544;;416325;s1;
+p1-tues-route;24;departement;Dordogne (24);;2023;31;;74.23122788029137;;417614;s1;
+p1-tues-route;24;departement;Dordogne (24);;2024;38;;90.70901026921479;;418922;s1;population provisoire
+p1-tues-route;24;departement;Dordogne (24);;2025;33;;78.56993200129521;;420008;s1;population provisoire
+p1-tues-route;25;departement;Doubs (25);;2005;55;;107.09327434765592;;513571;s1;
+p1-tues-route;25;departement;Doubs (25);;2006;47;;91.05756581815223;;516157;s1;
+p1-tues-route;25;departement;Doubs (25);;2007;38;;73.05823702783711;;520133;s1;
+p1-tues-route;25;departement;Doubs (25);;2008;52;;99.48630628389948;;522685;s1;
+p1-tues-route;25;departement;Doubs (25);;2009;39;;74.24668174445434;;525276;s1;
+p1-tues-route;25;departement;Doubs (25);;2010;44;;83.36964965799496;;527770;s1;
+p1-tues-route;25;departement;Doubs (25);;2011;39;;73.70965577590754;;529103;s1;
+p1-tues-route;25;departement;Doubs (25);;2012;40;;75.32077233919956;;531062;s1;
+p1-tues-route;25;departement;Doubs (25);;2013;36;;67.50168754218855;;533320;s1;
+p1-tues-route;25;departement;Doubs (25);;2014;44;;82.28759514503189;;534710;s1;
+p1-tues-route;25;departement;Doubs (25);;2015;27;;50.28316873355321;;536959;s1;
+p1-tues-route;25;departement;Doubs (25);;2016;35;;64.9894438574763;;538549;s1;
+p1-tues-route;25;departement;Doubs (25);;2017;36;;66.78205121070295;;539067;s1;
+p1-tues-route;25;departement;Doubs (25);;2018;37;;68.33452149213045;;541454;s1;
+p1-tues-route;25;departement;Doubs (25);;2019;30;;55.14969465452393;;543974;s1;
+p1-tues-route;25;departement;Doubs (25);;2020;24;;44.019816253950324;;545209;s1;
+p1-tues-route;25;departement;Doubs (25);;2021;25;;45.695819380876486;;547096;s1;
+p1-tues-route;25;departement;Doubs (25);;2022;25;;45.56539363032249;;548662;s1;
+p1-tues-route;25;departement;Doubs (25);;2023;26;;47.51783289440258;;547163;s1;
+p1-tues-route;25;departement;Doubs (25);;2024;27;;49.35798063704701;;547024;s1;population provisoire
+p1-tues-route;25;departement;Doubs (25);;2025;29;;53.04292635995662;;546727;s1;population provisoire
+p1-tues-route;26;departement;Drôme (26);;2005;53;;114.2300463817094;;463976;s1;
+p1-tues-route;26;departement;Drôme (26);;2006;40;;85.35919147773832;;468608;s1;
+p1-tues-route;26;departement;Drôme (26);;2007;46;;97.16366585837763;;473428;s1;
+p1-tues-route;26;departement;Drôme (26);;2008;61;;127.596643999088;;478069;s1;
+p1-tues-route;26;departement;Drôme (26);;2009;57;;118.0163318039521;;482984;s1;
+p1-tues-route;26;departement;Drôme (26);;2010;43;;88.71192350143899;;484715;s1;
+p1-tues-route;26;departement;Drôme (26);;2011;48;;98.3620666689891;;487993;s1;
+p1-tues-route;26;departement;Drôme (26);;2012;45;;91.58739269010489;;491334;s1;
+p1-tues-route;26;departement;Drôme (26);;2013;50;;101.06890473649315;;494712;s1;
+p1-tues-route;26;departement;Drôme (26);;2014;24;;48.08087202674899;;499159;s1;
+p1-tues-route;26;departement;Drôme (26);;2015;46;;91.1546319433573;;504637;s1;
+p1-tues-route;26;departement;Drôme (26);;2016;34;;66.92834336602323;;508006;s1;
+p1-tues-route;26;departement;Drôme (26);;2017;37;;72.32877140785021;;511553;s1;
+p1-tues-route;26;departement;Drôme (26);;2018;40;;77.71034246947926;;514732;s1;
+p1-tues-route;26;departement;Drôme (26);;2019;34;;65.79431150123267;;516762;s1;
+p1-tues-route;26;departement;Drôme (26);;2020;37;;71.46872084510797;;517709;s1;
+p1-tues-route;26;departement;Drôme (26);;2021;32;;61.60267047576513;;519458;s1;
+p1-tues-route;26;departement;Drôme (26);;2022;27;;51.780481443409684;;521432;s1;
+p1-tues-route;26;departement;Drôme (26);;2023;27;;51.50637057498279;;524207;s1;
+p1-tues-route;26;departement;Drôme (26);;2024;40;;76.08656368350272;;525717;s1;population provisoire
+p1-tues-route;26;departement;Drôme (26);;2025;41;;77.77583865117727;;527156;s1;population provisoire
+p1-tues-route;27;departement;Eure (27);;2005;71;;126.03938109338276;;563316;s1;
+p1-tues-route;27;departement;Eure (27);;2006;48;;84.62310104879757;;567221;s1;
+p1-tues-route;27;departement;Eure (27);;2007;54;;94.38826788788771;;572105;s1;
+p1-tues-route;27;departement;Eure (27);;2008;68;;117.83318633065726;;577087;s1;
+p1-tues-route;27;departement;Eure (27);;2009;52;;89.22106577994653;;582822;s1;
+p1-tues-route;27;departement;Eure (27);;2010;47;;80.13052751460678;;586543;s1;
+p1-tues-route;27;departement;Eure (27);;2011;49;;83.31760500993859;;588111;s1;
+p1-tues-route;27;departement;Eure (27);;2012;33;;55.7794244915621;;591616;s1;
+p1-tues-route;27;departement;Eure (27);;2013;38;;63.86093105876382;;595043;s1;
+p1-tues-route;27;departement;Eure (27);;2014;40;;66.85084073288576;;598347;s1;
+p1-tues-route;27;departement;Eure (27);;2015;35;;58.144557337178625;;601948;s1;
+p1-tues-route;27;departement;Eure (27);;2016;43;;71.33081740140173;;602825;s1;
+p1-tues-route;27;departement;Eure (27);;2017;33;;54.83157567671303;;601843;s1;
+p1-tues-route;27;departement;Eure (27);;2018;28;;46.66962240941926;;599962;s1;
+p1-tues-route;27;departement;Eure (27);;2019;33;;55.04522882968839;;599507;s1;
+p1-tues-route;27;departement;Eure (27);;2020;32;;53.36286078296657;;599668;s1;
+p1-tues-route;27;departement;Eure (27);;2021;41;;68.45495496999669;;598934;s1;
+p1-tues-route;27;departement;Eure (27);;2022;29;;48.22843648398067;;601305;s1;
+p1-tues-route;27;departement;Eure (27);;2023;33;;54.75233692928985;;602714;s1;
+p1-tues-route;27;departement;Eure (27);;2024;42;;69.6250690034166;;603231;s1;population provisoire
+p1-tues-route;27;departement;Eure (27);;2025;31;;51.3740912171848;;603417;s1;population provisoire
+p1-tues-route;28;departement;Eure-et-Loir (28);;2005;68;;162.30356495006777;;418968;s1;
+p1-tues-route;28;departement;Eure-et-Loir (28);;2006;67;;159.10181091105972;;421114;s1;
+p1-tues-route;28;departement;Eure-et-Loir (28);;2007;57;;134.9396677643338;;422411;s1;
+p1-tues-route;28;departement;Eure-et-Loir (28);;2008;40;;94.43784691152827;;423559;s1;
+p1-tues-route;28;departement;Eure-et-Loir (28);;2009;53;;124.55875648058058;;425502;s1;
+p1-tues-route;28;departement;Eure-et-Loir (28);;2010;45;;104.91148967321236;;428933;s1;
+p1-tues-route;28;departement;Eure-et-Loir (28);;2011;41;;95.25668190773577;;430416;s1;
+p1-tues-route;28;departement;Eure-et-Loir (28);;2012;40;;92.56966445810876;;432107;s1;
+p1-tues-route;28;departement;Eure-et-Loir (28);;2013;41;;94.69543868239381;;432967;s1;
+p1-tues-route;28;departement;Eure-et-Loir (28);;2014;37;;85.30023376874875;;433762;s1;
+p1-tues-route;28;departement;Eure-et-Loir (28);;2015;34;;78.33469651065006;;434035;s1;
+p1-tues-route;28;departement;Eure-et-Loir (28);;2016;26;;59.91763629533864;;433929;s1;
+p1-tues-route;28;departement;Eure-et-Loir (28);;2017;44;;101.56197704237672;;433233;s1;
+p1-tues-route;28;departement;Eure-et-Loir (28);;2018;26;;60.18560314076255;;431997;s1;
+p1-tues-route;28;departement;Eure-et-Loir (28);;2019;32;;74.14701963737473;;431575;s1;
+p1-tues-route;28;departement;Eure-et-Loir (28);;2020;21;;48.67386885405488;;431443;s1;
+p1-tues-route;28;departement;Eure-et-Loir (28);;2021;24;;55.648689821159024;;431277;s1;
+p1-tues-route;28;departement;Eure-et-Loir (28);;2022;23;;53.12391731146784;;432950;s1;
+p1-tues-route;28;departement;Eure-et-Loir (28);;2023;26;;60.02830565489727;;433129;s1;
+p1-tues-route;28;departement;Eure-et-Loir (28);;2024;38;;87.70553098774892;;433268;s1;population provisoire
+p1-tues-route;28;departement;Eure-et-Loir (28);;2025;29;;66.95542154209879;;433124;s1;population provisoire
+p1-tues-route;29;departement;Finistère (29);;2005;58;;66.0192229765108;;878532;s1;
+p1-tues-route;29;departement;Finistère (29);;2006;70;;79.27510840871075;;883001;s1;
+p1-tues-route;29;departement;Finistère (29);;2007;65;;73.37121545626736;;885906;s1;
+p1-tues-route;29;departement;Finistère (29);;2008;56;;62.88538352784756;;890509;s1;
+p1-tues-route;29;departement;Finistère (29);;2009;53;;59.28981982606828;;893914;s1;
+p1-tues-route;29;departement;Finistère (29);;2010;41;;45.675937025137365;;897628;s1;
+p1-tues-route;29;departement;Finistère (29);;2011;40;;44.4508651249625;;899870;s1;
+p1-tues-route;29;departement;Finistère (29);;2012;36;;39.9426157753361;;901293;s1;
+p1-tues-route;29;departement;Finistère (29);;2013;41;;45.35794610369712;;903921;s1;
+p1-tues-route;29;departement;Finistère (29);;2014;38;;41.94931859955512;;905855;s1;
+p1-tues-route;29;departement;Finistère (29);;2015;41;;45.164332074607074;;907796;s1;
+p1-tues-route;29;departement;Finistère (29);;2016;51;;56.152002369394296;;908249;s1;
+p1-tues-route;29;departement;Finistère (29);;2017;48;;52.803654012857685;;909028;s1;
+p1-tues-route;29;departement;Finistère (29);;2018;49;;53.74368648785009;;911735;s1;
+p1-tues-route;29;departement;Finistère (29);;2019;38;;41.52597012315728;;915090;s1;
+p1-tues-route;29;departement;Finistère (29);;2020;35;;38.1604899370788;;917179;s1;
+p1-tues-route;29;departement;Finistère (29);;2021;43;;46.656062358539906;;921638;s1;
+p1-tues-route;29;departement;Finistère (29);;2022;43;;46.34060126391296;;927912;s1;
+p1-tues-route;29;departement;Finistère (29);;2023;44;;47.13671253568731;;933455;s1;
+p1-tues-route;29;departement;Finistère (29);;2024;37;;39.470834786820156;;937401;s1;population provisoire
+p1-tues-route;29;departement;Finistère (29);;2025;57;;60.56832212996475;;941086;s1;population provisoire
+p1-tues-route;30;departement;Gard (30);;2005;92;;136.48596123205286;;674062;s1;
+p1-tues-route;30;departement;Gard (30);;2006;65;;95.14483239139949;;683169;s1;
+p1-tues-route;30;departement;Gard (30);;2007;73;;105.82056600956444;;689847;s1;
+p1-tues-route;30;departement;Gard (30);;2008;69;;99.37737911605981;;694323;s1;
+p1-tues-route;30;departement;Gard (30);;2009;90;;128.22649928834292;;701883;s1;
+p1-tues-route;30;departement;Gard (30);;2010;75;;105.67845568550092;;709700;s1;
+p1-tues-route;30;departement;Gard (30);;2011;71;;98.83665085744275;;718357;s1;
+p1-tues-route;30;departement;Gard (30);;2012;68;;93.71322100609412;;725618;s1;
+p1-tues-route;30;departement;Gard (30);;2013;56;;76.3774190160679;;733201;s1;
+p1-tues-route;30;departement;Gard (30);;2014;43;;58.42161110499722;;736029;s1;
+p1-tues-route;30;departement;Gard (30);;2015;69;;93.4719970088961;;738189;s1;
+p1-tues-route;30;departement;Gard (30);;2016;58;;78.16648382897174;;742006;s1;
+p1-tues-route;30;departement;Gard (30);;2017;60;;80.62587176723848;;744178;s1;
+p1-tues-route;30;departement;Gard (30);;2018;64;;85.85326068001147;;745458;s1;
+p1-tues-route;30;departement;Gard (30);;2019;54;;72.15036135305976;;748437;s1;
+p1-tues-route;30;departement;Gard (30);;2020;37;;49.23768093184307;;751457;s1;
+p1-tues-route;30;departement;Gard (30);;2021;30;;39.65405799802523;;756543;s1;
+p1-tues-route;30;departement;Gard (30);;2022;59;;77.22412010314002;;764010;s1;
+p1-tues-route;30;departement;Gard (30);;2023;56;;72.63859703738294;;770940;s1;
+p1-tues-route;30;departement;Gard (30);;2024;63;;81.15722473208454;;776271;s1;population provisoire
+p1-tues-route;30;departement;Gard (30);;2025;60;;76.78152329423447;;781438;s1;population provisoire
+p1-tues-route;31;departement;Haute-Garonne (31);;2005;98;;84.10623819401593;;1165193;s1;
+p1-tues-route;31;departement;Haute-Garonne (31);;2006;89;;75.02128412836227;;1186330;s1;
+p1-tues-route;31;departement;Haute-Garonne (31);;2007;79;;65.67352774914374;;1202920;s1;
+p1-tues-route;31;departement;Haute-Garonne (31);;2008;74;;60.78807633668051;;1217344;s1;
+p1-tues-route;31;departement;Haute-Garonne (31);;2009;69;;56.060187517264914;;1230820;s1;
+p1-tues-route;31;departement;Haute-Garonne (31);;2010;66;;53.06997758999583;;1243641;s1;
+p1-tues-route;31;departement;Haute-Garonne (31);;2011;59;;46.81699949056757;;1260226;s1;
+p1-tues-route;31;departement;Haute-Garonne (31);;2012;50;;39.082377052704146;;1279349;s1;
+p1-tues-route;31;departement;Haute-Garonne (31);;2013;47;;36.19388215580003;;1298562;s1;
+p1-tues-route;31;departement;Haute-Garonne (31);;2014;51;;38.70474201392157;;1317668;s1;
+p1-tues-route;31;departement;Haute-Garonne (31);;2015;51;;38.19929997910273;;1335103;s1;
+p1-tues-route;31;departement;Haute-Garonne (31);;2016;51;;37.82869239561691;;1348183;s1;
+p1-tues-route;31;departement;Haute-Garonne (31);;2017;53;;38.894172625547455;;1362672;s1;
+p1-tues-route;31;departement;Haute-Garonne (31);;2018;55;;39.83567422240764;;1380672;s1;
+p1-tues-route;31;departement;Haute-Garonne (31);;2019;63;;44.99874646349137;;1400039;s1;
+p1-tues-route;31;departement;Haute-Garonne (31);;2020;53;;37.4358028955534;;1415757;s1;
+p1-tues-route;31;departement;Haute-Garonne (31);;2021;64;;44.618985238784774;;1434367;s1;
+p1-tues-route;31;departement;Haute-Garonne (31);;2022;48;;32.96112441382417;;1456261;s1;
+p1-tues-route;31;departement;Haute-Garonne (31);;2023;50;;33.97967200102211;;1471468;s1;
+p1-tues-route;31;departement;Haute-Garonne (31);;2024;52;;34.96390649037686;;1487248;s1;population provisoire
+p1-tues-route;31;departement;Haute-Garonne (31);;2025;60;;39.913786221760994;;1503240;s1;population provisoire
+p1-tues-route;32;departement;Gers (32);;2005;25;;138.89274702075056;;179995;s1;
+p1-tues-route;32;departement;Gers (32);;2006;18;;99.24190213645761;;181375;s1;petit effectif (moins de 20)
+p1-tues-route;32;departement;Gers (32);;2007;30;;163.38534433461317;;183615;s1;
+p1-tues-route;32;departement;Gers (32);;2008;29;;156.53168957067135;;185266;s1;
+p1-tues-route;32;departement;Gers (32);;2009;31;;165.61509982316582;;187181;s1;
+p1-tues-route;32;departement;Gers (32);;2010;26;;138.18100648919264;;188159;s1;
+p1-tues-route;32;departement;Gers (32);;2011;22;;116.46805334236844;;188893;s1;
+p1-tues-route;32;departement;Gers (32);;2012;24;;126.62902970505988;;189530;s1;
+p1-tues-route;32;departement;Gers (32);;2013;12;;63.066282663078894;;190276;s1;petit effectif (moins de 20)
+p1-tues-route;32;departement;Gers (32);;2014;20;;104.91803278688523;;190625;s1;
+p1-tues-route;32;departement;Gers (32);;2015;23;;120.46173506798232;;190932;s1;
+p1-tues-route;32;departement;Gers (32);;2016;23;;120.63105777703184;;190664;s1;
+p1-tues-route;32;departement;Gers (32);;2017;16;;83.72974132743039;;191091;s1;petit effectif (moins de 20)
+p1-tues-route;32;departement;Gers (32);;2018;17;;88.87355384430398;;191283;s1;petit effectif (moins de 20)
+p1-tues-route;32;departement;Gers (32);;2019;21;;109.73105441092713;;191377;s1;
+p1-tues-route;32;departement;Gers (32);;2020;11;;57.345726961354195;;191819;s1;petit effectif (moins de 20)
+p1-tues-route;32;departement;Gers (32);;2021;10;;51.965058694533795;;192437;s1;petit effectif (moins de 20)
+p1-tues-route;32;departement;Gers (32);;2022;14;;72.6710234675498;;192649;s1;petit effectif (moins de 20)
+p1-tues-route;32;departement;Gers (32);;2023;13;;67.48163720833658;;192645;s1;petit effectif (moins de 20)
+p1-tues-route;32;departement;Gers (32);;2024;16;;83.09745773715235;;192545;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;32;departement;Gers (32);;2025;17;;88.33830452811756;;192442;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;33;departement;Gironde (33);;2005;131;;95.06593294150687;;1377991;s1;
+p1-tues-route;33;departement;Gironde (33);;2006;88;;63.13865104272047;;1393758;s1;
+p1-tues-route;33;departement;Gironde (33);;2007;71;;50.3780124809752;;1409345;s1;
+p1-tues-route;33;departement;Gironde (33);;2008;100;;70.35931092905248;;1421276;s1;
+p1-tues-route;33;departement;Gironde (33);;2009;91;;63.429618564943226;;1434661;s1;
+p1-tues-route;33;departement;Gironde (33);;2010;76;;52.441098641016524;;1449245;s1;
+p1-tues-route;33;departement;Gironde (33);;2011;86;;58.756734819924276;;1463662;s1;
+p1-tues-route;33;departement;Gironde (33);;2012;94;;63.35461329422422;;1483712;s1;
+p1-tues-route;33;departement;Gironde (33);;2013;80;;53.13789216594698;;1505517;s1;
+p1-tues-route;33;departement;Gironde (33);;2014;61;;39.97336856232176;;1526016;s1;
+p1-tues-route;33;departement;Gironde (33);;2015;101;;65.22533739581705;;1548478;s1;
+p1-tues-route;33;departement;Gironde (33);;2016;82;;52.340013493510796;;1566679;s1;
+p1-tues-route;33;departement;Gironde (33);;2017;73;;46.10378783668396;;1583384;s1;
+p1-tues-route;33;departement;Gironde (33);;2018;77;;48.069569777350495;;1601845;s1;
+p1-tues-route;33;departement;Gironde (33);;2019;78;;48.03698108513077;;1623749;s1;
+p1-tues-route;33;departement;Gironde (33);;2020;65;;39.721557989502514;;1636391;s1;
+p1-tues-route;33;departement;Gironde (33);;2021;72;;43.50532033813302;;1654970;s1;
+p1-tues-route;33;departement;Gironde (33);;2022;87;;51.94091869753669;;1674980;s1;
+p1-tues-route;33;departement;Gironde (33);;2023;70;;41.40803895668305;;1690493;s1;
+p1-tues-route;33;departement;Gironde (33);;2024;83;;48.656066678742754;;1705851;s1;population provisoire
+p1-tues-route;33;departement;Gironde (33);;2025;65;;37.778353816950506;;1720562;s1;population provisoire
+p1-tues-route;34;departement;Hérault (34);;2005;122;;123.84366057497972;;985113;s1;
+p1-tues-route;34;departement;Hérault (34);;2006;106;;105.88976875073048;;1001041;s1;
+p1-tues-route;34;departement;Hérault (34);;2007;107;;105.81414092267953;;1011207;s1;
+p1-tues-route;34;departement;Hérault (34);;2008;138;;135.32091649522746;;1019798;s1;
+p1-tues-route;34;departement;Hérault (34);;2009;102;;98.83969944979233;;1031974;s1;
+p1-tues-route;34;departement;Hérault (34);;2010;104;;99.56364318687903;;1044558;s1;
+p1-tues-route;34;departement;Hérault (34);;2011;99;;93.2171790786753;;1062036;s1;
+p1-tues-route;34;departement;Hérault (34);;2012;101;;93.72445196714632;;1077627;s1;
+p1-tues-route;34;departement;Hérault (34);;2013;70;;64.08313963441485;;1092331;s1;
+p1-tues-route;34;departement;Hérault (34);;2014;93;;83.98064652455577;;1107398;s1;
+p1-tues-route;34;departement;Hérault (34);;2015;94;;83.91433596086378;;1120190;s1;
+p1-tues-route;34;departement;Hérault (34);;2016;79;;69.75834473161139;;1132481;s1;
+p1-tues-route;34;departement;Hérault (34);;2017;79;;69.00214168672677;;1144892;s1;
+p1-tues-route;34;departement;Hérault (34);;2018;70;;60.385431583306016;;1159220;s1;
+p1-tues-route;34;departement;Hérault (34);;2019;69;;58.69228485662496;;1175623;s1;
+p1-tues-route;34;departement;Hérault (34);;2020;52;;43.7352235921253;;1188973;s1;
+p1-tues-route;34;departement;Hérault (34);;2021;75;;62.402080734980025;;1201883;s1;
+p1-tues-route;34;departement;Hérault (34);;2022;60;;49.28815580971815;;1217331;s1;
+p1-tues-route;34;departement;Hérault (34);;2023;71;;57.710017727542066;;1230289;s1;
+p1-tues-route;34;departement;Hérault (34);;2024;58;;46.700790451137685;;1241949;s1;population provisoire
+p1-tues-route;34;departement;Hérault (34);;2025;79;;63.04425547128373;;1253088;s1;population provisoire
+p1-tues-route;35;departement;Ille-et-Vilaine (35);;2005;66;;70.67251321094139;;933885;s1;
+p1-tues-route;35;departement;Ille-et-Vilaine (35);;2006;56;;59.20594258503718;;945851;s1;
+p1-tues-route;35;departement;Ille-et-Vilaine (35);;2007;73;;76.37213526028252;;955846;s1;
+p1-tues-route;35;departement;Ille-et-Vilaine (35);;2008;70;;72.34484098603951;;967588;s1;
+p1-tues-route;35;departement;Ille-et-Vilaine (35);;2009;56;;57.291991704938056;;977449;s1;
+p1-tues-route;35;departement;Ille-et-Vilaine (35);;2010;55;;55.66012913149959;;988140;s1;
+p1-tues-route;35;departement;Ille-et-Vilaine (35);;2011;60;;60.21442356230537;;996439;s1;
+p1-tues-route;35;departement;Ille-et-Vilaine (35);;2012;46;;45.6394030762942;;1007901;s1;
+p1-tues-route;35;departement;Ille-et-Vilaine (35);;2013;45;;44.120977760085815;;1019923;s1;
+p1-tues-route;35;departement;Ille-et-Vilaine (35);;2014;63;;61.03231806556615;;1032240;s1;
+p1-tues-route;35;departement;Ille-et-Vilaine (35);;2015;42;;40.27293543673122;;1042884;s1;
+p1-tues-route;35;departement;Ille-et-Vilaine (35);;2016;54;;51.3415841160548;;1051779;s1;
+p1-tues-route;35;departement;Ille-et-Vilaine (35);;2017;54;;50.93383411982091;;1060199;s1;
+p1-tues-route;35;departement;Ille-et-Vilaine (35);;2018;48;;44.89220259851032;;1069228;s1;
+p1-tues-route;35;departement;Ille-et-Vilaine (35);;2019;42;;38.90697342653715;;1079498;s1;
+p1-tues-route;35;departement;Ille-et-Vilaine (35);;2020;38;;34.89904532743111;;1088855;s1;
+p1-tues-route;35;departement;Ille-et-Vilaine (35);;2021;40;;36.41909270935288;;1098325;s1;
+p1-tues-route;35;departement;Ille-et-Vilaine (35);;2022;45;;40.56860963261067;;1109232;s1;
+p1-tues-route;35;departement;Ille-et-Vilaine (35);;2023;42;;37.47771414498164;;1120666;s1;
+p1-tues-route;35;departement;Ille-et-Vilaine (35);;2024;51;;45.13777642462788;;1129874;s1;population provisoire
+p1-tues-route;35;departement;Ille-et-Vilaine (35);;2025;51;;44.78126983876109;;1138869;s1;population provisoire
+p1-tues-route;36;departement;Indre (36);;2005;21;;90.27909136244047;;232612;s1;
+p1-tues-route;36;departement;Indre (36);;2006;27;;115.9002227859838;;232959;s1;
+p1-tues-route;36;departement;Indre (36);;2007;34;;146.04873732275482;;232799;s1;
+p1-tues-route;36;departement;Indre (36);;2008;20;;86.20541025154739;;232004;s1;
+p1-tues-route;36;departement;Indre (36);;2009;13;;55.9698279573596;;232268;s1;petit effectif (moins de 20)
+p1-tues-route;36;departement;Indre (36);;2010;23;;99.49129667439527;;231176;s1;
+p1-tues-route;36;departement;Indre (36);;2011;16;;69.51232757684372;;230175;s1;petit effectif (moins de 20)
+p1-tues-route;36;departement;Indre (36);;2012;17;;74.33578787189758;;228692;s1;petit effectif (moins de 20)
+p1-tues-route;36;departement;Indre (36);;2013;21;;92.06851651314606;;228091;s1;
+p1-tues-route;36;departement;Indre (36);;2014;22;;97.26981319774511;;226175;s1;
+p1-tues-route;36;departement;Indre (36);;2015;13;;57.983942908117754;;224200;s1;petit effectif (moins de 20)
+p1-tues-route;36;departement;Indre (36);;2016;18;;80.53511107134068;;223505;s1;petit effectif (moins de 20)
+p1-tues-route;36;departement;Indre (36);;2017;19;;85.49623816552072;;222232;s1;petit effectif (moins de 20)
+p1-tues-route;36;departement;Indre (36);;2018;11;;49.86513746911761;;220595;s1;petit effectif (moins de 20)
+p1-tues-route;36;departement;Indre (36);;2019;17;;77.51372448886539;;219316;s1;petit effectif (moins de 20)
+p1-tues-route;36;departement;Indre (36);;2020;8;;36.57861888279753;;218707;s1;petit effectif (moins de 20)
+p1-tues-route;36;departement;Indre (36);;2021;11;;50.638039295118496;;217228;s1;petit effectif (moins de 20)
+p1-tues-route;36;departement;Indre (36);;2022;19;;87.63473841030584;;216809;s1;petit effectif (moins de 20)
+p1-tues-route;36;departement;Indre (36);;2023;23;;106.44747742619255;;216069;s1;
+p1-tues-route;36;departement;Indre (36);;2024;16;;74.4186046511628;;215000;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;36;departement;Indre (36);;2025;16;;74.81460006920351;;213862;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;37;departement;Indre-et-Loire (37);;2005;55;;95.4254761731261;;576366;s1;
+p1-tues-route;37;departement;Indre-et-Loire (37);;2006;49;;84.43733715656406;;580312;s1;
+p1-tues-route;37;departement;Indre-et-Loire (37);;2007;49;;84.03563110758961;;583086;s1;
+p1-tues-route;37;departement;Indre-et-Loire (37);;2008;46;;78.5779441959939;;585406;s1;
+p1-tues-route;37;departement;Indre-et-Loire (37);;2009;42;;71.37758743754462;;588420;s1;
+p1-tues-route;37;departement;Indre-et-Loire (37);;2010;44;;74.51123172146347;;590515;s1;
+p1-tues-route;37;departement;Indre-et-Loire (37);;2011;47;;79.1668280883906;;593683;s1;
+p1-tues-route;37;departement;Indre-et-Loire (37);;2012;41;;68.6839649745283;;596937;s1;
+p1-tues-route;37;departement;Indre-et-Loire (37);;2013;37;;61.640777540099826;;600252;s1;
+p1-tues-route;37;departement;Indre-et-Loire (37);;2014;37;;61.26598711096098;;603924;s1;
+p1-tues-route;37;departement;Indre-et-Loire (37);;2015;35;;57.85449099618822;;604966;s1;
+p1-tues-route;37;departement;Indre-et-Loire (37);;2016;34;;56.084972031744094;;606223;s1;
+p1-tues-route;37;departement;Indre-et-Loire (37);;2017;32;;52.76079081830338;;606511;s1;
+p1-tues-route;37;departement;Indre-et-Loire (37);;2018;38;;62.52468079505068;;607760;s1;
+p1-tues-route;37;departement;Indre-et-Loire (37);;2019;26;;42.61743151296799;;610079;s1;
+p1-tues-route;37;departement;Indre-et-Loire (37);;2020;18;;29.406046863436686;;612119;s1;petit effectif (moins de 20)
+p1-tues-route;37;departement;Indre-et-Loire (37);;2021;32;;52.27391531625719;;612160;s1;
+p1-tues-route;37;departement;Indre-et-Loire (37);;2022;36;;58.41064631380146;;616326;s1;
+p1-tues-route;37;departement;Indre-et-Loire (37);;2023;39;;62.96802193224641;;619362;s1;
+p1-tues-route;37;departement;Indre-et-Loire (37);;2024;29;;46.69022644759827;;621115;s1;population provisoire
+p1-tues-route;37;departement;Indre-et-Loire (37);;2025;30;;48.17775665093931;;622694;s1;population provisoire
+p1-tues-route;38;departement;Isère (38);;2005;80;;69.09041603657646;;1157903;s1;
+p1-tues-route;38;departement;Isère (38);;2006;94;;80.37684770554027;;1169491;s1;
+p1-tues-route;38;departement;Isère (38);;2007;108;;91.62527975403702;;1178714;s1;
+p1-tues-route;38;departement;Isère (38);;2008;76;;63.93754311577743;;1188660;s1;
+p1-tues-route;38;departement;Isère (38);;2009;85;;71.00860624307666;;1197038;s1;
+p1-tues-route;38;departement;Isère (38);;2010;78;;64.65656587426453;;1206374;s1;
+p1-tues-route;38;departement;Isère (38);;2011;69;;56.780216126898026;;1215212;s1;
+p1-tues-route;38;departement;Isère (38);;2012;61;;49.79620291707789;;1224993;s1;
+p1-tues-route;38;departement;Isère (38);;2013;86;;69.61381332327441;;1235387;s1;
+p1-tues-route;38;departement;Isère (38);;2014;40;;32.16476077057117;;1243597;s1;
+p1-tues-route;38;departement;Isère (38);;2015;67;;53.554585711316804;;1251060;s1;
+p1-tues-route;38;departement;Isère (38);;2016;66;;52.677283001519655;;1252912;s1;
+p1-tues-route;38;departement;Isère (38);;2017;60;;47.66739597782512;;1258722;s1;
+p1-tues-route;38;departement;Isère (38);;2018;56;;44.31911982228033;;1263563;s1;
+p1-tues-route;38;departement;Isère (38);;2019;78;;61.36098668466589;;1271166;s1;
+p1-tues-route;38;departement;Isère (38);;2020;46;;36.007461372213044;;1277513;s1;
+p1-tues-route;38;departement;Isère (38);;2021;44;;34.24263083019702;;1284948;s1;
+p1-tues-route;38;departement;Isère (38);;2022;57;;44.1388282302653;;1291380;s1;
+p1-tues-route;38;departement;Isère (38);;2023;52;;40.03110108622853;;1298990;s1;
+p1-tues-route;38;departement;Isère (38);;2024;60;;45.97894930437681;;1304945;s1;population provisoire
+p1-tues-route;38;departement;Isère (38);;2025;42;;32.045217327611994;;1310648;s1;population provisoire
+p1-tues-route;39;departement;Jura (39);;2005;49;;190.98325193809023;;256567;s1;
+p1-tues-route;39;departement;Jura (39);;2006;37;;143.74570219775524;;257399;s1;
+p1-tues-route;39;departement;Jura (39);;2007;27;;104.28857808317593;;258897;s1;
+p1-tues-route;39;departement;Jura (39);;2008;21;;80.54000153409527;;260740;s1;
+p1-tues-route;39;departement;Jura (39);;2009;32;;122.47538053483468;;261277;s1;
+p1-tues-route;39;departement;Jura (39);;2010;33;;126.17862304709904;;261534;s1;
+p1-tues-route;39;departement;Jura (39);;2011;31;;118.6403055561934;;261294;s1;
+p1-tues-route;39;departement;Jura (39);;2012;29;;111.14006714393022;;260932;s1;
+p1-tues-route;39;departement;Jura (39);;2013;28;;107.4847793874903;;260502;s1;
+p1-tues-route;39;departement;Jura (39);;2014;30;;115.0831859629202;;260681;s1;
+p1-tues-route;39;departement;Jura (39);;2015;18;;69.07481954203395;;260587;s1;petit effectif (moins de 20)
+p1-tues-route;39;departement;Jura (39);;2016;29;;111.31711174318758;;260517;s1;
+p1-tues-route;39;departement;Jura (39);;2017;31;;119.14461850661829;;260188;s1;
+p1-tues-route;39;departement;Jura (39);;2018;11;;42.3490640856837;;259746;s1;petit effectif (moins de 20)
+p1-tues-route;39;departement;Jura (39);;2019;15;;57.87059363654952;;259199;s1;petit effectif (moins de 20)
+p1-tues-route;39;departement;Jura (39);;2020;15;;57.96026244406835;;258798;s1;petit effectif (moins de 20)
+p1-tues-route;39;departement;Jura (39);;2021;17;;65.75003384192918;;258555;s1;petit effectif (moins de 20)
+p1-tues-route;39;departement;Jura (39);;2022;28;;108.3570364350535;;258405;s1;
+p1-tues-route;39;departement;Jura (39);;2023;31;;120.16761444027088;;257973;s1;
+p1-tues-route;39;departement;Jura (39);;2024;35;;135.87589483982174;;257588;s1;population provisoire
+p1-tues-route;39;departement;Jura (39);;2025;28;;108.99097710410975;;256902;s1;population provisoire
+p1-tues-route;40;departement;Landes (40);;2005;51;;142.6397869912514;;357544;s1;
+p1-tues-route;40;departement;Landes (40);;2006;40;;110.24537865153366;;362827;s1;
+p1-tues-route;40;departement;Landes (40);;2007;47;;127.89394054836569;;367492;s1;
+p1-tues-route;40;departement;Landes (40);;2008;36;;96.47801641198257;;373142;s1;
+p1-tues-route;40;departement;Landes (40);;2009;54;;142.35213172317256;;379341;s1;
+p1-tues-route;40;departement;Landes (40);;2010;40;;104.07993338884263;;384320;s1;
+p1-tues-route;40;departement;Landes (40);;2011;39;;100.53386057757992;;387929;s1;
+p1-tues-route;40;departement;Landes (40);;2012;35;;89.08481892874232;;392884;s1;
+p1-tues-route;40;departement;Landes (40);;2013;38;;95.6634258583275;;397226;s1;
+p1-tues-route;40;departement;Landes (40);;2014;25;;62.42555752265424;;400477;s1;
+p1-tues-route;40;departement;Landes (40);;2015;32;;79.35838743756726;;403234;s1;
+p1-tues-route;40;departement;Landes (40);;2016;22;;54.319646428483246;;405010;s1;
+p1-tues-route;40;departement;Landes (40);;2017;36;;88.3557004152718;;407444;s1;
+p1-tues-route;40;departement;Landes (40);;2018;29;;70.67051699138551;;410355;s1;
+p1-tues-route;40;departement;Landes (40);;2019;28;;67.68353114651066;;413690;s1;
+p1-tues-route;40;departement;Landes (40);;2020;26;;62.182807888606675;;418122;s1;
+p1-tues-route;40;departement;Landes (40);;2021;23;;54.376607656226355;;422976;s1;
+p1-tues-route;40;departement;Landes (40);;2022;32;;74.69183781601066;;428427;s1;
+p1-tues-route;40;departement;Landes (40);;2023;29;;66.88654657840718;;433570;s1;
+p1-tues-route;40;departement;Landes (40);;2024;33;;75.35020721306984;;437955;s1;population provisoire
+p1-tues-route;40;departement;Landes (40);;2025;32;;72.376411622747;;442133;s1;population provisoire
+p1-tues-route;41;departement;Loir-et-Cher (41);;2005;42;;129.83439931496898;;323489;s1;
+p1-tues-route;41;departement;Loir-et-Cher (41);;2006;48;;147.6096462903851;;325182;s1;
+p1-tues-route;41;departement;Loir-et-Cher (41);;2007;40;;122.58995804358686;;326291;s1;
+p1-tues-route;41;departement;Loir-et-Cher (41);;2008;58;;177.58780645378582;;326599;s1;
+p1-tues-route;41;departement;Loir-et-Cher (41);;2009;40;;122.00031720082472;;327868;s1;
+p1-tues-route;41;departement;Loir-et-Cher (41);;2010;33;;99.9760663356348;;330079;s1;
+p1-tues-route;41;departement;Loir-et-Cher (41);;2011;38;;114.70659261048056;;331280;s1;
+p1-tues-route;41;departement;Loir-et-Cher (41);;2012;38;;114.57654919555202;;331656;s1;
+p1-tues-route;41;departement;Loir-et-Cher (41);;2013;31;;93.37321273128694;;332001;s1;
+p1-tues-route;41;departement;Loir-et-Cher (41);;2014;43;;128.90963434632323;;333567;s1;
+p1-tues-route;41;departement;Loir-et-Cher (41);;2015;27;;81.06890857228645;;333050;s1;
+p1-tues-route;41;departement;Loir-et-Cher (41);;2016;31;;93.15771601321036;;332769;s1;
+p1-tues-route;41;departement;Loir-et-Cher (41);;2017;35;;105.44868415106278;;331915;s1;
+p1-tues-route;41;departement;Loir-et-Cher (41);;2018;30;;90.84082265448995;;330248;s1;
+p1-tues-route;41;departement;Loir-et-Cher (41);;2019;31;;94.09050899930192;;329470;s1;
+p1-tues-route;41;departement;Loir-et-Cher (41);;2020;20;;60.72438114265068;;329357;s1;
+p1-tues-route;41;departement;Loir-et-Cher (41);;2021;22;;66.9702652022502;;328504;s1;
+p1-tues-route;41;departement;Loir-et-Cher (41);;2022;25;;75.9986989022748;;328953;s1;
+p1-tues-route;41;departement;Loir-et-Cher (41);;2023;17;;51.74360738168215;;328543;s1;petit effectif (moins de 20)
+p1-tues-route;41;departement;Loir-et-Cher (41);;2024;19;;57.91605829403678;;328061;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;41;departement;Loir-et-Cher (41);;2025;30;;91.63019275938217;;327403;s1;population provisoire
+p1-tues-route;42;departement;Loire (42);;2005;52;;70.32795820355345;;739393;s1;
+p1-tues-route;42;departement;Loire (42);;2006;44;;59.35766907829681;;741269;s1;
+p1-tues-route;42;departement;Loire (42);;2007;38;;51.305038154746796;;740668;s1;
+p1-tues-route;42;departement;Loire (42);;2008;42;;56.59797648758348;;742076;s1;
+p1-tues-route;42;departement;Loire (42);;2009;38;;50.930486587188305;;746115;s1;
+p1-tues-route;42;departement;Loire (42);;2010;36;;48.06748675139897;;748947;s1;
+p1-tues-route;42;departement;Loire (42);;2011;33;;44.05562757241477;;749053;s1;
+p1-tues-route;42;departement;Loire (42);;2012;36;;47.760370302071074;;753763;s1;
+p1-tues-route;42;departement;Loire (42);;2013;27;;35.680540229809104;;756715;s1;
+p1-tues-route;42;departement;Loire (42);;2014;47;;62.0621810234978;;757305;s1;
+p1-tues-route;42;departement;Loire (42);;2015;30;;39.504300043059686;;759411;s1;
+p1-tues-route;42;departement;Loire (42);;2016;29;;38.05789261637513;;761997;s1;
+p1-tues-route;42;departement;Loire (42);;2017;29;;38.01080293233684;;762941;s1;
+p1-tues-route;42;departement;Loire (42);;2018;21;;27.507037217021356;;763441;s1;
+p1-tues-route;42;departement;Loire (42);;2019;24;;31.346570293377777;;765634;s1;
+p1-tues-route;42;departement;Loire (42);;2020;23;;29.928120461986083;;768508;s1;
+p1-tues-route;42;departement;Loire (42);;2021;33;;42.91125562234974;;769029;s1;
+p1-tues-route;42;departement;Loire (42);;2022;42;;54.401255891850305;;772041;s1;
+p1-tues-route;42;departement;Loire (42);;2023;31;;40.0447985036163;;774133;s1;
+p1-tues-route;42;departement;Loire (42);;2024;35;;45.139332221616066;;775377;s1;population provisoire
+p1-tues-route;42;departement;Loire (42);;2025;20;;25.7622734691091;;776329;s1;population provisoire
+p1-tues-route;43;departement;Haute-Loire (43);;2005;24;;110.18271967679736;;217820;s1;
+p1-tues-route;43;departement;Haute-Loire (43);;2006;27;;123.0158006961783;;219484;s1;
+p1-tues-route;43;departement;Haute-Loire (43);;2007;30;;136.09330557029898;;220437;s1;
+p1-tues-route;43;departement;Haute-Loire (43);;2008;14;;63.110253613062014;;221834;s1;petit effectif (moins de 20)
+p1-tues-route;43;departement;Haute-Loire (43);;2009;29;;129.97373634155306;;223122;s1;
+p1-tues-route;43;departement;Haute-Loire (43);;2010;18;;80.35499049132612;;224006;s1;petit effectif (moins de 20)
+p1-tues-route;43;departement;Haute-Loire (43);;2011;21;;93.37192706318612;;224907;s1;
+p1-tues-route;43;departement;Haute-Loire (43);;2012;16;;70.89496025451291;;225686;s1;petit effectif (moins de 20)
+p1-tues-route;43;departement;Haute-Loire (43);;2013;23;;101.67858074384513;;226203;s1;
+p1-tues-route;43;departement;Haute-Loire (43);;2014;19;;83.86114360117406;;226565;s1;petit effectif (moins de 20)
+p1-tues-route;43;departement;Haute-Loire (43);;2015;27;;118.92491873463887;;227034;s1;
+p1-tues-route;43;departement;Haute-Loire (43);;2016;10;;43.98717334025398;;227339;s1;petit effectif (moins de 20)
+p1-tues-route;43;departement;Haute-Loire (43);;2017;12;;52.79761354786764;;227283;s1;petit effectif (moins de 20)
+p1-tues-route;43;departement;Haute-Loire (43);;2018;29;;127.44339755308675;;227552;s1;
+p1-tues-route;43;departement;Haute-Loire (43);;2019;15;;65.91378476952147;;227570;s1;petit effectif (moins de 20)
+p1-tues-route;43;departement;Haute-Loire (43);;2020;11;;48.35398634659258;;227489;s1;petit effectif (moins de 20)
+p1-tues-route;43;departement;Haute-Loire (43);;2021;16;;70.39650833318667;;227284;s1;petit effectif (moins de 20)
+p1-tues-route;43;departement;Haute-Loire (43);;2022;31;;135.86896971875123;;228161;s1;
+p1-tues-route;43;departement;Haute-Loire (43);;2023;18;;78.72156183578682;;228654;s1;petit effectif (moins de 20)
+p1-tues-route;43;departement;Haute-Loire (43);;2024;11;;48.06641905178064;;228850;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;43;departement;Haute-Loire (43);;2025;12;;52.38550493078565;;229071;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;44;departement;Loire-Atlantique (44);;2005;104;;85.32913251450185;;1218810;s1;
+p1-tues-route;44;departement;Loire-Atlantique (44);;2006;97;;78.60074468128208;;1234085;s1;
+p1-tues-route;44;departement;Loire-Atlantique (44);;2007;88;;70.58079977670802;;1246798;s1;
+p1-tues-route;44;departement;Loire-Atlantique (44);;2008;86;;68.47837078808253;;1255871;s1;
+p1-tues-route;44;departement;Loire-Atlantique (44);;2009;86;;67.91128575015912;;1266358;s1;
+p1-tues-route;44;departement;Loire-Atlantique (44);;2010;78;;60.839965929619076;;1282052;s1;
+p1-tues-route;44;departement;Loire-Atlantique (44);;2011;76;;58.62550950196086;;1296364;s1;
+p1-tues-route;44;departement;Loire-Atlantique (44);;2012;80;;60.91427762138883;;1313321;s1;
+p1-tues-route;44;departement;Loire-Atlantique (44);;2013;61;;45.912299980430824;;1328620;s1;
+p1-tues-route;44;departement;Loire-Atlantique (44);;2014;61;;45.299541360709114;;1346592;s1;
+p1-tues-route;44;departement;Loire-Atlantique (44);;2015;83;;60.795750450291415;;1365227;s1;
+p1-tues-route;44;departement;Loire-Atlantique (44);;2016;73;;52.86591177041421;;1380852;s1;
+p1-tues-route;44;departement;Loire-Atlantique (44);;2017;59;;42.296665947384376;;1394909;s1;
+p1-tues-route;44;departement;Loire-Atlantique (44);;2018;52;;36.81410716586596;;1412502;s1;
+p1-tues-route;44;departement;Loire-Atlantique (44);;2019;71;;49.67563906660173;;1429272;s1;
+p1-tues-route;44;departement;Loire-Atlantique (44);;2020;56;;38.749739650186726;;1445171;s1;
+p1-tues-route;44;departement;Loire-Atlantique (44);;2021;56;;38.41389046279134;;1457806;s1;
+p1-tues-route;44;departement;Loire-Atlantique (44);;2022;63;;42.76532831553481;;1473156;s1;
+p1-tues-route;44;departement;Loire-Atlantique (44);;2023;56;;37.64528728059856;;1487570;s1;
+p1-tues-route;44;departement;Loire-Atlantique (44);;2024;50;;33.34816214943579;;1499333;s1;population provisoire
+p1-tues-route;44;departement;Loire-Atlantique (44);;2025;63;;41.705310277578626;;1510599;s1;population provisoire
+p1-tues-route;45;departement;Loiret (45);;2005;76;;118.53349117003474;;641169;s1;
+p1-tues-route;45;departement;Loiret (45);;2006;57;;88.3275868748305;;645325;s1;
+p1-tues-route;45;departement;Loiret (45);;2007;79;;121.96383386364444;;647733;s1;
+p1-tues-route;45;departement;Loiret (45);;2008;54;;82.97875282934497;;650769;s1;
+p1-tues-route;45;departement;Loiret (45);;2009;69;;105.58369420513841;;653510;s1;
+p1-tues-route;45;departement;Loiret (45);;2010;56;;85.35219210339808;;656105;s1;
+p1-tues-route;45;departement;Loiret (45);;2011;59;;89.44991335487205;;659587;s1;
+p1-tues-route;45;departement;Loiret (45);;2012;45;;67.94534778203737;;662297;s1;
+p1-tues-route;45;departement;Loiret (45);;2013;34;;51.082728478771365;;665587;s1;
+p1-tues-route;45;departement;Loiret (45);;2014;25;;37.32808550221953;;669737;s1;
+p1-tues-route;45;departement;Loiret (45);;2015;48;;71.2854700905474;;673349;s1;
+p1-tues-route;45;departement;Loiret (45);;2016;43;;63.766998353921664;;674330;s1;
+p1-tues-route;45;departement;Loiret (45);;2017;37;;54.563821237124046;;678105;s1;
+p1-tues-route;45;departement;Loiret (45);;2018;45;;66.28906451399068;;678845;s1;
+p1-tues-route;45;departement;Loiret (45);;2019;35;;51.43775884215075;;680434;s1;
+p1-tues-route;45;departement;Loiret (45);;2020;32;;46.899915580151955;;682304;s1;
+p1-tues-route;45;departement;Loiret (45);;2021;37;;54.04923739447617;;684561;s1;
+p1-tues-route;45;departement;Loiret (45);;2022;31;;45.11958874222597;;687063;s1;
+p1-tues-route;45;departement;Loiret (45);;2023;27;;39.05865742374882;;691268;s1;
+p1-tues-route;45;departement;Loiret (45);;2024;43;;62.031786241349806;;693193;s1;population provisoire
+p1-tues-route;45;departement;Loiret (45);;2025;32;;46.04780337587958;;694930;s1;population provisoire
+p1-tues-route;46;departement;Lot (46);;2005;24;;142.62707180678785;;168271;s1;
+p1-tues-route;46;departement;Lot (46);;2006;17;;100.27664556924692;;169531;s1;petit effectif (moins de 20)
+p1-tues-route;46;departement;Lot (46);;2007;30;;175.26128536626686;;171173;s1;
+p1-tues-route;46;departement;Lot (46);;2008;17;;98.3819069885877;;172796;s1;petit effectif (moins de 20)
+p1-tues-route;46;departement;Lot (46);;2009;20;;115.23259699703853;;173562;s1;
+p1-tues-route;46;departement;Lot (46);;2010;19;;108.83387368396934;;174578;s1;petit effectif (moins de 20)
+p1-tues-route;46;departement;Lot (46);;2011;23;;131.61358252171624;;174754;s1;
+p1-tues-route;46;departement;Lot (46);;2012;5;;28.67860461381391;;174346;s1;petit effectif (moins de 20)
+p1-tues-route;46;departement;Lot (46);;2013;16;;92.08209118429079;;173758;s1;petit effectif (moins de 20)
+p1-tues-route;46;departement;Lot (46);;2014;17;;97.89919837832856;;173648;s1;petit effectif (moins de 20)
+p1-tues-route;46;departement;Lot (46);;2015;13;;74.97116493656286;;173400;s1;petit effectif (moins de 20)
+p1-tues-route;46;departement;Lot (46);;2016;23;;132.68184623904654;;173347;s1;
+p1-tues-route;46;departement;Lot (46);;2017;9;;51.77531813056585;;173828;s1;petit effectif (moins de 20)
+p1-tues-route;46;departement;Lot (46);;2018;9;;51.745252373094765;;173929;s1;petit effectif (moins de 20)
+p1-tues-route;46;departement;Lot (46);;2019;16;;91.9043734993739;;174094;s1;petit effectif (moins de 20)
+p1-tues-route;46;departement;Lot (46);;2020;8;;45.80065265930039;;174670;s1;petit effectif (moins de 20)
+p1-tues-route;46;departement;Lot (46);;2021;18;;102.89124395513942;;174942;s1;petit effectif (moins de 20)
+p1-tues-route;46;departement;Lot (46);;2022;8;;45.552898303154535;;175620;s1;petit effectif (moins de 20)
+p1-tues-route;46;departement;Lot (46);;2023;13;;73.66565990264799;;176473;s1;petit effectif (moins de 20)
+p1-tues-route;46;departement;Lot (46);;2024;17;;96.17016462069355;;176770;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;46;departement;Lot (46);;2025;11;;62.123026182031765;;177068;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;47;departement;Lot-et-Garonne (47);;2005;55;;172.02606038427493;;319719;s1;
+p1-tues-route;47;departement;Lot-et-Garonne (47);;2006;47;;145.8304891216661;;322292;s1;
+p1-tues-route;47;departement;Lot-et-Garonne (47);;2007;43;;132.64645093623716;;324170;s1;
+p1-tues-route;47;departement;Lot-et-Garonne (47);;2008;35;;107.23072068235504;;326399;s1;
+p1-tues-route;47;departement;Lot-et-Garonne (47);;2009;36;;109.19116643463543;;329697;s1;
+p1-tues-route;47;departement;Lot-et-Garonne (47);;2010;34;;102.68087689468868;;331123;s1;
+p1-tues-route;47;departement;Lot-et-Garonne (47);;2011;39;;117.87249218716943;;330866;s1;
+p1-tues-route;47;departement;Lot-et-Garonne (47);;2012;27;;81.29616191786678;;332119;s1;
+p1-tues-route;47;departement;Lot-et-Garonne (47);;2013;15;;45.02070952638214;;333180;s1;petit effectif (moins de 20)
+p1-tues-route;47;departement;Lot-et-Garonne (47);;2014;20;;60.01788532982829;;333234;s1;
+p1-tues-route;47;departement;Lot-et-Garonne (47);;2015;40;;119.96988755822288;;333417;s1;
+p1-tues-route;47;departement;Lot-et-Garonne (47);;2016;25;;75.11274422908785;;332833;s1;
+p1-tues-route;47;departement;Lot-et-Garonne (47);;2017;29;;87.12842730184292;;332842;s1;
+p1-tues-route;47;departement;Lot-et-Garonne (47);;2018;25;;75.30800975991806;;331970;s1;
+p1-tues-route;47;departement;Lot-et-Garonne (47);;2019;23;;69.42956069200142;;331271;s1;
+p1-tues-route;47;departement;Lot-et-Garonne (47);;2020;25;;75.56431429918632;;330844;s1;
+p1-tues-route;47;departement;Lot-et-Garonne (47);;2021;24;;72.4574237159186;;331229;s1;
+p1-tues-route;47;departement;Lot-et-Garonne (47);;2022;28;;84.27997808720569;;332226;s1;
+p1-tues-route;47;departement;Lot-et-Garonne (47);;2023;32;;95.92268631483026;;333602;s1;
+p1-tues-route;47;departement;Lot-et-Garonne (47);;2024;23;;68.77147239722402;;334441;s1;population provisoire
+p1-tues-route;47;departement;Lot-et-Garonne (47);;2025;28;;83.58333706473232;;334995;s1;population provisoire
+p1-tues-route;48;departement;Lozère (48);;2005;8;;104.85202757608326;;76298;s1;petit effectif (moins de 20)
+p1-tues-route;48;departement;Lozère (48);;2006;12;;156.25;;76800;s1;petit effectif (moins de 20)
+p1-tues-route;48;departement;Lozère (48);;2007;9;;117.06555671175857;;76880;s1;petit effectif (moins de 20)
+p1-tues-route;48;departement;Lozère (48);;2008;5;;64.95784236030815;;76973;s1;petit effectif (moins de 20)
+p1-tues-route;48;departement;Lozère (48);;2009;6;;77.75747443723027;;77163;s1;petit effectif (moins de 20)
+p1-tues-route;48;departement;Lozère (48);;2010;11;;142.70517111647337;;77082;s1;petit effectif (moins de 20)
+p1-tues-route;48;departement;Lozère (48);;2011;9;;116.64679350925398;;77156;s1;petit effectif (moins de 20)
+p1-tues-route;48;departement;Lozère (48);;2012;13;;169.07490018078008;;76889;s1;petit effectif (moins de 20)
+p1-tues-route;48;departement;Lozère (48);;2013;16;;208.85819833696658;;76607;s1;petit effectif (moins de 20)
+p1-tues-route;48;departement;Lozère (48);;2014;15;;196.43792561550552;;76360;s1;petit effectif (moins de 20)
+p1-tues-route;48;departement;Lozère (48);;2015;14;;183.4645978849153;;76309;s1;petit effectif (moins de 20)
+p1-tues-route;48;departement;Lozère (48);;2016;7;;91.59666064745754;;76422;s1;petit effectif (moins de 20)
+p1-tues-route;48;departement;Lozère (48);;2017;8;;104.4372788866986;;76601;s1;petit effectif (moins de 20)
+p1-tues-route;48;departement;Lozère (48);;2018;3;;39.20543648719289;;76520;s1;petit effectif (moins de 20)
+p1-tues-route;48;departement;Lozère (48);;2019;4;;52.21659443371103;;76604;s1;petit effectif (moins de 20)
+p1-tues-route;48;departement;Lozère (48);;2020;4;;52.19683426200201;;76633;s1;petit effectif (moins de 20)
+p1-tues-route;48;departement;Lozère (48);;2021;8;;104.54919693148106;;76519;s1;petit effectif (moins de 20)
+p1-tues-route;48;departement;Lozère (48);;2022;7;;91.49967975112087;;76503;s1;petit effectif (moins de 20)
+p1-tues-route;48;departement;Lozère (48);;2023;11;;143.81716915513948;;76486;s1;petit effectif (moins de 20)
+p1-tues-route;48;departement;Lozère (48);;2024;3;;39.22953199168334;;76473;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;48;departement;Lozère (48);;2025;8;;104.69970814956353;;76409;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;49;departement;Maine-et-Loire (49);;2005;69;;90.60718633170897;;761529;s1;
+p1-tues-route;49;departement;Maine-et-Loire (49);;2006;57;;74.34856957265225;;766659;s1;
+p1-tues-route;49;departement;Maine-et-Loire (49);;2007;60;;77.8435267269262;;770777;s1;
+p1-tues-route;49;departement;Maine-et-Loire (49);;2008;42;;54.20592832169412;;774823;s1;
+p1-tues-route;49;departement;Maine-et-Loire (49);;2009;55;;70.50540840578297;;780082;s1;
+p1-tues-route;49;departement;Maine-et-Loire (49);;2010;52;;66.25807520291536;;784810;s1;
+p1-tues-route;49;departement;Maine-et-Loire (49);;2011;37;;46.81511698085515;;790343;s1;
+p1-tues-route;49;departement;Maine-et-Loire (49);;2012;27;;33.938485865877624;;795557;s1;
+p1-tues-route;49;departement;Maine-et-Loire (49);;2013;36;;44.98925881445805;;800191;s1;
+p1-tues-route;49;departement;Maine-et-Loire (49);;2014;33;;40.94861817026683;;805888;s1;
+p1-tues-route;49;departement;Maine-et-Loire (49);;2015;32;;39.49710313434199;;810186;s1;
+p1-tues-route;49;departement;Maine-et-Loire (49);;2016;40;;49.325839094180296;;810934;s1;
+p1-tues-route;49;departement;Maine-et-Loire (49);;2017;44;;54.08774261118411;;813493;s1;
+p1-tues-route;49;departement;Maine-et-Loire (49);;2018;38;;46.57530552787593;;815883;s1;
+p1-tues-route;49;departement;Maine-et-Loire (49);;2019;32;;39.106752880762286;;818273;s1;
+p1-tues-route;49;departement;Maine-et-Loire (49);;2020;29;;35.33512933266562;;820713;s1;
+p1-tues-route;49;departement;Maine-et-Loire (49);;2021;26;;31.52497202158733;;824743;s1;
+p1-tues-route;49;departement;Maine-et-Loire (49);;2022;36;;43.470333308780646;;828151;s1;
+p1-tues-route;49;departement;Maine-et-Loire (49);;2023;36;;43.177064343420774;;833776;s1;
+p1-tues-route;49;departement;Maine-et-Loire (49);;2024;41;;48.97943580468434;;837086;s1;population provisoire
+p1-tues-route;49;departement;Maine-et-Loire (49);;2025;46;;54.74261450726887;;840296;s1;population provisoire
+p1-tues-route;50;departement;Manche (50);;2005;44;;89.59296288000651;;491110;s1;
+p1-tues-route;50;departement;Manche (50);;2006;49;;99.47966046982823;;492563;s1;
+p1-tues-route;50;departement;Manche (50);;2007;49;;98.95931156632395;;495153;s1;
+p1-tues-route;50;departement;Manche (50);;2008;49;;98.60404840050147;;496937;s1;
+p1-tues-route;50;departement;Manche (50);;2009;35;;70.31472872577658;;497762;s1;
+p1-tues-route;50;departement;Manche (50);;2010;46;;92.23113121482434;;498747;s1;
+p1-tues-route;50;departement;Manche (50);;2011;37;;74.06947716958507;;499531;s1;
+p1-tues-route;50;departement;Manche (50);;2012;36;;72.09516561861658;;499340;s1;
+p1-tues-route;50;departement;Manche (50);;2013;29;;58.00939752239863;;499919;s1;
+p1-tues-route;50;departement;Manche (50);;2014;33;;66.00554446573513;;499958;s1;
+p1-tues-route;50;departement;Manche (50);;2015;29;;58.082826110032904;;499287;s1;
+p1-tues-route;50;departement;Manche (50);;2016;36;;72.236647256412;;498362;s1;
+p1-tues-route;50;departement;Manche (50);;2017;32;;64.40147881895739;;496883;s1;
+p1-tues-route;50;departement;Manche (50);;2018;35;;70.56693475381213;;495983;s1;
+p1-tues-route;50;departement;Manche (50);;2019;37;;74.74068014018928;;495045;s1;
+p1-tues-route;50;departement;Manche (50);;2020;25;;50.495563459794425;;495093;s1;
+p1-tues-route;50;departement;Manche (50);;2021;27;;54.489533973215366;;495508;s1;
+p1-tues-route;50;departement;Manche (50);;2022;32;;64.41029357004116;;496815;s1;
+p1-tues-route;50;departement;Manche (50);;2023;30;;60.298841056274895;;497522;s1;
+p1-tues-route;50;departement;Manche (50);;2024;35;;70.32617278939723;;497681;s1;population provisoire
+p1-tues-route;50;departement;Manche (50);;2025;43;;86.35786700085153;;497928;s1;population provisoire
+p1-tues-route;51;departement;Marne (51);;2005;80;;141.42396252264993;;565675;s1;
+p1-tues-route;51;departement;Marne (51);;2006;57;;100.73501213238347;;565841;s1;
+p1-tues-route;51;departement;Marne (51);;2007;50;;88.26265554086473;;566491;s1;
+p1-tues-route;51;departement;Marne (51);;2008;33;;58.30285683998516;;566010;s1;
+p1-tues-route;51;departement;Marne (51);;2009;55;;97.14825707195153;;566145;s1;
+p1-tues-route;51;departement;Marne (51);;2010;45;;79.6027645155641;;565307;s1;
+p1-tues-route;51;departement;Marne (51);;2011;46;;81.19017740053762;;566571;s1;
+p1-tues-route;51;departement;Marne (51);;2012;40;;70.32967032967034;;568750;s1;
+p1-tues-route;51;departement;Marne (51);;2013;32;;56.14044936920942;;569999;s1;
+p1-tues-route;51;departement;Marne (51);;2014;45;;78.83437248715437;;570817;s1;
+p1-tues-route;51;departement;Marne (51);;2015;41;;71.64162413309266;;572293;s1;
+p1-tues-route;51;departement;Marne (51);;2016;39;;68.31522396007588;;570883;s1;
+p1-tues-route;51;departement;Marne (51);;2017;30;;52.73380852354125;;568895;s1;
+p1-tues-route;51;departement;Marne (51);;2018;41;;72.2515340234236;;567462;s1;
+p1-tues-route;51;departement;Marne (51);;2019;39;;68.80066330895907;;566855;s1;
+p1-tues-route;51;departement;Marne (51);;2020;29;;51.17716298514627;;566659;s1;
+p1-tues-route;51;departement;Marne (51);;2021;24;;42.45593427821374;;565292;s1;
+p1-tues-route;51;departement;Marne (51);;2022;35;;62.04496664639864;;564107;s1;
+p1-tues-route;51;departement;Marne (51);;2023;40;;71.0383678224609;;563076;s1;
+p1-tues-route;51;departement;Marne (51);;2024;34;;60.613407685780096;;560932;s1;population provisoire
+p1-tues-route;51;departement;Marne (51);;2025;41;;73.37807606263982;;558750;s1;population provisoire
+p1-tues-route;52;departement;Haute-Marne (52);;2005;21;;111.21879915473713;;188817;s1;
+p1-tues-route;52;departement;Haute-Marne (52);;2006;25;;133.22533199752735;;187652;s1;
+p1-tues-route;52;departement;Haute-Marne (52);;2007;19;;101.38361960865922;;187407;s1;petit effectif (moins de 20)
+p1-tues-route;52;departement;Haute-Marne (52);;2008;26;;139.43261650667668;;186470;s1;
+p1-tues-route;52;departement;Haute-Marne (52);;2009;19;;102.58403792369907;;185214;s1;petit effectif (moins de 20)
+p1-tues-route;52;departement;Haute-Marne (52);;2010;17;;92.37172555816974;;184039;s1;petit effectif (moins de 20)
+p1-tues-route;52;departement;Haute-Marne (52);;2011;17;;93.2145305003427;;182375;s1;petit effectif (moins de 20)
+p1-tues-route;52;departement;Haute-Marne (52);;2012;17;;93.33684719110994;;182136;s1;petit effectif (moins de 20)
+p1-tues-route;52;departement;Haute-Marne (52);;2013;17;;93.6530759526446;;181521;s1;petit effectif (moins de 20)
+p1-tues-route;52;departement;Haute-Marne (52);;2014;24;;132.83667177718863;;180673;s1;
+p1-tues-route;52;departement;Haute-Marne (52);;2015;18;;100.47221943132725;;179154;s1;petit effectif (moins de 20)
+p1-tues-route;52;departement;Haute-Marne (52);;2016;11;;61.76860358033287;;178084;s1;petit effectif (moins de 20)
+p1-tues-route;52;departement;Haute-Marne (52);;2017;15;;85.40195855158278;;175640;s1;petit effectif (moins de 20)
+p1-tues-route;52;departement;Haute-Marne (52);;2018;16;;91.91757291648715;;174069;s1;petit effectif (moins de 20)
+p1-tues-route;52;departement;Haute-Marne (52);;2019;12;;69.56037840845855;;172512;s1;petit effectif (moins de 20)
+p1-tues-route;52;departement;Haute-Marne (52);;2020;10;;58.20789531892106;;171798;s1;petit effectif (moins de 20)
+p1-tues-route;52;departement;Haute-Marne (52);;2021;21;;122.77686182341179;;171042;s1;
+p1-tues-route;52;departement;Haute-Marne (52);;2022;15;;88.3054190092132;;169865;s1;petit effectif (moins de 20)
+p1-tues-route;52;departement;Haute-Marne (52);;2023;18;;106.93217529747938;;168331;s1;petit effectif (moins de 20)
+p1-tues-route;52;departement;Haute-Marne (52);;2024;21;;125.60935490624159;;167185;s1;population provisoire
+p1-tues-route;52;departement;Haute-Marne (52);;2025;22;;132.62279665308287;;165884;s1;population provisoire
+p1-tues-route;53;departement;Mayenne (53);;2005;25;;84.20797348459331;;296884;s1;
+p1-tues-route;53;departement;Mayenne (53);;2006;29;;96.98996655518394;;299000;s1;
+p1-tues-route;53;departement;Mayenne (53);;2007;20;;66.5240833812861;;300643;s1;
+p1-tues-route;53;departement;Mayenne (53);;2008;28;;92.41442589188172;;302983;s1;
+p1-tues-route;53;departement;Mayenne (53);;2009;28;;91.75905383307062;;305147;s1;
+p1-tues-route;53;departement;Mayenne (53);;2010;26;;84.8738480823407;;306337;s1;
+p1-tues-route;53;departement;Mayenne (53);;2011;32;;104.22400343939212;;307031;s1;
+p1-tues-route;53;departement;Mayenne (53);;2012;24;;78.0607117185391;;307453;s1;
+p1-tues-route;53;departement;Mayenne (53);;2013;19;;61.78861788617887;;307500;s1;petit effectif (moins de 20)
+p1-tues-route;53;departement;Mayenne (53);;2014;16;;52.03742792003148;;307471;s1;petit effectif (moins de 20)
+p1-tues-route;53;departement;Mayenne (53);;2015;19;;61.70033123335715;;307940;s1;petit effectif (moins de 20)
+p1-tues-route;53;departement;Mayenne (53);;2016;21;;68.25095551337719;;307688;s1;
+p1-tues-route;53;departement;Mayenne (53);;2017;22;;71.55751435216055;;307445;s1;
+p1-tues-route;53;departement;Mayenne (53);;2018;21;;68.38519753552774;;307084;s1;
+p1-tues-route;53;departement;Mayenne (53);;2019;8;;26.0533703291192;;307062;s1;petit effectif (moins de 20)
+p1-tues-route;53;departement;Mayenne (53);;2020;9;;29.360144582400878;;306538;s1;petit effectif (moins de 20)
+p1-tues-route;53;departement;Mayenne (53);;2021;25;;81.71723874181602;;305933;s1;
+p1-tues-route;53;departement;Mayenne (53);;2022;18;;58.931956508216096;;305437;s1;petit effectif (moins de 20)
+p1-tues-route;53;departement;Mayenne (53);;2023;19;;62.199641206280205;;305468;s1;petit effectif (moins de 20)
+p1-tues-route;53;departement;Mayenne (53);;2024;17;;55.7753761556986;;304794;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;53;departement;Mayenne (53);;2025;17;;55.88777734309507;;304181;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;54;departement;Meurthe-et-Moselle (54);;2005;68;;93.94899398588278;;723797;s1;
+p1-tues-route;54;departement;Meurthe-et-Moselle (54);;2006;45;;62.04312134807294;;725302;s1;
+p1-tues-route;54;departement;Meurthe-et-Moselle (54);;2007;37;;50.9226636131419;;726592;s1;
+p1-tues-route;54;departement;Meurthe-et-Moselle (54);;2008;47;;64.40402977384593;;729768;s1;
+p1-tues-route;54;departement;Meurthe-et-Moselle (54);;2009;33;;45.14246551731213;;731019;s1;
+p1-tues-route;54;departement;Meurthe-et-Moselle (54);;2010;33;;45.069222228140404;;732207;s1;
+p1-tues-route;54;departement;Meurthe-et-Moselle (54);;2011;44;;60.017132163181124;;733124;s1;
+p1-tues-route;54;departement;Meurthe-et-Moselle (54);;2012;32;;43.64037061584745;;733266;s1;
+p1-tues-route;54;departement;Meurthe-et-Moselle (54);;2013;40;;54.71926282209126;;731004;s1;
+p1-tues-route;54;departement;Meurthe-et-Moselle (54);;2014;41;;55.99922420586954;;732153;s1;
+p1-tues-route;54;departement;Meurthe-et-Moselle (54);;2015;27;;36.76455570034436;;734403;s1;
+p1-tues-route;54;departement;Meurthe-et-Moselle (54);;2016;34;;46.3328250349881;;733821;s1;
+p1-tues-route;54;departement;Meurthe-et-Moselle (54);;2017;33;;44.990940460625424;;733481;s1;
+p1-tues-route;54;departement;Meurthe-et-Moselle (54);;2018;32;;43.62829240226922;;733469;s1;
+p1-tues-route;54;departement;Meurthe-et-Moselle (54);;2019;29;;39.522459659834276;;733760;s1;
+p1-tues-route;54;departement;Meurthe-et-Moselle (54);;2020;25;;34.1254999385741;;732590;s1;
+p1-tues-route;54;departement;Meurthe-et-Moselle (54);;2021;33;;45.0520556024279;;732486;s1;
+p1-tues-route;54;departement;Meurthe-et-Moselle (54);;2022;36;;49.120068549784556;;732898;s1;
+p1-tues-route;54;departement;Meurthe-et-Moselle (54);;2023;33;;45.06743727432139;;732236;s1;
+p1-tues-route;54;departement;Meurthe-et-Moselle (54);;2024;24;;32.82558535541219;;731137;s1;population provisoire
+p1-tues-route;54;departement;Meurthe-et-Moselle (54);;2025;39;;53.4171205980526;;730103;s1;population provisoire
+p1-tues-route;55;departement;Meuse (55);;2005;30;;154.92906830822622;;193637;s1;
+p1-tues-route;55;departement;Meuse (55);;2006;15;;77.44093837766397;;193696;s1;petit effectif (moins de 20)
+p1-tues-route;55;departement;Meuse (55);;2007;17;;87.64603375918995;;193962;s1;petit effectif (moins de 20)
+p1-tues-route;55;departement;Meuse (55);;2008;20;;102.97706700717751;;194218;s1;
+p1-tues-route;55;departement;Meuse (55);;2009;22;;113.40030824265604;;194003;s1;
+p1-tues-route;55;departement;Meuse (55);;2010;17;;87.66366031878633;;193923;s1;petit effectif (moins de 20)
+p1-tues-route;55;departement;Meuse (55);;2011;17;;87.82942492392422;;193557;s1;petit effectif (moins de 20)
+p1-tues-route;55;departement;Meuse (55);;2012;14;;72.61410788381744;;192800;s1;petit effectif (moins de 20)
+p1-tues-route;55;departement;Meuse (55);;2013;7;;36.44049267546097;;192094;s1;petit effectif (moins de 20)
+p1-tues-route;55;departement;Meuse (55);;2014;15;;78.31671278650863;;191530;s1;petit effectif (moins de 20)
+p1-tues-route;55;departement;Meuse (55);;2015;14;;73.44223768006462;;190626;s1;petit effectif (moins de 20)
+p1-tues-route;55;departement;Meuse (55);;2016;12;;63.47359234085319;;189055;s1;petit effectif (moins de 20)
+p1-tues-route;55;departement;Meuse (55);;2017;16;;85.47602130489831;;187187;s1;petit effectif (moins de 20)
+p1-tues-route;55;departement;Meuse (55);;2018;18;;97.11094925952901;;185355;s1;petit effectif (moins de 20)
+p1-tues-route;55;departement;Meuse (55);;2019;17;;92.34964662679334;;184083;s1;petit effectif (moins de 20)
+p1-tues-route;55;departement;Meuse (55);;2020;11;;60.10896115321774;;183001;s1;petit effectif (moins de 20)
+p1-tues-route;55;departement;Meuse (55);;2021;10;;54.96951940149187;;181919;s1;petit effectif (moins de 20)
+p1-tues-route;55;departement;Meuse (55);;2022;14;;77.4571910702924;;180745;s1;petit effectif (moins de 20)
+p1-tues-route;55;departement;Meuse (55);;2023;11;;61.01281269066504;;180290;s1;petit effectif (moins de 20)
+p1-tues-route;55;departement;Meuse (55);;2024;20;;111.55796272848465;;179279;s1;population provisoire
+p1-tues-route;55;departement;Meuse (55);;2025;19;;106.61878174013074;;178205;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;56;departement;Morbihan (56);;2005;83;;120.73078489556059;;687480;s1;
+p1-tues-route;56;departement;Morbihan (56);;2006;60;;86.35317585392497;;694821;s1;
+p1-tues-route;56;departement;Morbihan (56);;2007;49;;69.75218046739656;;702487;s1;
+p1-tues-route;56;departement;Morbihan (56);;2008;52;;73.23592954703578;;710034;s1;
+p1-tues-route;56;departement;Morbihan (56);;2009;48;;67.02206980907087;;716182;s1;
+p1-tues-route;56;departement;Morbihan (56);;2010;48;;66.51359302272408;;721657;s1;
+p1-tues-route;56;departement;Morbihan (56);;2011;55;;75.64473381993527;;727083;s1;
+p1-tues-route;56;departement;Morbihan (56);;2012;55;;75.0984472371964;;732372;s1;
+p1-tues-route;56;departement;Morbihan (56);;2013;33;;44.7289021900897;;737778;s1;
+p1-tues-route;56;departement;Morbihan (56);;2014;44;;59.37513072649521;;741051;s1;
+p1-tues-route;56;departement;Morbihan (56);;2015;34;;45.64904210855611;;744813;s1;
+p1-tues-route;56;departement;Morbihan (56);;2016;34;;45.48202924762022;;747548;s1;
+p1-tues-route;56;departement;Morbihan (56);;2017;40;;53.27203497841817;;750863;s1;
+p1-tues-route;56;departement;Morbihan (56);;2018;46;;60.937887071497364;;754867;s1;
+p1-tues-route;56;departement;Morbihan (56);;2019;53;;69.7658500113205;;759684;s1;
+p1-tues-route;56;departement;Morbihan (56);;2020;32;;41.87599210114099;;764161;s1;
+p1-tues-route;56;departement;Morbihan (56);;2021;40;;52.03678480317737;;768687;s1;
+p1-tues-route;56;departement;Morbihan (56);;2022;43;;55.40501711757331;;776103;s1;
+p1-tues-route;56;departement;Morbihan (56);;2023;44;;56.166149682788905;;783390;s1;
+p1-tues-route;56;departement;Morbihan (56);;2024;49;;62.12274694108862;;788761;s1;population provisoire
+p1-tues-route;56;departement;Morbihan (56);;2025;40;;50.39325637443198;;793757;s1;population provisoire
+p1-tues-route;57;departement;Moselle (57);;2005;66;;63.78241306263819;;1034768;s1;
+p1-tues-route;57;departement;Moselle (57);;2006;78;;75.23322299127295;;1036776;s1;
+p1-tues-route;57;departement;Moselle (57);;2007;72;;69.29586736770986;;1039023;s1;
+p1-tues-route;57;departement;Moselle (57);;2008;56;;53.7309423064007;;1042230;s1;
+p1-tues-route;57;departement;Moselle (57);;2009;55;;52.63671669387825;;1044898;s1;
+p1-tues-route;57;departement;Moselle (57);;2010;56;;53.585132422258496;;1045066;s1;
+p1-tues-route;57;departement;Moselle (57);;2011;53;;50.71061842077566;;1045146;s1;
+p1-tues-route;57;departement;Moselle (57);;2012;60;;57.33572359594369;;1046468;s1;
+p1-tues-route;57;departement;Moselle (57);;2013;41;;39.16425392573884;;1046873;s1;
+p1-tues-route;57;departement;Moselle (57);;2014;43;;41.14226228861967;;1045154;s1;
+p1-tues-route;57;departement;Moselle (57);;2015;48;;45.95561836156732;;1044486;s1;
+p1-tues-route;57;departement;Moselle (57);;2016;47;;44.96441592658746;;1045271;s1;
+p1-tues-route;57;departement;Moselle (57);;2017;52;;49.831244573664954;;1043522;s1;
+p1-tues-route;57;departement;Moselle (57);;2018;48;;45.997983755045404;;1043524;s1;
+p1-tues-route;57;departement;Moselle (57);;2019;46;;43.95423790517924;;1046543;s1;
+p1-tues-route;57;departement;Moselle (57);;2020;39;;37.17277237395809;;1049155;s1;
+p1-tues-route;57;departement;Moselle (57);;2021;24;;22.858405511923518;;1049942;s1;
+p1-tues-route;57;departement;Moselle (57);;2022;45;;42.827734479466955;;1050721;s1;
+p1-tues-route;57;departement;Moselle (57);;2023;37;;35.194219777439365;;1051309;s1;
+p1-tues-route;57;departement;Moselle (57);;2024;46;;43.77133852753217;;1050916;s1;population provisoire
+p1-tues-route;57;departement;Moselle (57);;2025;33;;31.420940628704457;;1050255;s1;population provisoire
+p1-tues-route;58;departement;Nièvre (58);;2005;22;;98.78272739110328;;222711;s1;
+p1-tues-route;58;departement;Nièvre (58);;2006;27;;121.50121501215013;;222220;s1;
+p1-tues-route;58;departement;Nièvre (58);;2007;21;;94.81326302102146;;221488;s1;
+p1-tues-route;58;departement;Nièvre (58);;2008;26;;117.83207117057098;;220653;s1;
+p1-tues-route;58;departement;Nièvre (58);;2009;16;;72.66154705516374;;220199;s1;petit effectif (moins de 20)
+p1-tues-route;58;departement;Nièvre (58);;2010;21;;95.63538327018362;;219584;s1;
+p1-tues-route;58;departement;Nièvre (58);;2011;25;;114.49979619036279;;218341;s1;
+p1-tues-route;58;departement;Nièvre (58);;2012;17;;78.4183480483057;;216786;s1;petit effectif (moins de 20)
+p1-tues-route;58;departement;Nièvre (58);;2013;15;;69.69580106030546;;215221;s1;petit effectif (moins de 20)
+p1-tues-route;58;departement;Nièvre (58);;2014;15;;70.23491237024099;;213569;s1;petit effectif (moins de 20)
+p1-tues-route;58;departement;Nièvre (58);;2015;12;;56.6714050258091;;211747;s1;petit effectif (moins de 20)
+p1-tues-route;58;departement;Nièvre (58);;2016;28;;133.8681685400242;;209161;s1;
+p1-tues-route;58;departement;Nièvre (58);;2017;23;;111.01350503422113;;207182;s1;
+p1-tues-route;58;departement;Nièvre (58);;2018;23;;111.7437860738092;;205828;s1;
+p1-tues-route;58;departement;Nièvre (58);;2019;18;;88.04022460039519;;204452;s1;petit effectif (moins de 20)
+p1-tues-route;58;departement;Nièvre (58);;2020;17;;83.88019933882666;;202670;s1;petit effectif (moins de 20)
+p1-tues-route;58;departement;Nièvre (58);;2021;24;;118.56711639832623;;202417;s1;
+p1-tues-route;58;departement;Nièvre (58);;2022;21;;103.80674150638411;;202299;s1;
+p1-tues-route;58;departement;Nièvre (58);;2023;16;;79.43718752637564;;201417;s1;petit effectif (moins de 20)
+p1-tues-route;58;departement;Nièvre (58);;2024;19;;94.61303269627224;;200818;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;58;departement;Nièvre (58);;2025;24;;119.88730593242352;;200188;s1;population provisoire
+p1-tues-route;59;departement;Nord (59);;2005;143;;55.774710732068435;;2563886;s1;
+p1-tues-route;59;departement;Nord (59);;2006;117;;45.60946525046028;;2565257;s1;
+p1-tues-route;59;departement;Nord (59);;2007;103;;40.156728201329464;;2564950;s1;
+p1-tues-route;59;departement;Nord (59);;2008;99;;38.597108179896836;;2564959;s1;
+p1-tues-route;59;departement;Nord (59);;2009;109;;42.3804598863115;;2571940;s1;
+p1-tues-route;59;departement;Nord (59);;2010;85;;32.98703415516325;;2576770;s1;
+p1-tues-route;59;departement;Nord (59);;2011;81;;31.404989438618365;;2579208;s1;
+p1-tues-route;59;departement;Nord (59);;2012;81;;31.308849040325796;;2587128;s1;
+p1-tues-route;59;departement;Nord (59);;2013;69;;26.584104400786583;;2595536;s1;
+p1-tues-route;59;departement;Nord (59);;2014;85;;32.648709108452096;;2603472;s1;
+p1-tues-route;59;departement;Nord (59);;2015;102;;39.15189322434265;;2605238;s1;
+p1-tues-route;59;departement;Nord (59);;2016;107;;41.09500127317691;;2603723;s1;
+p1-tues-route;59;departement;Nord (59);;2017;82;;31.485650414823443;;2604361;s1;
+p1-tues-route;59;departement;Nord (59);;2018;83;;31.846718291603903;;2606234;s1;
+p1-tues-route;59;departement;Nord (59);;2019;91;;34.888009489538575;;2608346;s1;
+p1-tues-route;59;departement;Nord (59);;2020;68;;26.07615925784183;;2607746;s1;
+p1-tues-route;59;departement;Nord (59);;2021;97;;37.14634857137824;;2611293;s1;
+p1-tues-route;59;departement;Nord (59);;2022;97;;37.0666308992785;;2616909;s1;
+p1-tues-route;59;departement;Nord (59);;2023;94;;35.9377359608661;;2615635;s1;
+p1-tues-route;59;departement;Nord (59);;2024;71;;27.150833587952064;;2615021;s1;population provisoire
+p1-tues-route;59;departement;Nord (59);;2025;76;;29.07665179293904;;2613781;s1;population provisoire
+p1-tues-route;60;departement;Oise (60);;2005;76;;96.32299635493503;;789012;s1;
+p1-tues-route;60;departement;Oise (60);;2006;89;;112.23556858665152;;792975;s1;
+p1-tues-route;60;departement;Oise (60);;2007;64;;80.33903070959448;;796624;s1;
+p1-tues-route;60;departement;Oise (60);;2008;82;;102.53524649098128;;799725;s1;
+p1-tues-route;60;departement;Oise (60);;2009;76;;94.82078870933935;;801512;s1;
+p1-tues-route;60;departement;Oise (60);;2010;53;;65.95362091600869;;803595;s1;
+p1-tues-route;60;departement;Oise (60);;2011;61;;75.71601281958984;;805642;s1;
+p1-tues-route;60;departement;Oise (60);;2012;59;;72.81253856596322;;810300;s1;
+p1-tues-route;60;departement;Oise (60);;2013;49;;60.093205788570025;;815400;s1;
+p1-tues-route;60;departement;Oise (60);;2014;39;;47.637660624419794;;818680;s1;
+p1-tues-route;60;departement;Oise (60);;2015;69;;83.98737998325122;;821552;s1;
+p1-tues-route;60;departement;Oise (60);;2016;70;;84.99870073414593;;823542;s1;
+p1-tues-route;60;departement;Oise (60);;2017;62;;75.19681553614723;;824503;s1;
+p1-tues-route;60;departement;Oise (60);;2018;37;;44.7317485398711;;827153;s1;
+p1-tues-route;60;departement;Oise (60);;2019;41;;49.43219289647332;;829419;s1;
+p1-tues-route;60;departement;Oise (60);;2020;40;;48.21025456219665;;829699;s1;
+p1-tues-route;60;departement;Oise (60);;2021;31;;37.40176005443766;;828838;s1;
+p1-tues-route;60;departement;Oise (60);;2022;30;;36.113033795780794;;830725;s1;
+p1-tues-route;60;departement;Oise (60);;2023;39;;46.99367031409846;;829899;s1;
+p1-tues-route;60;departement;Oise (60);;2024;35;;42.22458411800685;;828901;s1;population provisoire
+p1-tues-route;60;departement;Oise (60);;2025;40;;48.31337990743157;;827928;s1;population provisoire
+p1-tues-route;61;departement;Orne (61);;2005;35;;119.41113252929838;;293105;s1;
+p1-tues-route;61;departement;Orne (61);;2006;29;;99.01700019461963;;292879;s1;
+p1-tues-route;61;departement;Orne (61);;2007;30;;102.52589633264868;;292609;s1;
+p1-tues-route;61;departement;Orne (61);;2008;31;;106.06195386647141;;292282;s1;
+p1-tues-route;61;departement;Orne (61);;2009;37;;126.621265528216;;292210;s1;
+p1-tues-route;61;departement;Orne (61);;2010;25;;85.72153530698597;;291642;s1;
+p1-tues-route;61;departement;Orne (61);;2011;22;;75.62970322216913;;290891;s1;
+p1-tues-route;61;departement;Orne (61);;2012;26;;89.65053531713878;;290015;s1;
+p1-tues-route;61;departement;Orne (61);;2013;26;;90.01274026477594;;288848;s1;
+p1-tues-route;61;departement;Orne (61);;2014;21;;72.98001737619461;;287750;s1;
+p1-tues-route;61;departement;Orne (61);;2015;32;;111.64686097872429;;286618;s1;
+p1-tues-route;61;departement;Orne (61);;2016;26;;91.12958627167832;;285308;s1;
+p1-tues-route;61;departement;Orne (61);;2017;27;;95.28111457730473;;283372;s1;
+p1-tues-route;61;departement;Orne (61);;2018;29;;102.98551455469419;;281593;s1;
+p1-tues-route;61;departement;Orne (61);;2019;30;;107.16505561866387;;279942;s1;
+p1-tues-route;61;departement;Orne (61);;2020;28;;100.54762546009516;;278475;s1;
+p1-tues-route;61;departement;Orne (61);;2021;19;;68.59874428193362;;276973;s1;petit effectif (moins de 20)
+p1-tues-route;61;departement;Orne (61);;2022;24;;86.91117677733357;;276144;s1;
+p1-tues-route;61;departement;Orne (61);;2023;21;;76.3078622534075;;275201;s1;
+p1-tues-route;61;departement;Orne (61);;2024;27;;98.55525299498463;;273958;s1;population provisoire
+p1-tues-route;61;departement;Orne (61);;2025;26;;95.36839711400557;;272627;s1;population provisoire
+p1-tues-route;62;departement;Pas-de-Calais (62);;2005;112;;77.14949160551537;;1451727;s1;
+p1-tues-route;62;departement;Pas-de-Calais (62);;2006;95;;65.36455878578795;;1453387;s1;
+p1-tues-route;62;departement;Pas-de-Calais (62);;2007;91;;62.468851383170204;;1456726;s1;
+p1-tues-route;62;departement;Pas-de-Calais (62);;2008;103;;70.57061480708528;;1459531;s1;
+p1-tues-route;62;departement;Pas-de-Calais (62);;2009;78;;53.378700666617846;;1461257;s1;
+p1-tues-route;62;departement;Pas-de-Calais (62);;2010;65;;44.478293566317475;;1461387;s1;
+p1-tues-route;62;departement;Pas-de-Calais (62);;2011;85;;58.107460519398664;;1462807;s1;
+p1-tues-route;62;departement;Pas-de-Calais (62);;2012;72;;49.192827685723415;;1463628;s1;
+p1-tues-route;62;departement;Pas-de-Calais (62);;2013;72;;49.139881450036;;1465205;s1;
+p1-tues-route;62;departement;Pas-de-Calais (62);;2014;66;;44.81902282306876;;1472589;s1;
+p1-tues-route;62;departement;Pas-de-Calais (62);;2015;67;;45.49627609584911;;1472648;s1;
+p1-tues-route;62;departement;Pas-de-Calais (62);;2016;67;;45.5557633140118;;1470725;s1;
+p1-tues-route;62;departement;Pas-de-Calais (62);;2017;64;;43.59619568697387;;1468018;s1;
+p1-tues-route;62;departement;Pas-de-Calais (62);;2018;61;;41.58874458579315;;1466743;s1;
+p1-tues-route;62;departement;Pas-de-Calais (62);;2019;61;;41.630325439950646;;1465278;s1;
+p1-tues-route;62;departement;Pas-de-Calais (62);;2020;27;;18.465742969168367;;1462167;s1;
+p1-tues-route;62;departement;Pas-de-Calais (62);;2021;47;;32.160039303673564;;1461441;s1;
+p1-tues-route;62;departement;Pas-de-Calais (62);;2022;73;;49.99369942418216;;1460184;s1;
+p1-tues-route;62;departement;Pas-de-Calais (62);;2023;74;;50.757765423673014;;1457905;s1;
+p1-tues-route;62;departement;Pas-de-Calais (62);;2024;48;;32.99084710185718;;1454949;s1;population provisoire
+p1-tues-route;62;departement;Pas-de-Calais (62);;2025;59;;40.634280456426275;;1451976;s1;population provisoire
+p1-tues-route;63;departement;Puy-de-Dôme (63);;2005;51;;82.18237719777431;;620571;s1;
+p1-tues-route;63;departement;Puy-de-Dôme (63);;2006;43;;68.96961006507202;;623463;s1;
+p1-tues-route;63;departement;Puy-de-Dôme (63);;2007;63;;100.53635346666901;;626639;s1;
+p1-tues-route;63;departement;Puy-de-Dôme (63);;2008;31;;49.32496400073192;;628485;s1;
+p1-tues-route;63;departement;Puy-de-Dôme (63);;2009;47;;74.67239472781118;;629416;s1;
+p1-tues-route;63;departement;Puy-de-Dôme (63);;2010;43;;68.00451043869235;;632311;s1;
+p1-tues-route;63;departement;Puy-de-Dôme (63);;2011;37;;58.22471277119733;;635469;s1;
+p1-tues-route;63;departement;Puy-de-Dôme (63);;2012;33;;51.71668035330329;;638092;s1;
+p1-tues-route;63;departement;Puy-de-Dôme (63);;2013;31;;48.36200992513249;;640999;s1;
+p1-tues-route;63;departement;Puy-de-Dôme (63);;2014;37;;57.434152520272704;;644216;s1;
+p1-tues-route;63;departement;Puy-de-Dôme (63);;2015;43;;66.4091638468512;;647501;s1;
+p1-tues-route;63;departement;Puy-de-Dôme (63);;2016;41;;63.00906715844474;;650700;s1;
+p1-tues-route;63;departement;Puy-de-Dôme (63);;2017;37;;56.59725090326153;;653742;s1;
+p1-tues-route;63;departement;Puy-de-Dôme (63);;2018;33;;50.07222539177723;;659048;s1;
+p1-tues-route;63;departement;Puy-de-Dôme (63);;2019;45;;67.96022665490703;;662152;s1;
+p1-tues-route;63;departement;Puy-de-Dôme (63);;2020;25;;37.77279512640288;;661852;s1;
+p1-tues-route;63;departement;Puy-de-Dôme (63);;2021;28;;42.27787130917958;;662285;s1;
+p1-tues-route;63;departement;Puy-de-Dôme (63);;2022;35;;52.68029832100363;;664385;s1;
+p1-tues-route;63;departement;Puy-de-Dôme (63);;2023;45;;67.72488046558598;;664453;s1;
+p1-tues-route;63;departement;Puy-de-Dôme (63);;2024;37;;55.6926129017206;;664361;s1;population provisoire
+p1-tues-route;63;departement;Puy-de-Dôme (63);;2025;35;;52.685611408993886;;664318;s1;population provisoire
+p1-tues-route;64;departement;Pyrénées-Atlantiques (64);;2005;45;;71.27753094632801;;631335;s1;
+p1-tues-route;64;departement;Pyrénées-Atlantiques (64);;2006;57;;89.50316323021626;;636849;s1;
+p1-tues-route;64;departement;Pyrénées-Atlantiques (64);;2007;53;;82.41459204776936;;643090;s1;
+p1-tues-route;64;departement;Pyrénées-Atlantiques (64);;2008;37;;57.14991813660375;;647420;s1;
+p1-tues-route;64;departement;Pyrénées-Atlantiques (64);;2009;37;;56.8919176574061;;650356;s1;
+p1-tues-route;64;departement;Pyrénées-Atlantiques (64);;2010;36;;55.086723334582985;;653515;s1;
+p1-tues-route;64;departement;Pyrénées-Atlantiques (64);;2011;34;;51.78127589063794;;656608;s1;
+p1-tues-route;64;departement;Pyrénées-Atlantiques (64);;2012;47;;71.11826665113162;;660871;s1;
+p1-tues-route;64;departement;Pyrénées-Atlantiques (64);;2013;26;;39.15326545763391;;664057;s1;
+p1-tues-route;64;departement;Pyrénées-Atlantiques (64);;2014;42;;62.945017527190004;;667249;s1;
+p1-tues-route;64;departement;Pyrénées-Atlantiques (64);;2015;33;;49.25137903861309;;670032;s1;
+p1-tues-route;64;departement;Pyrénées-Atlantiques (64);;2016;29;;43.027599979821545;;673986;s1;
+p1-tues-route;64;departement;Pyrénées-Atlantiques (64);;2017;41;;60.53367074702979;;677309;s1;
+p1-tues-route;64;departement;Pyrénées-Atlantiques (64);;2018;29;;42.65897824392109;;679810;s1;
+p1-tues-route;64;departement;Pyrénées-Atlantiques (64);;2019;46;;67.38732034320655;;682621;s1;
+p1-tues-route;64;departement;Pyrénées-Atlantiques (64);;2020;27;;39.2875851231011;;687240;s1;
+p1-tues-route;64;departement;Pyrénées-Atlantiques (64);;2021;41;;59.160754198609865;;693027;s1;
+p1-tues-route;64;departement;Pyrénées-Atlantiques (64);;2022;47;;67.19344420728176;;699473;s1;
+p1-tues-route;64;departement;Pyrénées-Atlantiques (64);;2023;42;;59.44259826427613;;706564;s1;
+p1-tues-route;64;departement;Pyrénées-Atlantiques (64);;2024;31;;43.5396315985365;;711995;s1;population provisoire
+p1-tues-route;64;departement;Pyrénées-Atlantiques (64);;2025;30;;41.814119513116395;;717461;s1;population provisoire
+p1-tues-route;65;departement;Hautes-Pyrénées (65);;2005;20;;88.07352377764958;;227083;s1;
+p1-tues-route;65;departement;Hautes-Pyrénées (65);;2006;22;;96.60308427301788;;227736;s1;
+p1-tues-route;65;departement;Hautes-Pyrénées (65);;2007;15;;65.6185201711331;;228594;s1;petit effectif (moins de 20)
+p1-tues-route;65;departement;Hautes-Pyrénées (65);;2008;18;;78.57551325088725;;229079;s1;petit effectif (moins de 20)
+p1-tues-route;65;departement;Hautes-Pyrénées (65);;2009;22;;95.78961118126007;;229670;s1;
+p1-tues-route;65;departement;Hautes-Pyrénées (65);;2010;12;;52.29715242005073;;229458;s1;petit effectif (moins de 20)
+p1-tues-route;65;departement;Hautes-Pyrénées (65);;2011;25;;109.0617202087005;;229228;s1;
+p1-tues-route;65;departement;Hautes-Pyrénées (65);;2012;20;;87.391961687364;;228854;s1;
+p1-tues-route;65;departement;Hautes-Pyrénées (65);;2013;20;;87.38661586591398;;228868;s1;
+p1-tues-route;65;departement;Hautes-Pyrénées (65);;2014;19;;82.98755186721992;;228950;s1;petit effectif (moins de 20)
+p1-tues-route;65;departement;Hautes-Pyrénées (65);;2015;20;;87.49595331215932;;228582;s1;
+p1-tues-route;65;departement;Hautes-Pyrénées (65);;2016;17;;74.61736653367218;;227829;s1;petit effectif (moins de 20)
+p1-tues-route;65;departement;Hautes-Pyrénées (65);;2017;9;;39.38213801251477;;228530;s1;petit effectif (moins de 20)
+p1-tues-route;65;departement;Hautes-Pyrénées (65);;2018;13;;56.72124996182224;;229191;s1;petit effectif (moins de 20)
+p1-tues-route;65;departement;Hautes-Pyrénées (65);;2019;7;;30.49218746596854;;229567;s1;petit effectif (moins de 20)
+p1-tues-route;65;departement;Hautes-Pyrénées (65);;2020;12;;52.2220481487284;;229788;s1;petit effectif (moins de 20)
+p1-tues-route;65;departement;Hautes-Pyrénées (65);;2021;20;;86.59658116697553;;230956;s1;
+p1-tues-route;65;departement;Hautes-Pyrénées (65);;2022;17;;73.44903716953334;;231453;s1;petit effectif (moins de 20)
+p1-tues-route;65;departement;Hautes-Pyrénées (65);;2023;12;;51.86968605872513;;231349;s1;petit effectif (moins de 20)
+p1-tues-route;65;departement;Hautes-Pyrénées (65);;2024;11;;47.45818286932173;;231783;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;65;departement;Hautes-Pyrénées (65);;2025;13;;56.018546447993245;;232066;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;66;departement;Pyrénées-Orientales (66);;2005;38;;89.20020281309272;;426008;s1;
+p1-tues-route;66;departement;Pyrénées-Orientales (66);;2006;40;;92.56859332765579;;432112;s1;
+p1-tues-route;66;departement;Pyrénées-Orientales (66);;2007;26;;59.47519998535995;;437157;s1;
+p1-tues-route;66;departement;Pyrénées-Orientales (66);;2008;35;;79.29549352382377;;441387;s1;
+p1-tues-route;66;departement;Pyrénées-Orientales (66);;2009;24;;53.8249344008612;;445890;s1;
+p1-tues-route;66;departement;Pyrénées-Orientales (66);;2010;25;;55.7360163908477;;448543;s1;
+p1-tues-route;66;departement;Pyrénées-Orientales (66);;2011;32;;70.71354385344618;;452530;s1;
+p1-tues-route;66;departement;Pyrénées-Orientales (66);;2012;28;;61.1630147249958;;457793;s1;
+p1-tues-route;66;departement;Pyrénées-Orientales (66);;2013;33;;71.31973935877072;;462705;s1;
+p1-tues-route;66;departement;Pyrénées-Orientales (66);;2014;21;;45.03277742871418;;466327;s1;
+p1-tues-route;66;departement;Pyrénées-Orientales (66);;2015;29;;61.56615814435353;;471038;s1;
+p1-tues-route;66;departement;Pyrénées-Orientales (66);;2016;28;;59.02577950920064;;474369;s1;
+p1-tues-route;66;departement;Pyrénées-Orientales (66);;2017;38;;80.09240133880772;;474452;s1;
+p1-tues-route;66;departement;Pyrénées-Orientales (66);;2018;18;;37.78678596094945;;476357;s1;petit effectif (moins de 20)
+p1-tues-route;66;departement;Pyrénées-Orientales (66);;2019;30;;62.50273449463415;;479979;s1;
+p1-tues-route;66;departement;Pyrénées-Orientales (66);;2020;18;;37.2852215881433;;482765;s1;petit effectif (moins de 20)
+p1-tues-route;66;departement;Pyrénées-Orientales (66);;2021;26;;53.35445622574681;;487307;s1;
+p1-tues-route;66;departement;Pyrénées-Orientales (66);;2022;31;;62.88491654563011;;492964;s1;
+p1-tues-route;66;departement;Pyrénées-Orientales (66);;2023;34;;68.43042738827222;;496855;s1;
+p1-tues-route;66;departement;Pyrénées-Orientales (66);;2024;31;;61.86525746923201;;501089;s1;population provisoire
+p1-tues-route;66;departement;Pyrénées-Orientales (66);;2025;29;;57.391762105209;;505299;s1;population provisoire
+p1-tues-route;67;departement;Bas-Rhin (67);;2005;59;;55.080473505358675;;1071160;s1;
+p1-tues-route;67;departement;Bas-Rhin (67);;2006;75;;69.50777374941615;;1079016;s1;
+p1-tues-route;67;departement;Bas-Rhin (67);;2007;66;;60.838464658382804;;1084840;s1;
+p1-tues-route;67;departement;Bas-Rhin (67);;2008;53;;48.57861715925079;;1091015;s1;
+p1-tues-route;67;departement;Bas-Rhin (67);;2009;44;;40.20324568112064;;1094439;s1;
+p1-tues-route;67;departement;Bas-Rhin (67);;2010;46;;41.97444121525132;;1095905;s1;
+p1-tues-route;67;departement;Bas-Rhin (67);;2011;46;;41.84599038088039;;1099269;s1;
+p1-tues-route;67;departement;Bas-Rhin (67);;2012;41;;37.11525735809977;;1104667;s1;
+p1-tues-route;67;departement;Bas-Rhin (67);;2013;40;;36.05357561336145;;1109460;s1;
+p1-tues-route;67;departement;Bas-Rhin (67);;2014;49;;44.032476197750746;;1112815;s1;
+p1-tues-route;67;departement;Bas-Rhin (67);;2015;35;;31.343526845282977;;1116658;s1;
+p1-tues-route;67;departement;Bas-Rhin (67);;2016;46;;41.01989732541352;;1121407;s1;
+p1-tues-route;67;departement;Bas-Rhin (67);;2017;44;;39.09168688624941;;1125559;s1;
+p1-tues-route;67;departement;Bas-Rhin (67);;2018;42;;37.05167473569806;;1133552;s1;
+p1-tues-route;67;departement;Bas-Rhin (67);;2019;42;;36.840263249995395;;1140057;s1;
+p1-tues-route;67;departement;Bas-Rhin (67);;2020;39;;33.96996532450462;;1148073;s1;
+p1-tues-route;67;departement;Bas-Rhin (67);;2021;42;;36.437394483378476;;1152662;s1;
+p1-tues-route;67;departement;Bas-Rhin (67);;2022;31;;26.794288149232084;;1156963;s1;
+p1-tues-route;67;departement;Bas-Rhin (67);;2023;35;;30.073637449411848;;1163810;s1;
+p1-tues-route;67;departement;Bas-Rhin (67);;2024;47;;40.25568354578913;;1167537;s1;population provisoire
+p1-tues-route;67;departement;Bas-Rhin (67);;2025;39;;33.30620443348281;;1170953;s1;population provisoire
+p1-tues-route;68;departement;Haut-Rhin (68);;2005;55;;75.1117799853054;;732242;s1;
+p1-tues-route;68;departement;Haut-Rhin (68);;2006;32;;43.45010095359393;;736477;s1;
+p1-tues-route;68;departement;Haut-Rhin (68);;2007;43;;57.91963448669734;;742408;s1;
+p1-tues-route;68;departement;Haut-Rhin (68);;2008;44;;58.97554123462615;;746072;s1;
+p1-tues-route;68;departement;Haut-Rhin (68);;2009;51;;68.12589665702218;;748614;s1;
+p1-tues-route;68;departement;Haut-Rhin (68);;2010;37;;49.347677058131566;;749782;s1;
+p1-tues-route;68;departement;Haut-Rhin (68);;2011;29;;38.50975226277993;;753056;s1;
+p1-tues-route;68;departement;Haut-Rhin (68);;2012;41;;54.29011046051255;;755202;s1;
+p1-tues-route;68;departement;Haut-Rhin (68);;2013;20;;26.360081347211036;;758723;s1;
+p1-tues-route;68;departement;Haut-Rhin (68);;2014;36;;47.360070724372285;;760134;s1;
+p1-tues-route;68;departement;Haut-Rhin (68);;2015;24;;31.470993578606016;;762607;s1;
+p1-tues-route;68;departement;Haut-Rhin (68);;2016;25;;32.7764397706698;;762743;s1;
+p1-tues-route;68;departement;Haut-Rhin (68);;2017;32;;41.883172126748946;;764030;s1;
+p1-tues-route;68;departement;Haut-Rhin (68);;2018;40;;52.28888037742114;;764981;s1;
+p1-tues-route;68;departement;Haut-Rhin (68);;2019;25;;32.59086986335301;;767086;s1;
+p1-tues-route;68;departement;Haut-Rhin (68);;2020;19;;24.74467403450189;;767842;s1;petit effectif (moins de 20)
+p1-tues-route;68;departement;Haut-Rhin (68);;2021;29;;37.80555689540766;;767083;s1;
+p1-tues-route;68;departement;Haut-Rhin (68);;2022;30;;39.07267517582704;;767800;s1;
+p1-tues-route;68;departement;Haut-Rhin (68);;2023;36;;46.708479405452955;;770738;s1;
+p1-tues-route;68;departement;Haut-Rhin (68);;2024;27;;35.026769532937486;;770839;s1;population provisoire
+p1-tues-route;68;departement;Haut-Rhin (68);;2025;33;;42.81416188683309;;770773;s1;population provisoire
+p1-tues-route;69;departement;Rhône (69);;2005;78;;47.12390142404805;;1655211;s1;
+p1-tues-route;69;departement;Rhône (69);;2006;69;;41.32590265653683;;1669655;s1;
+p1-tues-route;69;departement;Rhône (69);;2007;69;;41.14311064575006;;1677073;s1;
+p1-tues-route;69;departement;Rhône (69);;2008;53;;31.351708194863285;;1690498;s1;
+p1-tues-route;69;departement;Rhône (69);;2009;77;;45.0642633953523;;1708671;s1;
+p1-tues-route;69;departement;Rhône (69);;2010;75;;43.47380007964401;;1725177;s1;
+p1-tues-route;69;departement;Rhône (69);;2011;68;;38.98555012051122;;1744236;s1;
+p1-tues-route;69;departement;Rhône (69);;2012;53;;30.06467876741624;;1762866;s1;
+p1-tues-route;69;departement;Rhône (69);;2013;37;;20.78832707342493;;1779845;s1;
+p1-tues-route;69;departement;Rhône (69);;2014;48;;26.638769954797336;;1801885;s1;
+p1-tues-route;69;departement;Rhône (69);;2015;69;;37.870575934621115;;1821995;s1;
+p1-tues-route;69;departement;Rhône (69);;2016;62;;33.770847370476545;;1835903;s1;
+p1-tues-route;69;departement;Rhône (69);;2017;59;;32.0074821558287;;1843319;s1;
+p1-tues-route;69;departement;Rhône (69);;2018;59;;31.72854988696032;;1859524;s1;
+p1-tues-route;69;departement;Rhône (69);;2019;61;;32.52037721505086;;1875747;s1;
+p1-tues-route;69;departement;Rhône (69);;2020;36;;19.11399213246846;;1883437;s1;
+p1-tues-route;69;departement;Rhône (69);;2021;60;;31.684138708934714;;1893692;s1;
+p1-tues-route;69;departement;Rhône (69);;2022;61;;31.97095150792827;;1907982;s1;
+p1-tues-route;69;departement;Rhône (69);;2023;57;;29.770189803239937;;1914667;s1;
+p1-tues-route;69;departement;Rhône (69);;2024;52;;27.05136481938792;;1922269;s1;population provisoire
+p1-tues-route;69;departement;Rhône (69);;2025;68;;35.241907188364365;;1929521;s1;population provisoire
+p1-tues-route;70;departement;Haute-Saône (70);;2005;31;;131.951952463245;;234934;s1;
+p1-tues-route;70;departement;Haute-Saône (70);;2006;19;;80.55387146145921;;235867;s1;petit effectif (moins de 20)
+p1-tues-route;70;departement;Haute-Saône (70);;2007;33;;139.12486245610188;;237197;s1;
+p1-tues-route;70;departement;Haute-Saône (70);;2008;32;;134.1449100390697;;238548;s1;
+p1-tues-route;70;departement;Haute-Saône (70);;2009;23;;96.15625810011957;;239194;s1;
+p1-tues-route;70;departement;Haute-Saône (70);;2010;32;;133.58491826272814;;239548;s1;
+p1-tues-route;70;departement;Haute-Saône (70);;2011;23;;95.95527649721521;;239695;s1;
+p1-tues-route;70;departement;Haute-Saône (70);;2012;19;;79.24921793534932;;239750;s1;petit effectif (moins de 20)
+p1-tues-route;70;departement;Haute-Saône (70);;2013;17;;71.14280453305211;;238956;s1;petit effectif (moins de 20)
+p1-tues-route;70;departement;Haute-Saône (70);;2014;16;;67.12901777660302;;238347;s1;petit effectif (moins de 20)
+p1-tues-route;70;departement;Haute-Saône (70);;2015;16;;67.31003845085947;;237706;s1;petit effectif (moins de 20)
+p1-tues-route;70;departement;Haute-Saône (70);;2016;10;;42.151052511781224;;237242;s1;petit effectif (moins de 20)
+p1-tues-route;70;departement;Haute-Saône (70);;2017;33;;139.4411368255591;;236659;s1;
+p1-tues-route;70;departement;Haute-Saône (70);;2018;18;;76.26536959045497;;236018;s1;petit effectif (moins de 20)
+p1-tues-route;70;departement;Haute-Saône (70);;2019;16;;67.9945434378891;;235313;s1;petit effectif (moins de 20)
+p1-tues-route;70;departement;Haute-Saône (70);;2020;19;;80.98857208622299;;234601;s1;petit effectif (moins de 20)
+p1-tues-route;70;departement;Haute-Saône (70);;2021;20;;85.36210605388057;;234296;s1;
+p1-tues-route;70;departement;Haute-Saône (70);;2022;17;;72.67441860465117;;233920;s1;petit effectif (moins de 20)
+p1-tues-route;70;departement;Haute-Saône (70);;2023;21;;90.05725068078993;;233185;s1;
+p1-tues-route;70;departement;Haute-Saône (70);;2024;12;;51.616455325957915;;232484;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;70;departement;Haute-Saône (70);;2025;17;;73.33339084971831;;231818;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;71;departement;Saône-et-Loire (71);;2005;82;;149.4531291293262;;548667;s1;
+p1-tues-route;71;departement;Saône-et-Loire (71);;2006;62;;112.85839366099887;;549361;s1;
+p1-tues-route;71;departement;Saône-et-Loire (71);;2007;63;;114.16311190521925;;551842;s1;
+p1-tues-route;71;departement;Saône-et-Loire (71);;2008;54;;97.47855471796206;;553968;s1;
+p1-tues-route;71;departement;Saône-et-Loire (71);;2009;60;;108.16267666570522;;554720;s1;
+p1-tues-route;71;departement;Saône-et-Loire (71);;2010;51;;91.78224931298287;;555663;s1;
+p1-tues-route;71;departement;Saône-et-Loire (71);;2011;57;;102.51816999670862;;555999;s1;
+p1-tues-route;71;departement;Saône-et-Loire (71);;2012;46;;82.87705908954146;;555039;s1;
+p1-tues-route;71;departement;Saône-et-Loire (71);;2013;34;;61.12667244373649;;556222;s1;
+p1-tues-route;71;departement;Saône-et-Loire (71);;2014;38;;68.37139340899768;;555788;s1;
+p1-tues-route;71;departement;Saône-et-Loire (71);;2015;45;;81.0215193155302;;555408;s1;
+p1-tues-route;71;departement;Saône-et-Loire (71);;2016;43;;77.47426683218534;;555023;s1;
+p1-tues-route;71;departement;Saône-et-Loire (71);;2017;46;;83.0932360299497;;553595;s1;
+p1-tues-route;71;departement;Saône-et-Loire (71);;2018;48;;86.92738846582215;;552185;s1;
+p1-tues-route;71;departement;Saône-et-Loire (71);;2019;48;;87.03646283815026;;551493;s1;
+p1-tues-route;71;departement;Saône-et-Loire (71);;2020;27;;48.996212774220005;;551063;s1;
+p1-tues-route;71;departement;Saône-et-Loire (71);;2021;33;;60.077773408485164;;549288;s1;
+p1-tues-route;71;departement;Saône-et-Loire (71);;2022;49;;89.23108301040179;;549136;s1;
+p1-tues-route;71;departement;Saône-et-Loire (71);;2023;57;;103.57798331849321;;550310;s1;
+p1-tues-route;71;departement;Saône-et-Loire (71);;2024;39;;70.94482130090974;;549723;s1;population provisoire
+p1-tues-route;71;departement;Saône-et-Loire (71);;2025;38;;69.23643148144099;;548844;s1;population provisoire
+p1-tues-route;72;departement;Sarthe (72);;2005;43;;78.17229537492706;;550067;s1;
+p1-tues-route;72;departement;Sarthe (72);;2006;50;;90.3368480389677;;553484;s1;
+p1-tues-route;72;departement;Sarthe (72);;2007;40;;71.82024828259831;;556946;s1;
+p1-tues-route;72;departement;Sarthe (72);;2008;34;;60.75909554725181;;559587;s1;
+p1-tues-route;72;departement;Sarthe (72);;2009;42;;74.85963817841548;;561050;s1;
+p1-tues-route;72;departement;Sarthe (72);;2010;35;;62.10981725517197;;563518;s1;
+p1-tues-route;72;departement;Sarthe (72);;2011;48;;84.84792776613082;;565718;s1;
+p1-tues-route;72;departement;Sarthe (72);;2012;39;;68.73675936141788;;567382;s1;
+p1-tues-route;72;departement;Sarthe (72);;2013;27;;47.448750955565124;;569035;s1;
+p1-tues-route;72;departement;Sarthe (72);;2014;34;;59.779168717912654;;568760;s1;
+p1-tues-route;72;departement;Sarthe (72);;2015;30;;52.77555436321896;;568445;s1;
+p1-tues-route;72;departement;Sarthe (72);;2016;35;;61.66738024635238;;567561;s1;
+p1-tues-route;72;departement;Sarthe (72);;2017;53;;93.55593762466769;;566506;s1;
+p1-tues-route;72;departement;Sarthe (72);;2018;39;;68.90909829794528;;565963;s1;
+p1-tues-route;72;departement;Sarthe (72);;2019;41;;72.38547205920779;;566412;s1;
+p1-tues-route;72;departement;Sarthe (72);;2020;23;;40.56487469862944;;566993;s1;
+p1-tues-route;72;departement;Sarthe (72);;2021;20;;35.33206844528299;;566058;s1;
+p1-tues-route;72;departement;Sarthe (72);;2022;33;;58.29060161200009;;566129;s1;
+p1-tues-route;72;departement;Sarthe (72);;2023;29;;51.170480631973085;;566733;s1;
+p1-tues-route;72;departement;Sarthe (72);;2024;26;;45.91700677629058;;566239;s1;population provisoire
+p1-tues-route;72;departement;Sarthe (72);;2025;41;;72.51464884339134;;565403;s1;population provisoire
+p1-tues-route;73;departement;Savoie (73);;2005;29;;72.76449895369669;;398546;s1;
+p1-tues-route;73;departement;Savoie (73);;2006;25;;62.020888635292366;;403090;s1;
+p1-tues-route;73;departement;Savoie (73);;2007;39;;96.16925789389325;;405535;s1;
+p1-tues-route;73;departement;Savoie (73);;2008;23;;56.25645114738701;;408842;s1;
+p1-tues-route;73;departement;Savoie (73);;2009;22;;53.527068882038506;;411007;s1;
+p1-tues-route;73;departement;Savoie (73);;2010;31;;74.70617579086127;;414959;s1;
+p1-tues-route;73;departement;Savoie (73);;2011;25;;59.673134438798044;;418949;s1;
+p1-tues-route;73;departement;Savoie (73);;2012;40;;94.98818584438561;;421105;s1;
+p1-tues-route;73;departement;Savoie (73);;2013;22;;51.9216926471803;;423715;s1;
+p1-tues-route;73;departement;Savoie (73);;2014;18;;42.16207100092756;;426924;s1;petit effectif (moins de 20)
+p1-tues-route;73;departement;Savoie (73);;2015;20;;46.70670988594222;;428204;s1;
+p1-tues-route;73;departement;Savoie (73);;2016;36;;83.78308559140386;;429681;s1;
+p1-tues-route;73;departement;Savoie (73);;2017;35;;81.17372568846916;;431174;s1;
+p1-tues-route;73;departement;Savoie (73);;2018;25;;57.64034270642159;;433724;s1;
+p1-tues-route;73;departement;Savoie (73);;2019;31;;71.03021304481318;;436434;s1;
+p1-tues-route;73;departement;Savoie (73);;2020;23;;52.30244457077885;;439750;s1;
+p1-tues-route;73;departement;Savoie (73);;2021;21;;47.461059330844265;;442468;s1;
+p1-tues-route;73;departement;Savoie (73);;2022;24;;53.89770216129786;;445288;s1;
+p1-tues-route;73;departement;Savoie (73);;2023;36;;80.31662598778296;;448226;s1;
+p1-tues-route;73;departement;Savoie (73);;2024;24;;53.28372026934921;;450419;s1;population provisoire
+p1-tues-route;73;departement;Savoie (73);;2025;32;;70.664511399069;;452844;s1;population provisoire
+p1-tues-route;74;departement;Haute-Savoie (74);;2005;70;;101.94837916641178;;686622;s1;
+p1-tues-route;74;departement;Haute-Savoie (74);;2006;64;;91.92034527579695;;696255;s1;
+p1-tues-route;74;departement;Haute-Savoie (74);;2007;63;;89.14572921206496;;706708;s1;
+p1-tues-route;74;departement;Haute-Savoie (74);;2008;54;;75.38982823684134;;716277;s1;
+p1-tues-route;74;departement;Haute-Savoie (74);;2009;66;;90.93489337194852;;725794;s1;
+p1-tues-route;74;departement;Haute-Savoie (74);;2010;39;;52.83922784275046;;738088;s1;
+p1-tues-route;74;departement;Haute-Savoie (74);;2011;43;;57.56405004591737;;746994;s1;
+p1-tues-route;74;departement;Haute-Savoie (74);;2012;49;;64.77189058573617;;756501;s1;
+p1-tues-route;74;departement;Haute-Savoie (74);;2013;37;;48.07211336703578;;769677;s1;
+p1-tues-route;74;departement;Haute-Savoie (74);;2014;46;;58.7388763252959;;783127;s1;
+p1-tues-route;74;departement;Haute-Savoie (74);;2015;37;;46.603135257413044;;793938;s1;
+p1-tues-route;74;departement;Haute-Savoie (74);;2016;45;;56.15061341425676;;801416;s1;
+p1-tues-route;74;departement;Haute-Savoie (74);;2017;40;;49.544193420531116;;807360;s1;
+p1-tues-route;74;departement;Haute-Savoie (74);;2018;41;;50.20209403954211;;816699;s1;
+p1-tues-route;74;departement;Haute-Savoie (74);;2019;63;;76.26250765651366;;826094;s1;
+p1-tues-route;74;departement;Haute-Savoie (74);;2020;32;;38.31390100166905;;835206;s1;
+p1-tues-route;74;departement;Haute-Savoie (74);;2021;29;;34.46300693300629;;841482;s1;
+p1-tues-route;74;departement;Haute-Savoie (74);;2022;44;;51.79011350274193;;849583;s1;
+p1-tues-route;74;departement;Haute-Savoie (74);;2023;38;;44.1266294919167;;861158;s1;
+p1-tues-route;74;departement;Haute-Savoie (74);;2024;46;;52.95183455084182;;868714;s1;population provisoire
+p1-tues-route;74;departement;Haute-Savoie (74);;2025;42;;47.93294865239939;;876224;s1;population provisoire
+p1-tues-route;75;departement;Paris (75);;2005;54;;24.8597495794559;;2172186;s1;
+p1-tues-route;75;departement;Paris (75);;2006;64;;29.339346676929324;;2181371;s1;
+p1-tues-route;75;departement;Paris (75);;2007;37;;16.871634222970044;;2193030;s1;
+p1-tues-route;75;departement;Paris (75);;2008;51;;23.063387686050312;;2211297;s1;
+p1-tues-route;75;departement;Paris (75);;2009;45;;20.142294117778707;;2234105;s1;
+p1-tues-route;75;departement;Paris (75);;2010;43;;19.16363650949068;;2243833;s1;
+p1-tues-route;75;departement;Paris (75);;2011;51;;22.666918521316905;;2249975;s1;
+p1-tues-route;75;departement;Paris (75);;2012;39;;17.405888813860088;;2240621;s1;
+p1-tues-route;75;departement;Paris (75);;2013;29;;13.006694859799042;;2229621;s1;
+p1-tues-route;75;departement;Paris (75);;2014;39;;17.564046846465462;;2220445;s1;
+p1-tues-route;75;departement;Paris (75);;2015;47;;21.300818313990376;;2206488;s1;
+p1-tues-route;75;departement;Paris (75);;2016;40;;18.26211337393914;;2190327;s1;
+p1-tues-route;75;departement;Paris (75);;2017;31;;14.171260135879528;;2187526;s1;
+p1-tues-route;75;departement;Paris (75);;2018;36;;16.547151798514527;;2175601;s1;
+p1-tues-route;75;departement;Paris (75);;2019;34;;15.701320250131268;;2165423;s1;
+p1-tues-route;75;departement;Paris (75);;2020;45;;20.970163651157133;;2145906;s1;
+p1-tues-route;75;departement;Paris (75);;2021;45;;21.095948593392468;;2133111;s1;
+p1-tues-route;75;departement;Paris (75);;2022;38;;17.97791082483128;;2113705;s1;
+p1-tues-route;75;departement;Paris (75);;2023;33;;15.686065735072805;;2103778;s1;
+p1-tues-route;75;departement;Paris (75);;2024;31;;14.868861438519176;;2084894;s1;population provisoire
+p1-tues-route;75;departement;Paris (75);;2025;32;;15.492166773175313;;2065560;s1;population provisoire
+p1-tues-route;76;departement;Seine-Maritime (76);;2005;83;;66.75454674869165;;1243361;s1;
+p1-tues-route;76;departement;Seine-Maritime (76);;2006;67;;53.86570876821183;;1243834;s1;
+p1-tues-route;76;departement;Seine-Maritime (76);;2007;81;;65.08057537656344;;1244611;s1;
+p1-tues-route;76;departement;Seine-Maritime (76);;2008;58;;46.45277034711432;;1248580;s1;
+p1-tues-route;76;departement;Seine-Maritime (76);;2009;65;;51.995008479186;;1250120;s1;
+p1-tues-route;76;departement;Seine-Maritime (76);;2010;67;;53.58238211276132;;1250411;s1;
+p1-tues-route;76;departement;Seine-Maritime (76);;2011;52;;41.55737875235159;;1251282;s1;
+p1-tues-route;76;departement;Seine-Maritime (76);;2012;75;;59.81190352579209;;1253931;s1;
+p1-tues-route;76;departement;Seine-Maritime (76);;2013;51;;40.65011489635416;;1254609;s1;
+p1-tues-route;76;departement;Seine-Maritime (76);;2014;54;;42.928008140422286;;1257920;s1;
+p1-tues-route;76;departement;Seine-Maritime (76);;2015;43;;34.18942052112628;;1257699;s1;
+p1-tues-route;76;departement;Seine-Maritime (76);;2016;52;;41.409351346401166;;1255755;s1;
+p1-tues-route;76;departement;Seine-Maritime (76);;2017;51;;40.657600818891915;;1254378;s1;
+p1-tues-route;76;departement;Seine-Maritime (76);;2018;46;;36.62761578905042;;1255883;s1;
+p1-tues-route;76;departement;Seine-Maritime (76);;2019;35;;27.874386863040392;;1255633;s1;
+p1-tues-route;76;departement;Seine-Maritime (76);;2020;33;;26.300290339265775;;1254739;s1;
+p1-tues-route;76;departement;Seine-Maritime (76);;2021;41;;32.645443412706875;;1255918;s1;
+p1-tues-route;76;departement;Seine-Maritime (76);;2022;74;;58.72060498093564;;1260205;s1;
+p1-tues-route;76;departement;Seine-Maritime (76);;2023;41;;32.51480613245104;;1260964;s1;
+p1-tues-route;76;departement;Seine-Maritime (76);;2024;59;;46.77613338967611;;1261327;s1;population provisoire
+p1-tues-route;76;departement;Seine-Maritime (76);;2025;47;;37.25637698380299;;1261529;s1;population provisoire
+p1-tues-route;77;departement;Seine-et-Marne (77);;2005;116;;91.98975424461345;;1261010;s1;
+p1-tues-route;77;departement;Seine-et-Marne (77);;2006;107;;84.02120789516665;;1273488;s1;
+p1-tues-route;77;departement;Seine-et-Marne (77);;2007;87;;67.46675517477767;;1289524;s1;
+p1-tues-route;77;departement;Seine-et-Marne (77);;2008;104;;79.77283152131392;;1303702;s1;
+p1-tues-route;77;departement;Seine-et-Marne (77);;2009;86;;65.47821174435478;;1313414;s1;
+p1-tues-route;77;departement;Seine-et-Marne (77);;2010;82;;61.89309854211562;;1324865;s1;
+p1-tues-route;77;departement;Seine-et-Marne (77);;2011;88;;65.74882305870997;;1338427;s1;
+p1-tues-route;77;departement;Seine-et-Marne (77);;2012;67;;49.484986845856476;;1353946;s1;
+p1-tues-route;77;departement;Seine-et-Marne (77);;2013;56;;41.019630823322586;;1365200;s1;
+p1-tues-route;77;departement;Seine-et-Marne (77);;2014;83;;60.238952684117095;;1377846;s1;
+p1-tues-route;77;departement;Seine-et-Marne (77);;2015;91;;65.46192741495166;;1390121;s1;
+p1-tues-route;77;departement;Seine-et-Marne (77);;2016;72;;51.51449023907732;;1397665;s1;
+p1-tues-route;77;departement;Seine-et-Marne (77);;2017;81;;57.692430966732836;;1403997;s1;
+p1-tues-route;77;departement;Seine-et-Marne (77);;2018;73;;51.680830518025985;;1412516;s1;
+p1-tues-route;77;departement;Seine-et-Marne (77);;2019;71;;49.95788761164005;;1421197;s1;
+p1-tues-route;77;departement;Seine-et-Marne (77);;2020;60;;41.9981016858038;;1428636;s1;
+p1-tues-route;77;departement;Seine-et-Marne (77);;2021;51;;35.4634587302691;;1438100;s1;
+p1-tues-route;77;departement;Seine-et-Marne (77);;2022;58;;39.93393000132883;;1452399;s1;
+p1-tues-route;77;departement;Seine-et-Marne (77);;2023;63;;42.91237429398927;;1468108;s1;
+p1-tues-route;77;departement;Seine-et-Marne (77);;2024;71;;47.98250463267703;;1479706;s1;population provisoire
+p1-tues-route;77;departement;Seine-et-Marne (77);;2025;67;;44.939298410356166;;1490900;s1;population provisoire
+p1-tues-route;78;departement;Yvelines (78);;2005;68;;48.94001681233519;;1389456;s1;
+p1-tues-route;78;departement;Yvelines (78);;2006;62;;44.418843906451045;;1395804;s1;
+p1-tues-route;78;departement;Yvelines (78);;2007;67;;47.722259299964314;;1403957;s1;
+p1-tues-route;78;departement;Yvelines (78);;2008;40;;28.44842975335923;;1406053;s1;
+p1-tues-route;78;departement;Yvelines (78);;2009;49;;34.812015118360854;;1407560;s1;
+p1-tues-route;78;departement;Yvelines (78);;2010;64;;45.42986232622191;;1408765;s1;
+p1-tues-route;78;departement;Yvelines (78);;2011;45;;31.832828134560902;;1413635;s1;
+p1-tues-route;78;departement;Yvelines (78);;2012;48;;33.98576562849593;;1412356;s1;
+p1-tues-route;78;departement;Yvelines (78);;2013;47;;33.133965557595296;;1418484;s1;
+p1-tues-route;78;departement;Yvelines (78);;2014;47;;33.05971146609269;;1421670;s1;
+p1-tues-route;78;departement;Yvelines (78);;2015;42;;29.426374859786826;;1427291;s1;
+p1-tues-route;78;departement;Yvelines (78);;2016;48;;33.524047917039155;;1431808;s1;
+p1-tues-route;78;departement;Yvelines (78);;2017;49;;34.06880229387332;;1438266;s1;
+p1-tues-route;78;departement;Yvelines (78);;2018;49;;33.99477451751702;;1441398;s1;
+p1-tues-route;78;departement;Yvelines (78);;2019;28;;19.334252631012003;;1448207;s1;
+p1-tues-route;78;departement;Yvelines (78);;2020;23;;15.865099746641256;;1449723;s1;
+p1-tues-route;78;departement;Yvelines (78);;2021;41;;28.15228325316799;;1456365;s1;
+p1-tues-route;78;departement;Yvelines (78);;2022;47;;31.95587641370757;;1470778;s1;
+p1-tues-route;78;departement;Yvelines (78);;2023;52;;35.01480722328539;;1485086;s1;
+p1-tues-route;78;departement;Yvelines (78);;2024;31;;20.73408007234187;;1495123;s1;population provisoire
+p1-tues-route;78;departement;Yvelines (78);;2025;37;;24.591825544260303;;1504565;s1;population provisoire
+p1-tues-route;79;departement;Deux-Sèvres (79);;2005;37;;103.5489296678878;;357319;s1;
+p1-tues-route;79;departement;Deux-Sèvres (79);;2006;27;;75.06025670607794;;359711;s1;
+p1-tues-route;79;departement;Deux-Sèvres (79);;2007;46;;126.74131546464469;;362944;s1;
+p1-tues-route;79;departement;Deux-Sèvres (79);;2008;22;;60.26423126124818;;365059;s1;
+p1-tues-route;79;departement;Deux-Sèvres (79);;2009;33;;90.08049920974834;;366339;s1;
+p1-tues-route;79;departement;Deux-Sèvres (79);;2010;37;;100.19768732905462;;369270;s1;
+p1-tues-route;79;departement;Deux-Sèvres (79);;2011;37;;99.74685864791785;;370939;s1;
+p1-tues-route;79;departement;Deux-Sèvres (79);;2012;22;;59.206153134023886;;371583;s1;
+p1-tues-route;79;departement;Deux-Sèvres (79);;2013;30;;80.72501829767081;;371632;s1;
+p1-tues-route;79;departement;Deux-Sèvres (79);;2014;25;;66.92490757670264;;373553;s1;
+p1-tues-route;79;departement;Deux-Sèvres (79);;2015;37;;98.81554876013193;;374435;s1;
+p1-tues-route;79;departement;Deux-Sèvres (79);;2016;34;;90.72884616924131;;374743;s1;
+p1-tues-route;79;departement;Deux-Sèvres (79);;2017;28;;74.79611380762974;;374351;s1;
+p1-tues-route;79;departement;Deux-Sèvres (79);;2018;26;;69.37051592987174;;374799;s1;
+p1-tues-route;79;departement;Deux-Sèvres (79);;2019;37;;98.69877666867622;;374878;s1;
+p1-tues-route;79;departement;Deux-Sèvres (79);;2020;17;;45.396161621016816;;374481;s1;petit effectif (moins de 20)
+p1-tues-route;79;departement;Deux-Sèvres (79);;2021;23;;61.400956253153474;;374587;s1;
+p1-tues-route;79;departement;Deux-Sèvres (79);;2022;17;;45.28321990330701;;375415;s1;petit effectif (moins de 20)
+p1-tues-route;79;departement;Deux-Sèvres (79);;2023;24;;63.960941185249546;;375229;s1;
+p1-tues-route;79;departement;Deux-Sèvres (79);;2024;29;;77.29108087578791;;375205;s1;population provisoire
+p1-tues-route;79;departement;Deux-Sèvres (79);;2025;22;;58.69170846227724;;374840;s1;population provisoire
+p1-tues-route;80;departement;Somme (80);;2005;58;;102.97966329201125;;563218;s1;
+p1-tues-route;80;departement;Somme (80);;2006;78;;138.21969488888377;;564319;s1;
+p1-tues-route;80;departement;Somme (80);;2007;72;;127.22871127917865;;565910;s1;
+p1-tues-route;80;departement;Somme (80);;2008;48;;84.49424911016995;;568086;s1;
+p1-tues-route;80;departement;Somme (80);;2009;52;;91.2640954762845;;569775;s1;
+p1-tues-route;80;departement;Somme (80);;2010;51;;89.35751943526047;;570741;s1;
+p1-tues-route;80;departement;Somme (80);;2011;47;;82.28132861587049;;571211;s1;
+p1-tues-route;80;departement;Somme (80);;2012;52;;91.04374652020296;;571154;s1;
+p1-tues-route;80;departement;Somme (80);;2013;40;;69.96982551274763;;571675;s1;
+p1-tues-route;80;departement;Somme (80);;2014;47;;82.22072942032636;;571632;s1;
+p1-tues-route;80;departement;Somme (80);;2015;34;;59.45313606549637;;571879;s1;
+p1-tues-route;80;departement;Somme (80);;2016;44;;76.82315310156021;;572744;s1;
+p1-tues-route;80;departement;Somme (80);;2017;41;;71.62285153281637;;572443;s1;
+p1-tues-route;80;departement;Somme (80);;2018;33;;57.82757569279188;;570662;s1;
+p1-tues-route;80;departement;Somme (80);;2019;33;;57.838014999325225;;570559;s1;
+p1-tues-route;80;departement;Somme (80);;2020;25;;43.95619852729153;;568748;s1;
+p1-tues-route;80;departement;Somme (80);;2021;43;;75.93792163206487;;566252;s1;
+p1-tues-route;80;departement;Somme (80);;2022;39;;68.96063938890264;;565540;s1;
+p1-tues-route;80;departement;Somme (80);;2023;30;;53.05856073348154;;565413;s1;
+p1-tues-route;80;departement;Somme (80);;2024;39;;69.16217999191335;;563892;s1;population provisoire
+p1-tues-route;80;departement;Somme (80);;2025;36;;64.03654352083589;;562179;s1;population provisoire
+p1-tues-route;81;departement;Tarn (81);;2005;67;;185.11764640871763;;361932;s1;
+p1-tues-route;81;departement;Tarn (81);;2006;50;;136.8606895041537;;365335;s1;
+p1-tues-route;81;departement;Tarn (81);;2007;40;;108.34558992819396;;369189;s1;
+p1-tues-route;81;departement;Tarn (81);;2008;51;;137.1933996524434;;371738;s1;
+p1-tues-route;81;departement;Tarn (81);;2009;39;;104.27305637696581;;374018;s1;
+p1-tues-route;81;departement;Tarn (81);;2010;49;;130.53473955655485;;375379;s1;
+p1-tues-route;81;departement;Tarn (81);;2011;36;;95.32005030780432;;377675;s1;
+p1-tues-route;81;departement;Tarn (81);;2012;25;;65.97228636194507;;378947;s1;
+p1-tues-route;81;departement;Tarn (81);;2013;24;;62.83923367554533;;381927;s1;
+p1-tues-route;81;departement;Tarn (81);;2014;36;;93.63442001279671;;384474;s1;
+p1-tues-route;81;departement;Tarn (81);;2015;31;;80.19806334612191;;386543;s1;
+p1-tues-route;81;departement;Tarn (81);;2016;22;;56.92874591148097;;386448;s1;
+p1-tues-route;81;departement;Tarn (81);;2017;26;;67.02931243393746;;387890;s1;
+p1-tues-route;81;departement;Tarn (81);;2018;32;;82.34773389329793;;388596;s1;
+p1-tues-route;81;departement;Tarn (81);;2019;35;;89.77950154420743;;389844;s1;
+p1-tues-route;81;departement;Tarn (81);;2020;19;;48.58514930983517;;391066;s1;petit effectif (moins de 20)
+p1-tues-route;81;departement;Tarn (81);;2021;28;;71.14327238726332;;393572;s1;
+p1-tues-route;81;departement;Tarn (81);;2022;26;;65.62872316794895;;396168;s1;
+p1-tues-route;81;departement;Tarn (81);;2023;24;;60.3998469870543;;397352;s1;
+p1-tues-route;81;departement;Tarn (81);;2024;33;;82.68107154668724;;399124;s1;population provisoire
+p1-tues-route;81;departement;Tarn (81);;2025;29;;72.36503920188848;;400746;s1;population provisoire
+p1-tues-route;82;departement;Tarn-et-Garonne (82);;2005;33;;147.4978992723437;;223732;s1;
+p1-tues-route;82;departement;Tarn-et-Garonne (82);;2006;43;;189.55340336523415;;226849;s1;
+p1-tues-route;82;departement;Tarn-et-Garonne (82);;2007;37;;159.6458451090122;;231763;s1;
+p1-tues-route;82;departement;Tarn-et-Garonne (82);;2008;24;;101.73155585698238;;235915;s1;
+p1-tues-route;82;departement;Tarn-et-Garonne (82);;2009;32;;133.72838928334122;;239291;s1;
+p1-tues-route;82;departement;Tarn-et-Garonne (82);;2010;34;;140.67141639566734;;241698;s1;
+p1-tues-route;82;departement;Tarn-et-Garonne (82);;2011;28;;114.49835408616;;244545;s1;
+p1-tues-route;82;departement;Tarn-et-Garonne (82);;2012;32;;129.56986852707402;;246971;s1;
+p1-tues-route;82;departement;Tarn-et-Garonne (82);;2013;27;;107.85245783767806;;250342;s1;
+p1-tues-route;82;departement;Tarn-et-Garonne (82);;2014;24;;95.02015219061042;;252578;s1;
+p1-tues-route;82;departement;Tarn-et-Garonne (82);;2015;28;;109.68606281877511;;255274;s1;
+p1-tues-route;82;departement;Tarn-et-Garonne (82);;2016;26;;101.20787708692588;;256897;s1;
+p1-tues-route;82;departement;Tarn-et-Garonne (82);;2017;27;;104.50979101912529;;258349;s1;
+p1-tues-route;82;departement;Tarn-et-Garonne (82);;2018;16;;61.74649974529569;;259124;s1;petit effectif (moins de 20)
+p1-tues-route;82;departement;Tarn-et-Garonne (82);;2019;26;;99.74335268098623;;260669;s1;
+p1-tues-route;82;departement;Tarn-et-Garonne (82);;2020;17;;64.80733161530368;;262316;s1;petit effectif (moins de 20)
+p1-tues-route;82;departement;Tarn-et-Garonne (82);;2021;19;;72.13993628904575;;263377;s1;petit effectif (moins de 20)
+p1-tues-route;82;departement;Tarn-et-Garonne (82);;2022;23;;86.81735139134243;;264924;s1;
+p1-tues-route;82;departement;Tarn-et-Garonne (82);;2023;24;;90.28767911758841;;265817;s1;
+p1-tues-route;82;departement;Tarn-et-Garonne (82);;2024;25;;93.76640912159628;;266620;s1;population provisoire
+p1-tues-route;82;departement;Tarn-et-Garonne (82);;2025;17;;63.63085123106982;;267166;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;83;departement;Var (83);;2005;116;;119.29504853560186;;972379;s1;
+p1-tues-route;83;departement;Var (83);;2006;103;;104.55801904174099;;985099;s1;
+p1-tues-route;83;departement;Var (83);;2007;96;;96.39192958569544;;995934;s1;
+p1-tues-route;83;departement;Var (83);;2008;95;;94.86642806927846;;1001408;s1;
+p1-tues-route;83;departement;Var (83);;2009;94;;93.31849503079015;;1007303;s1;
+p1-tues-route;83;departement;Var (83);;2010;90;;89.26950761915246;;1008183;s1;
+p1-tues-route;83;departement;Var (83);;2011;75;;74.0568855623633;;1012735;s1;
+p1-tues-route;83;departement;Var (83);;2012;75;;73.40929400813766;;1021669;s1;
+p1-tues-route;83;departement;Var (83);;2013;70;;68.05478993916873;;1028583;s1;
+p1-tues-route;83;departement;Var (83);;2014;76;;73.2027755410263;;1038212;s1;
+p1-tues-route;83;departement;Var (83);;2015;67;;63.89154838783505;;1048652;s1;
+p1-tues-route;83;departement;Var (83);;2016;69;;65.35198674775364;;1055821;s1;
+p1-tues-route;83;departement;Var (83);;2017;72;;68.0053648676729;;1058740;s1;
+p1-tues-route;83;departement;Var (83);;2018;66;;61.815290293032575;;1067697;s1;
+p1-tues-route;83;departement;Var (83);;2019;73;;67.79906585889806;;1076711;s1;
+p1-tues-route;83;departement;Var (83);;2020;58;;53.446911091063406;;1085189;s1;
+p1-tues-route;83;departement;Var (83);;2021;62;;56.60358410242692;;1095337;s1;
+p1-tues-route;83;departement;Var (83);;2022;64;;57.742763207754855;;1108364;s1;
+p1-tues-route;83;departement;Var (83);;2023;59;;52.71118647520296;;1119307;s1;
+p1-tues-route;83;departement;Var (83);;2024;62;;54.90607960850194;;1129201;s1;population provisoire
+p1-tues-route;83;departement;Var (83);;2025;64;;56.18717352179448;;1139050;s1;population provisoire
+p1-tues-route;84;departement;Vaucluse (84);;2005;66;;124.75545096260173;;529035;s1;
+p1-tues-route;84;departement;Vaucluse (84);;2006;46;;86.0954049385073;;534291;s1;
+p1-tues-route;84;departement;Vaucluse (84);;2007;76;;141.22692751527944;;538141;s1;
+p1-tues-route;84;departement;Vaucluse (84);;2008;44;;81.64749806087192;;538902;s1;
+p1-tues-route;84;departement;Vaucluse (84);;2009;49;;90.72981955875682;;540065;s1;
+p1-tues-route;84;departement;Vaucluse (84);;2010;52;;95.74575818672264;;543105;s1;
+p1-tues-route;84;departement;Vaucluse (84);;2011;45;;82.32259480818836;;546630;s1;
+p1-tues-route;84;departement;Vaucluse (84);;2012;49;;89.69200862507643;;546314;s1;
+p1-tues-route;84;departement;Vaucluse (84);;2013;45;;81.82576929860768;;549949;s1;
+p1-tues-route;84;departement;Vaucluse (84);;2014;50;;90.19181996269667;;554374;s1;
+p1-tues-route;84;departement;Vaucluse (84);;2015;27;;48.42632383220817;;557548;s1;
+p1-tues-route;84;departement;Vaucluse (84);;2016;41;;73.34342252609058;;559014;s1;
+p1-tues-route;84;departement;Vaucluse (84);;2017;55;;98.30574516648525;;559479;s1;
+p1-tues-route;84;departement;Vaucluse (84);;2018;37;;66.09586043412476;;559793;s1;
+p1-tues-route;84;departement;Vaucluse (84);;2019;34;;60.555435829938965;;561469;s1;
+p1-tues-route;84;departement;Vaucluse (84);;2020;27;;48.0477487850148;;561941;s1;
+p1-tues-route;84;departement;Vaucluse (84);;2021;42;;74.39342787202914;;564566;s1;
+p1-tues-route;84;departement;Vaucluse (84);;2022;37;;65.06043586975252;;568702;s1;
+p1-tues-route;84;departement;Vaucluse (84);;2023;29;;50.694337617296206;;572056;s1;
+p1-tues-route;84;departement;Vaucluse (84);;2024;41;;71.36354854374846;;574523;s1;population provisoire
+p1-tues-route;84;departement;Vaucluse (84);;2025;35;;60.664045979880335;;576948;s1;population provisoire
+p1-tues-route;85;departement;Vendée (85);;2005;73;;124.12833849967947;;588101;s1;
+p1-tues-route;85;departement;Vendée (85);;2006;67;;112.19303900801259;;597185;s1;
+p1-tues-route;85;departement;Vendée (85);;2007;73;;120.17845677691257;;607430;s1;
+p1-tues-route;85;departement;Vendée (85);;2008;51;;82.67061756572313;;616906;s1;
+p1-tues-route;85;departement;Vendée (85);;2009;62;;98.97655053950201;;626411;s1;
+p1-tues-route;85;departement;Vendée (85);;2010;70;;110.27477322780562;;634778;s1;
+p1-tues-route;85;departement;Vendée (85);;2011;52;;81.04018190403907;;641657;s1;
+p1-tues-route;85;departement;Vendée (85);;2012;51;;78.594423494493;;648901;s1;
+p1-tues-route;85;departement;Vendée (85);;2013;35;;53.3938667228065;;655506;s1;
+p1-tues-route;85;departement;Vendée (85);;2014;54;;81.55596702722458;;662122;s1;
+p1-tues-route;85;departement;Vendée (85);;2015;37;;55.49605977975563;;666714;s1;
+p1-tues-route;85;departement;Vendée (85);;2016;56;;83.50768046979034;;670597;s1;
+p1-tues-route;85;departement;Vendée (85);;2017;37;;54.79476399006585;;675247;s1;
+p1-tues-route;85;departement;Vendée (85);;2018;50;;73.53038496097743;;679991;s1;
+p1-tues-route;85;departement;Vendée (85);;2019;43;;62.7332436588362;;685442;s1;
+p1-tues-route;85;departement;Vendée (85);;2020;43;;62.07548667903364;;692705;s1;
+p1-tues-route;85;departement;Vendée (85);;2021;33;;47.179320017327676;;699459;s1;
+p1-tues-route;85;departement;Vendée (85);;2022;51;;72.20288160284734;;706343;s1;
+p1-tues-route;85;departement;Vendée (85);;2023;57;;79.87567421375012;;713609;s1;
+p1-tues-route;85;departement;Vendée (85);;2024;50;;69.5005275090038;;719419;s1;population provisoire
+p1-tues-route;85;departement;Vendée (85);;2025;47;;64.83831806643859;;724880;s1;population provisoire
+p1-tues-route;86;departement;Vienne (86);;2005;44;;105.91256917414674;;415437;s1;
+p1-tues-route;86;departement;Vienne (86);;2006;34;;81.25029871433351;;418460;s1;
+p1-tues-route;86;departement;Vienne (86);;2007;43;;101.92206043741156;;421891;s1;
+p1-tues-route;86;departement;Vienne (86);;2008;34;;80.12178511337233;;424354;s1;
+p1-tues-route;86;departement;Vienne (86);;2009;22;;51.63519266968028;;426066;s1;
+p1-tues-route;86;departement;Vienne (86);;2010;36;;84.27104376710294;;427193;s1;
+p1-tues-route;86;departement;Vienne (86);;2011;22;;51.34824143943125;;428447;s1;
+p1-tues-route;86;departement;Vienne (86);;2012;26;;60.46258528712752;;430018;s1;
+p1-tues-route;86;departement;Vienne (86);;2013;26;;60.29013467888547;;431248;s1;
+p1-tues-route;86;departement;Vienne (86);;2014;27;;62.32643818256106;;433203;s1;
+p1-tues-route;86;departement;Vienne (86);;2015;28;;64.38454127164069;;434887;s1;
+p1-tues-route;86;departement;Vienne (86);;2016;29;;66.50323687306367;;436069;s1;
+p1-tues-route;86;departement;Vienne (86);;2017;20;;45.77958047592452;;436876;s1;
+p1-tues-route;86;departement;Vienne (86);;2018;19;;43.42003629000928;;437586;s1;petit effectif (moins de 20)
+p1-tues-route;86;departement;Vienne (86);;2019;23;;52.45931551997445;;438435;s1;
+p1-tues-route;86;departement;Vienne (86);;2020;26;;59.18075623901742;;439332;s1;
+p1-tues-route;86;departement;Vienne (86);;2021;25;;56.89770929822365;;439385;s1;
+p1-tues-route;86;departement;Vienne (86);;2022;26;;59.267634400758624;;438688;s1;
+p1-tues-route;86;departement;Vienne (86);;2023;23;;52.404094810399705;;438897;s1;
+p1-tues-route;86;departement;Vienne (86);;2024;30;;68.46876454961247;;438156;s1;population provisoire
+p1-tues-route;86;departement;Vienne (86);;2025;41;;93.75886135579887;;437292;s1;population provisoire
+p1-tues-route;87;departement;Haute-Vienne (87);;2005;51;;139.77236289290423;;364879;s1;
+p1-tues-route;87;departement;Haute-Vienne (87);;2006;30;;81.70913726045605;;367156;s1;
+p1-tues-route;87;departement;Haute-Vienne (87);;2007;29;;78.14563112028499;;371102;s1;
+p1-tues-route;87;departement;Haute-Vienne (87);;2008;36;;96.27212921859122;;373940;s1;
+p1-tues-route;87;departement;Haute-Vienne (87);;2009;29;;77.36448543280095;;374849;s1;
+p1-tues-route;87;departement;Haute-Vienne (87);;2010;19;;50.506258788753584;;376191;s1;petit effectif (moins de 20)
+p1-tues-route;87;departement;Haute-Vienne (87);;2011;19;;50.52412127916438;;376058;s1;petit effectif (moins de 20)
+p1-tues-route;87;departement;Haute-Vienne (87);;2012;25;;66.51253495233712;;375869;s1;
+p1-tues-route;87;departement;Haute-Vienne (87);;2013;21;;55.8724617938785;;375856;s1;
+p1-tues-route;87;departement;Haute-Vienne (87);;2014;24;;63.79602284960885;;376199;s1;
+p1-tues-route;87;departement;Haute-Vienne (87);;2015;25;;66.52563232613527;;375795;s1;
+p1-tues-route;87;departement;Haute-Vienne (87);;2016;13;;34.66870056376641;;374978;s1;petit effectif (moins de 20)
+p1-tues-route;87;departement;Haute-Vienne (87);;2017;20;;53.41509403727306;;374426;s1;
+p1-tues-route;87;departement;Haute-Vienne (87);;2018;27;;72.34746073810487;;373199;s1;
+p1-tues-route;87;departement;Haute-Vienne (87);;2019;18;;48.34044564519724;;372359;s1;petit effectif (moins de 20)
+p1-tues-route;87;departement;Haute-Vienne (87);;2020;12;;32.247402068670844;;372123;s1;petit effectif (moins de 20)
+p1-tues-route;87;departement;Haute-Vienne (87);;2021;32;;86.09301812527073;;371691;s1;
+p1-tues-route;87;departement;Haute-Vienne (87);;2022;14;;37.59014923289245;;372438;s1;petit effectif (moins de 20)
+p1-tues-route;87;departement;Haute-Vienne (87);;2023;21;;56.27507255464712;;373167;s1;
+p1-tues-route;87;departement;Haute-Vienne (87);;2024;18;;48.23952532307082;;373138;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;87;departement;Haute-Vienne (87);;2025;23;;61.696271935707124;;372794;s1;population provisoire
+p1-tues-route;88;departement;Vosges (88);;2005;49;;128.85716840317042;;380266;s1;
+p1-tues-route;88;departement;Vosges (88);;2006;30;;78.95256266859663;;379975;s1;
+p1-tues-route;88;departement;Vosges (88);;2007;43;;113.06744078421472;;380304;s1;
+p1-tues-route;88;departement;Vosges (88);;2008;38;;99.9618566599587;;380145;s1;
+p1-tues-route;88;departement;Vosges (88);;2009;35;;92.05874926353;;380192;s1;
+p1-tues-route;88;departement;Vosges (88);;2010;40;;105.3396677586879;;379724;s1;
+p1-tues-route;88;departement;Vosges (88);;2011;37;;97.66913919172188;;378830;s1;
+p1-tues-route;88;departement;Vosges (88);;2012;35;;92.76880423661876;;377282;s1;
+p1-tues-route;88;departement;Vosges (88);;2013;25;;66.62651308811223;;375226;s1;
+p1-tues-route;88;departement;Vosges (88);;2014;28;;74.95449191562265;;373560;s1;
+p1-tues-route;88;departement;Vosges (88);;2015;22;;59.137241408971654;;372016;s1;
+p1-tues-route;88;departement;Vosges (88);;2016;23;;62.22253483785619;;369641;s1;
+p1-tues-route;88;departement;Vosges (88);;2017;16;;43.51692944545833;;367673;s1;petit effectif (moins de 20)
+p1-tues-route;88;departement;Vosges (88);;2018;28;;76.47932873000612;;366112;s1;
+p1-tues-route;88;departement;Vosges (88);;2019;22;;60.356818537225074;;364499;s1;
+p1-tues-route;88;departement;Vosges (88);;2020;14;;38.631666376929175;;362397;s1;petit effectif (moins de 20)
+p1-tues-route;88;departement;Vosges (88);;2021;23;;63.76967502419089;;360673;s1;
+p1-tues-route;88;departement;Vosges (88);;2022;25;;69.69612489545581;;358700;s1;
+p1-tues-route;88;departement;Vosges (88);;2023;20;;55.98351845216768;;357248;s1;
+p1-tues-route;88;departement;Vosges (88);;2024;28;;78.76607320181274;;355483;s1;population provisoire
+p1-tues-route;88;departement;Vosges (88);;2025;30;;84.86418900952175;;353506;s1;population provisoire
+p1-tues-route;89;departement;Yonne (89);;2005;47;;138.65002079750315;;338983;s1;
+p1-tues-route;89;departement;Yonne (89);;2006;57;;167.60367904777587;;340088;s1;
+p1-tues-route;89;departement;Yonne (89);;2007;43;;125.94532215641824;;341418;s1;
+p1-tues-route;89;departement;Yonne (89);;2008;48;;140.203704298704;;342359;s1;
+p1-tues-route;89;departement;Yonne (89);;2009;42;;122.31454057784883;;343377;s1;
+p1-tues-route;89;departement;Yonne (89);;2010;32;;93.4279291115588;;342510;s1;
+p1-tues-route;89;departement;Yonne (89);;2011;38;;110.96089212557268;;342463;s1;
+p1-tues-route;89;departement;Yonne (89);;2012;25;;73.1203678246983;;341902;s1;
+p1-tues-route;89;departement;Yonne (89);;2013;37;;108.35092815747782;;341483;s1;
+p1-tues-route;89;departement;Yonne (89);;2014;34;;99.46930201805661;;341814;s1;
+p1-tues-route;89;departement;Yonne (89);;2015;31;;90.93495803791696;;340903;s1;
+p1-tues-route;89;departement;Yonne (89);;2016;35;;102.77673369667356;;340544;s1;
+p1-tues-route;89;departement;Yonne (89);;2017;32;;94.59311657714808;;338291;s1;
+p1-tues-route;89;departement;Yonne (89);;2018;36;;106.6654024841187;;337504;s1;
+p1-tues-route;89;departement;Yonne (89);;2019;41;;122.13031006204817;;335707;s1;
+p1-tues-route;89;departement;Yonne (89);;2020;29;;86.7858126144675;;334156;s1;
+p1-tues-route;89;departement;Yonne (89);;2021;23;;68.98930665746809;;333385;s1;
+p1-tues-route;89;departement;Yonne (89);;2022;35;;104.82305867695331;;333896;s1;
+p1-tues-route;89;departement;Yonne (89);;2023;35;;105.33697297655199;;332267;s1;
+p1-tues-route;89;departement;Yonne (89);;2024;22;;66.379825360714;;331426;s1;population provisoire
+p1-tues-route;89;departement;Yonne (89);;2025;23;;69.56416538124188;;330630;s1;population provisoire
+p1-tues-route;90;departement;Territoire de Belfort (90);;2005;12;;85.30482256596908;;140672;s1;petit effectif (moins de 20)
+p1-tues-route;90;departement;Territoire de Belfort (90);;2006;6;;42.49261690781227;;141201;s1;petit effectif (moins de 20)
+p1-tues-route;90;departement;Territoire de Belfort (90);;2007;8;;56.16242172362472;;142444;s1;petit effectif (moins de 20)
+p1-tues-route;90;departement;Territoire de Belfort (90);;2008;5;;35.22168528719762;;141958;s1;petit effectif (moins de 20)
+p1-tues-route;90;departement;Territoire de Belfort (90);;2009;7;;49.136254834656505;;142461;s1;petit effectif (moins de 20)
+p1-tues-route;90;departement;Territoire de Belfort (90);;2010;7;;48.98153396169644;;142911;s1;petit effectif (moins de 20)
+p1-tues-route;90;departement;Territoire de Belfort (90);;2011;7;;48.832212517788875;;143348;s1;petit effectif (moins de 20)
+p1-tues-route;90;departement;Territoire de Belfort (90);;2012;5;;34.73669584549118;;143940;s1;petit effectif (moins de 20)
+p1-tues-route;90;departement;Territoire de Belfort (90);;2013;8;;55.433140703169386;;144318;s1;petit effectif (moins de 20)
+p1-tues-route;90;departement;Territoire de Belfort (90);;2014;7;;48.49862125348151;;144334;s1;petit effectif (moins de 20)
+p1-tues-route;90;departement;Territoire de Belfort (90);;2015;6;;41.527376923236645;;144483;s1;petit effectif (moins de 20)
+p1-tues-route;90;departement;Territoire de Belfort (90);;2016;4;;27.760620172254647;;144089;s1;petit effectif (moins de 20)
+p1-tues-route;90;departement;Territoire de Belfort (90);;2017;8;;56.09232797184165;;142622;s1;petit effectif (moins de 20)
+p1-tues-route;90;departement;Territoire de Belfort (90);;2018;4;;28.198403970335278;;141852;s1;petit effectif (moins de 20)
+p1-tues-route;90;departement;Territoire de Belfort (90);;2019;9;;63.68615462998345;;141318;s1;petit effectif (moins de 20)
+p1-tues-route;90;departement;Territoire de Belfort (90);;2020;6;;42.82043962318013;;140120;s1;petit effectif (moins de 20)
+p1-tues-route;90;departement;Territoire de Belfort (90);;2021;6;;42.963323642717;;139654;s1;petit effectif (moins de 20)
+p1-tues-route;90;departement;Territoire de Belfort (90);;2022;5;;35.69337959195329;;140082;s1;petit effectif (moins de 20)
+p1-tues-route;90;departement;Territoire de Belfort (90);;2023;8;;57.03896474278992;;140255;s1;petit effectif (moins de 20)
+p1-tues-route;90;departement;Territoire de Belfort (90);;2024;1;;7.133990611668355;;140174;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;90;departement;Territoire de Belfort (90);;2025;7;;49.96038854907895;;140111;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;91;departement;Essonne (91);;2005;59;;49.64863074966908;;1188351;s1;
+p1-tues-route;91;departement;Essonne (91);;2006;47;;39.22311526672136;;1198273;s1;
+p1-tues-route;91;departement;Essonne (91);;2007;38;;31.614134513150653;;1201994;s1;
+p1-tues-route;91;departement;Essonne (91);;2008;45;;37.31807438736161;;1205850;s1;
+p1-tues-route;91;departement;Essonne (91);;2009;27;;22.35091936781666;;1208004;s1;
+p1-tues-route;91;departement;Essonne (91);;2010;40;;32.91260058913555;;1215340;s1;
+p1-tues-route;91;departement;Essonne (91);;2011;43;;35.09656861664835;;1225191;s1;
+p1-tues-route;91;departement;Essonne (91);;2012;46;;37.171506908647785;;1237507;s1;
+p1-tues-route;91;departement;Essonne (91);;2013;29;;23.127269363306276;;1253931;s1;
+p1-tues-route;91;departement;Essonne (91);;2014;33;;26.02055781767947;;1268228;s1;
+p1-tues-route;91;departement;Essonne (91);;2015;41;;32.12579521137598;;1276233;s1;
+p1-tues-route;91;departement;Essonne (91);;2016;29;;22.527246316018427;;1287330;s1;
+p1-tues-route;91;departement;Essonne (91);;2017;41;;31.632629443034265;;1296130;s1;
+p1-tues-route;91;departement;Essonne (91);;2018;38;;29.30649269921281;;1296641;s1;
+p1-tues-route;91;departement;Essonne (91);;2019;30;;23.047510907234535;;1301659;s1;
+p1-tues-route;91;departement;Essonne (91);;2020;35;;26.79696627716638;;1306118;s1;
+p1-tues-route;91;departement;Essonne (91);;2021;42;;31.96911479043484;;1313768;s1;
+p1-tues-route;91;departement;Essonne (91);;2022;41;;30.95400235250418;;1324546;s1;
+p1-tues-route;91;departement;Essonne (91);;2023;31;;23.160513565710485;;1338485;s1;
+p1-tues-route;91;departement;Essonne (91);;2024;25;;18.55310976093947;;1347483;s1;population provisoire
+p1-tues-route;91;departement;Essonne (91);;2025;31;;22.85943512123612;;1356114;s1;population provisoire
+p1-tues-route;92;departement;Hauts-de-Seine (92);;2005;30;;19.73546581619966;;1520106;s1;
+p1-tues-route;92;departement;Hauts-de-Seine (92);;2006;31;;20.18097780092442;;1536100;s1;
+p1-tues-route;92;departement;Hauts-de-Seine (92);;2007;30;;19.42488107116564;;1544411;s1;
+p1-tues-route;92;departement;Hauts-de-Seine (92);;2008;34;;21.94087708010808;;1549619;s1;
+p1-tues-route;92;departement;Hauts-de-Seine (92);;2009;18;;11.525569155015704;;1561745;s1;petit effectif (moins de 20)
+p1-tues-route;92;departement;Hauts-de-Seine (92);;2010;28;;17.80615457014035;;1572490;s1;
+p1-tues-route;92;departement;Hauts-de-Seine (92);;2011;21;;13.27745841626476;;1581628;s1;
+p1-tues-route;92;departement;Hauts-de-Seine (92);;2012;30;;18.910336011457144;;1586434;s1;
+p1-tues-route;92;departement;Hauts-de-Seine (92);;2013;23;;14.452655926877101;;1591403;s1;
+p1-tues-route;92;departement;Hauts-de-Seine (92);;2014;24;;15.020935428753825;;1597770;s1;
+p1-tues-route;92;departement;Hauts-de-Seine (92);;2015;26;;16.23408045485396;;1601569;s1;
+p1-tues-route;92;departement;Hauts-de-Seine (92);;2016;28;;17.464329107797322;;1603268;s1;
+p1-tues-route;92;departement;Hauts-de-Seine (92);;2017;32;;19.884347662905625;;1609306;s1;
+p1-tues-route;92;departement;Hauts-de-Seine (92);;2018;25;;15.440486190029151;;1619120;s1;
+p1-tues-route;92;departement;Hauts-de-Seine (92);;2019;25;;15.390705368339594;;1624357;s1;
+p1-tues-route;92;departement;Hauts-de-Seine (92);;2020;23;;14.143288732779778;;1626213;s1;
+p1-tues-route;92;departement;Hauts-de-Seine (92);;2021;30;;18.345358715971653;;1635291;s1;
+p1-tues-route;92;departement;Hauts-de-Seine (92);;2022;18;;10.926075990858516;;1647435;s1;petit effectif (moins de 20)
+p1-tues-route;92;departement;Hauts-de-Seine (92);;2023;17;;10.273691131749816;;1654712;s1;petit effectif (moins de 20)
+p1-tues-route;92;departement;Hauts-de-Seine (92);;2024;23;;13.843204641686706;;1661465;s1;population provisoire
+p1-tues-route;92;departement;Hauts-de-Seine (92);;2025;24;;14.386117396712173;;1668275;s1;population provisoire
+p1-tues-route;93;departement;Seine-Saint-Denis (93);;2005;46;;31.188132237680687;;1474920;s1;
+p1-tues-route;93;departement;Seine-Saint-Denis (93);;2006;38;;25.469681025757893;;1491970;s1;
+p1-tues-route;93;departement;Seine-Saint-Denis (93);;2007;35;;23.29699002888827;;1502340;s1;
+p1-tues-route;93;departement;Seine-Saint-Denis (93);;2008;30;;19.914156708481972;;1506466;s1;
+p1-tues-route;93;departement;Seine-Saint-Denis (93);;2009;43;;28.364434165818484;;1515983;s1;
+p1-tues-route;93;departement;Seine-Saint-Denis (93);;2010;39;;25.623370616432595;;1522048;s1;
+p1-tues-route;93;departement;Seine-Saint-Denis (93);;2011;50;;32.68127650451524;;1529928;s1;
+p1-tues-route;93;departement;Seine-Saint-Denis (93);;2012;35;;22.74608994713809;;1538726;s1;
+p1-tues-route;93;departement;Seine-Saint-Denis (93);;2013;51;;32.85062242267543;;1552482;s1;
+p1-tues-route;93;departement;Seine-Saint-Denis (93);;2014;37;;23.55145802620959;;1571028;s1;
+p1-tues-route;93;departement;Seine-Saint-Denis (93);;2015;37;;23.231531089753453;;1592663;s1;
+p1-tues-route;93;departement;Seine-Saint-Denis (93);;2016;26;;16.182639761990714;;1606660;s1;
+p1-tues-route;93;departement;Seine-Saint-Denis (93);;2017;23;;14.170318604211294;;1623111;s1;
+p1-tues-route;93;departement;Seine-Saint-Denis (93);;2018;31;;18.987221599863293;;1632677;s1;
+p1-tues-route;93;departement;Seine-Saint-Denis (93);;2019;30;;18.238157508375874;;1644903;s1;
+p1-tues-route;93;departement;Seine-Saint-Denis (93);;2020;20;;12.081511542072052;;1655422;s1;
+p1-tues-route;93;departement;Seine-Saint-Denis (93);;2021;35;;20.97478830445804;;1668670;s1;
+p1-tues-route;93;departement;Seine-Saint-Denis (93);;2022;26;;15.460316044537604;;1681725;s1;
+p1-tues-route;93;departement;Seine-Saint-Denis (93);;2023;23;;13.495149960453343;;1704316;s1;
+p1-tues-route;93;departement;Seine-Saint-Denis (93);;2024;29;;16.877489793483544;;1718265;s1;population provisoire
+p1-tues-route;93;departement;Seine-Saint-Denis (93);;2025;19;;10.971313479875436;;1731789;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;94;departement;Val-de-Marne (94);;2005;34;;26.410843981823124;;1287350;s1;
+p1-tues-route;94;departement;Val-de-Marne (94);;2006;39;;30.038356670825824;;1298340;s1;
+p1-tues-route;94;departement;Val-de-Marne (94);;2007;25;;19.18812730785201;;1302889;s1;
+p1-tues-route;94;departement;Val-de-Marne (94);;2008;30;;22.885459799401318;;1310876;s1;
+p1-tues-route;94;departement;Val-de-Marne (94);;2009;28;;21.23565739907185;;1318537;s1;
+p1-tues-route;94;departement;Val-de-Marne (94);;2010;27;;20.33542913780793;;1327732;s1;
+p1-tues-route;94;departement;Val-de-Marne (94);;2011;35;;26.242743881316816;;1333702;s1;
+p1-tues-route;94;departement;Val-de-Marne (94);;2012;32;;23.84801066602277;;1341831;s1;
+p1-tues-route;94;departement;Val-de-Marne (94);;2013;24;;17.725193038430437;;1354005;s1;
+p1-tues-route;94;departement;Val-de-Marne (94);;2014;25;;18.314495043731352;;1365039;s1;
+p1-tues-route;94;departement;Val-de-Marne (94);;2015;26;;18.945065866893422;;1372389;s1;
+p1-tues-route;94;departement;Val-de-Marne (94);;2016;27;;19.59146711789927;;1378151;s1;
+p1-tues-route;94;departement;Val-de-Marne (94);;2017;23;;16.57148868167323;;1387926;s1;
+p1-tues-route;94;departement;Val-de-Marne (94);;2018;27;;19.328333260553805;;1396913;s1;
+p1-tues-route;94;departement;Val-de-Marne (94);;2019;27;;19.18807439856047;;1407124;s1;
+p1-tues-route;94;departement;Val-de-Marne (94);;2020;19;;13.49458654007324;;1407972;s1;petit effectif (moins de 20)
+p1-tues-route;94;departement;Val-de-Marne (94);;2021;24;;16.95673277672858;;1415367;s1;
+p1-tues-route;94;departement;Val-de-Marne (94);;2022;21;;14.793618455673036;;1419531;s1;
+p1-tues-route;94;departement;Val-de-Marne (94);;2023;17;;11.913697177645139;;1426929;s1;petit effectif (moins de 20)
+p1-tues-route;94;departement;Val-de-Marne (94);;2024;23;;16.073069571932226;;1430965;s1;population provisoire
+p1-tues-route;94;departement;Val-de-Marne (94);;2025;22;;15.33234602317275;;1434875;s1;population provisoire
+p1-tues-route;95;departement;Val-d'Oise (95);;2005;58;;50.489047358726424;;1148764;s1;
+p1-tues-route;95;departement;Val-d'Oise (95);;2006;38;;32.84208488468971;;1157052;s1;
+p1-tues-route;95;departement;Val-d'Oise (95);;2007;35;;30.15367172645278;;1160721;s1;
+p1-tues-route;95;departement;Val-d'Oise (95);;2008;37;;31.748837520604567;;1165397;s1;
+p1-tues-route;95;departement;Val-d'Oise (95);;2009;31;;26.520841959736227;;1168892;s1;
+p1-tues-route;95;departement;Val-d'Oise (95);;2010;33;;28.177167784787915;;1171161;s1;
+p1-tues-route;95;departement;Val-d'Oise (95);;2011;33;;27.957453838431334;;1180365;s1;
+p1-tues-route;95;departement;Val-d'Oise (95);;2012;29;;24.429672448636612;;1187081;s1;
+p1-tues-route;95;departement;Val-d'Oise (95);;2013;29;;24.27426233446418;;1194681;s1;
+p1-tues-route;95;departement;Val-d'Oise (95);;2014;26;;21.567116451645283;;1205539;s1;
+p1-tues-route;95;departement;Val-d'Oise (95);;2015;29;;23.860653781913626;;1215390;s1;
+p1-tues-route;95;departement;Val-d'Oise (95);;2016;19;;15.549261287331527;;1221923;s1;petit effectif (moins de 20)
+p1-tues-route;95;departement;Val-d'Oise (95);;2017;39;;31.742982766002125;;1228618;s1;
+p1-tues-route;95;departement;Val-d'Oise (95);;2018;29;;23.413890573163968;;1238581;s1;
+p1-tues-route;95;departement;Val-d'Oise (95);;2019;22;;17.604591277405145;;1249674;s1;
+p1-tues-route;95;departement;Val-d'Oise (95);;2020;24;;19.172330492633034;;1251804;s1;
+p1-tues-route;95;departement;Val-d'Oise (95);;2021;24;;19.09905006099759;;1256607;s1;
+p1-tues-route;95;departement;Val-d'Oise (95);;2022;32;;25.180096707308916;;1270845;s1;
+p1-tues-route;95;departement;Val-d'Oise (95);;2023;32;;24.967756483229078;;1281653;s1;
+p1-tues-route;95;departement;Val-d'Oise (95);;2024;30;;23.262287721931916;;1289641;s1;population provisoire
+p1-tues-route;95;departement;Val-d'Oise (95);;2025;31;;23.897441431996363;;1297210;s1;population provisoire
+p1-tues-route;2A;departement;Corse-du-Sud (2A);;2005;16;;120.18508503094766;;133128;s1;petit effectif (moins de 20)
+p1-tues-route;2A;departement;Corse-du-Sud (2A);;2006;17;;125.25972973371255;;135718;s1;petit effectif (moins de 20)
+p1-tues-route;2A;departement;Corse-du-Sud (2A);;2007;18;;129.1600292762733;;139362;s1;petit effectif (moins de 20)
+p1-tues-route;2A;departement;Corse-du-Sud (2A);;2008;11;;78.0401977964286;;140953;s1;petit effectif (moins de 20)
+p1-tues-route;2A;departement;Corse-du-Sud (2A);;2009;19;;134.43713295124886;;141330;s1;petit effectif (moins de 20)
+p1-tues-route;2A;departement;Corse-du-Sud (2A);;2010;6;;41.78272980501393;;143600;s1;petit effectif (moins de 20)
+p1-tues-route;2A;departement;Corse-du-Sud (2A);;2011;15;;102.84820975549553;;145846;s1;petit effectif (moins de 20)
+p1-tues-route;2A;departement;Corse-du-Sud (2A);;2012;7;;48.133453437760004;;145429;s1;petit effectif (moins de 20)
+p1-tues-route;2A;departement;Corse-du-Sud (2A);;2013;20;;134.01771714220618;;149234;s1;
+p1-tues-route;2A;departement;Corse-du-Sud (2A);;2014;12;;79.12853111070082;;151652;s1;petit effectif (moins de 20)
+p1-tues-route;2A;departement;Corse-du-Sud (2A);;2015;10;;65.47502127938192;;152730;s1;petit effectif (moins de 20)
+p1-tues-route;2A;departement;Corse-du-Sud (2A);;2016;14;;90.7305755558868;;154303;s1;petit effectif (moins de 20)
+p1-tues-route;2A;departement;Corse-du-Sud (2A);;2017;10;;63.59340917907268;;157249;s1;petit effectif (moins de 20)
+p1-tues-route;2A;departement;Corse-du-Sud (2A);;2018;10;;63.350078870848186;;157853;s1;petit effectif (moins de 20)
+p1-tues-route;2A;departement;Corse-du-Sud (2A);;2019;9;;56.77982675843969;;158507;s1;petit effectif (moins de 20)
+p1-tues-route;2A;departement;Corse-du-Sud (2A);;2020;8;;49.74691258223787;;160814;s1;petit effectif (moins de 20)
+p1-tues-route;2A;departement;Corse-du-Sud (2A);;2021;13;;79.78299026647518;;162942;s1;petit effectif (moins de 20)
+p1-tues-route;2A;departement;Corse-du-Sud (2A);;2022;20;;120.44927579872926;;166045;s1;
+p1-tues-route;2A;departement;Corse-du-Sud (2A);;2023;10;;59.4155882737395;;168306;s1;petit effectif (moins de 20)
+p1-tues-route;2A;departement;Corse-du-Sud (2A);;2024;19;;111.40558669700026;;170548;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;2A;departement;Corse-du-Sud (2A);;2025;10;;57.852291529267475;;172854;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;2B;departement;Haute-Corse (2B);;2005;19;;121.8229847913621;;155964;s1;petit effectif (moins de 20)
+p1-tues-route;2B;departement;Haute-Corse (2B);;2006;23;;145.2020202020202;;158400;s1;
+p1-tues-route;2B;departement;Haute-Corse (2B);;2007;23;;143.887592510338;;159847;s1;
+p1-tues-route;2B;departement;Haute-Corse (2B);;2008;24;;148.13626067044004;;162013;s1;
+p1-tues-route;2B;departement;Haute-Corse (2B);;2009;27;;164.2895390157231;;164344;s1;
+p1-tues-route;2B;departement;Haute-Corse (2B);;2010;30;;180.62169989102492;;166093;s1;
+p1-tues-route;2B;departement;Haute-Corse (2B);;2011;12;;71.15749525616698;;168640;s1;petit effectif (moins de 20)
+p1-tues-route;2B;departement;Haute-Corse (2B);;2012;24;;140.49219097571827;;170828;s1;
+p1-tues-route;2B;departement;Haute-Corse (2B);;2013;19;;111.12800776726286;;170974;s1;petit effectif (moins de 20)
+p1-tues-route;2B;departement;Haute-Corse (2B);;2014;12;;69.54102920723227;;172560;s1;petit effectif (moins de 20)
+p1-tues-route;2B;departement;Haute-Corse (2B);;2015;25;;143.2229752567988;;174553;s1;
+p1-tues-route;2B;departement;Haute-Corse (2B);;2016;20;;113.53830782506017;;176152;s1;
+p1-tues-route;2B;departement;Haute-Corse (2B);;2017;20;;112.55620775624828;;177689;s1;
+p1-tues-route;2B;departement;Haute-Corse (2B);;2018;19;;105.14607002728263;;180701;s1;petit effectif (moins de 20)
+p1-tues-route;2B;departement;Haute-Corse (2B);;2019;21;;115.42710778143604;;181933;s1;
+p1-tues-route;2B;departement;Haute-Corse (2B);;2020;9;;49.21071481297194;;182887;s1;petit effectif (moins de 20)
+p1-tues-route;2B;departement;Haute-Corse (2B);;2021;16;;86.64807343424224;;184655;s1;petit effectif (moins de 20)
+p1-tues-route;2B;departement;Haute-Corse (2B);;2022;18;;97.17595866782557;;185231;s1;petit effectif (moins de 20)
+p1-tues-route;2B;departement;Haute-Corse (2B);;2023;22;;117.53392456459024;;187180;s1;
+p1-tues-route;2B;departement;Haute-Corse (2B);;2024;22;;116.84414584273841;;188285;s1;population provisoire
+p1-tues-route;2B;departement;Haute-Corse (2B);;2025;14;;73.9180249103744;;189399;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;971;departement;Guadeloupe (971);;2005;59;;147.80373667887508;;399178;s1;
+p1-tues-route;971;departement;Guadeloupe (971);;2006;70;;174.678591391839;;400736;s1;
+p1-tues-route;971;departement;Guadeloupe (971);;2007;73;;182.2339384498632;;400584;s1;
+p1-tues-route;971;departement;Guadeloupe (971);;2008;56;;139.3783724588336;;401784;s1;
+p1-tues-route;971;departement;Guadeloupe (971);;2009;65;;161.871130657396;;401554;s1;
+p1-tues-route;971;departement;Guadeloupe (971);;2010;65;;161.14836806287263;;403355;s1;
+p1-tues-route;971;departement;Guadeloupe (971);;2011;53;;130.982243256268;;404635;s1;
+p1-tues-route;971;departement;Guadeloupe (971);;2012;70;;173.5620385109369;;403314;s1;
+p1-tues-route;971;departement;Guadeloupe (971);;2013;60;;149.2095623434854;;402119;s1;
+p1-tues-route;971;departement;Guadeloupe (971);;2014;60;;149.93028241867532;;400186;s1;
+p1-tues-route;971;departement;Guadeloupe (971);;2015;40;;100.50503781502049;;397990;s1;
+p1-tues-route;971;departement;Guadeloupe (971);;2016;57;;144.62967191900736;;394110;s1;
+p1-tues-route;971;departement;Guadeloupe (971);;2017;41;;105.06005078756603;;390253;s1;
+p1-tues-route;971;departement;Guadeloupe (971);;2018;33;;85.13294928913987;;387629;s1;
+p1-tues-route;971;departement;Guadeloupe (971);;2019;47;;122.31970206043634;;384239;s1;
+p1-tues-route;971;departement;Guadeloupe (971);;2020;51;;132.96520222442962;;383559;s1;
+p1-tues-route;971;departement;Guadeloupe (971);;2021;65;;169.13209216398008;;384315;s1;
+p1-tues-route;971;departement;Guadeloupe (971);;2022;49;;127.7475499844878;;383569;s1;
+p1-tues-route;971;departement;Guadeloupe (971);;2023;40;;104.12328196584757;;384160;s1;
+p1-tues-route;971;departement;Guadeloupe (971);;2024;54;;140.6656611676813;;383889;s1;population provisoire
+p1-tues-route;971;departement;Guadeloupe (971);;2025;49;;127.87490181034325;;383187;s1;population provisoire
+p1-tues-route;972;departement;Martinique (972);;2005;52;;131.31910036314784;;395982;s1;
+p1-tues-route;972;departement;Martinique (972);;2006;59;;148.341094002997;;397732;s1;
+p1-tues-route;972;departement;Martinique (972);;2007;46;;115.65634978503005;;397730;s1;
+p1-tues-route;972;departement;Martinique (972);;2008;35;;88.00758373921593;;397693;s1;
+p1-tues-route;972;departement;Martinique (972);;2009;29;;73.15768761162855;;396404;s1;
+p1-tues-route;972;departement;Martinique (972);;2010;37;;93.86741354684365;;394173;s1;
+p1-tues-route;972;departement;Martinique (972);;2011;24;;61.17907369784166;;392291;s1;
+p1-tues-route;972;departement;Martinique (972);;2012;31;;79.82202263855558;;388364;s1;
+p1-tues-route;972;departement;Martinique (972);;2013;28;;72.62333647169895;;385551;s1;
+p1-tues-route;972;departement;Martinique (972);;2014;32;;83.3526520469588;;383911;s1;
+p1-tues-route;972;departement;Martinique (972);;2015;29;;76.14006621560242;;380877;s1;
+p1-tues-route;972;departement;Martinique (972);;2016;26;;69.06077348066299;;376480;s1;
+p1-tues-route;972;departement;Martinique (972);;2017;30;;80.5165944701203;;372594;s1;
+p1-tues-route;972;departement;Martinique (972);;2018;22;;59.65567827150384;;368783;s1;
+p1-tues-route;972;departement;Martinique (972);;2019;27;;74.07244834132585;;364508;s1;
+p1-tues-route;972;departement;Martinique (972);;2020;28;;77.51401481071355;;361225;s1;
+p1-tues-route;972;departement;Martinique (972);;2021;29;;80.38830322467976;;360749;s1;
+p1-tues-route;972;departement;Martinique (972);;2022;28;;77.55824485691889;;361019;s1;
+p1-tues-route;972;departement;Martinique (972);;2023;24;;66.55020380999918;;360630;s1;
+p1-tues-route;972;departement;Martinique (972);;2024;24;;66.62465611961346;;360227;s1;population provisoire
+p1-tues-route;972;departement;Martinique (972);;2025;40;;111.29072197073612;;359419;s1;population provisoire
+p1-tues-route;973;departement;Guyane (973);;2005;41;;205.81709386263466;;199206;s1;
+p1-tues-route;973;departement;Guyane (973);;2006;33;;160.22995426163124;;205954;s1;
+p1-tues-route;973;departement;Guyane (973);;2007;27;;126.74211734442406;;213031;s1;
+p1-tues-route;973;departement;Guyane (973);;2008;26;;118.57743562613446;;219266;s1;
+p1-tues-route;973;departement;Guyane (973);;2009;28;;124.7388280787102;;224469;s1;
+p1-tues-route;973;departement;Guyane (973);;2010;36;;157.17778553964374;;229040;s1;
+p1-tues-route;973;departement;Guyane (973);;2011;29;;122.08007611061298;;237549;s1;
+p1-tues-route;973;departement;Guyane (973);;2012;41;;171.08425691013485;;239648;s1;
+p1-tues-route;973;departement;Guyane (973);;2013;27;;110.60224973168714;;244118;s1;
+p1-tues-route;973;departement;Guyane (973);;2014;28;;110.96228075042205;;252338;s1;
+p1-tues-route;973;departement;Guyane (973);;2015;28;;107.74825390106402;;259865;s1;
+p1-tues-route;973;departement;Guyane (973);;2016;37;;137.36671715821674;;269352;s1;
+p1-tues-route;973;departement;Guyane (973);;2017;26;;96.76218831410495;;268700;s1;
+p1-tues-route;973;departement;Guyane (973);;2018;36;;130.3743191563333;;276128;s1;
+p1-tues-route;973;departement;Guyane (973);;2019;35;;124.25535540581798;;281678;s1;
+p1-tues-route;973;departement;Guyane (973);;2020;33;;115.73546380110335;;285133;s1;
+p1-tues-route;973;departement;Guyane (973);;2021;35;;122.1137541954797;;286618;s1;
+p1-tues-route;973;departement;Guyane (973);;2022;34;;117.89917539929677;;288382;s1;
+p1-tues-route;973;departement;Guyane (973);;2023;34;;115.64783194329175;;293996;s1;
+p1-tues-route;973;departement;Guyane (973);;2024;34;;114.80629813844963;;296151;s1;population provisoire
+p1-tues-route;973;departement;Guyane (973);;2025;43;;144.55968129633055;;297455;s1;population provisoire
+p1-tues-route;974;departement;La Réunion (974);;2005;73;;94.44862059730343;;772907;s1;
+p1-tues-route;974;departement;La Réunion (974);;2006;71;;90.79725101731286;;781962;s1;
+p1-tues-route;974;departement;La Réunion (974);;2007;72;;90.66788228790327;;794107;s1;
+p1-tues-route;974;departement;La Réunion (974);;2008;51;;63.099288586452204;;808250;s1;
+p1-tues-route;974;departement;La Réunion (974);;2009;48;;58.79730120387474;;816364;s1;
+p1-tues-route;974;departement;La Réunion (974);;2010;42;;51.14865259835155;;821136;s1;
+p1-tues-route;974;departement;La Réunion (974);;2011;42;;50.68906962626466;;828581;s1;
+p1-tues-route;974;departement;La Réunion (974);;2012;45;;53.96045777654135;;833944;s1;
+p1-tues-route;974;departement;La Réunion (974);;2013;39;;46.700826125639594;;835103;s1;
+p1-tues-route;974;departement;La Réunion (974);;2014;49;;58.14181143779953;;842767;s1;
+p1-tues-route;974;departement;La Réunion (974);;2015;51;;59.948726207114625;;850727;s1;
+p1-tues-route;974;departement;La Réunion (974);;2016;50;;58.62187017835117;;852924;s1;
+p1-tues-route;974;departement;La Réunion (974);;2017;47;;55.05711296899582;;853659;s1;
+p1-tues-route;974;departement;La Réunion (974);;2018;48;;56.077321279824666;;855961;s1;
+p1-tues-route;974;departement;La Réunion (974);;2019;39;;45.285122095656114;;861210;s1;
+p1-tues-route;974;departement;La Réunion (974);;2020;43;;49.82139608820936;;863083;s1;
+p1-tues-route;974;departement;La Réunion (974);;2021;42;;48.21174598838097;;871157;s1;
+p1-tues-route;974;departement;La Réunion (974);;2022;45;;51.05815183105879;;881348;s1;
+p1-tues-route;974;departement;La Réunion (974);;2023;30;;33.720027110901796;;889679;s1;
+p1-tues-route;974;departement;La Réunion (974);;2024;40;;44.56263445382364;;897613;s1;population provisoire
+p1-tues-route;974;departement;La Réunion (974);;2025;42;;46.45092791258378;;904180;s1;population provisoire
+p1-tues-route;976;departement;Mayotte (976);;2005;;Mayotte absente des fichiers BAAC avant 2012;;;;s1;
+p1-tues-route;976;departement;Mayotte (976);;2006;;Mayotte absente des fichiers BAAC avant 2012;;;;s1;
+p1-tues-route;976;departement;Mayotte (976);;2007;;Mayotte absente des fichiers BAAC avant 2012;;;;s1;
+p1-tues-route;976;departement;Mayotte (976);;2008;;Mayotte absente des fichiers BAAC avant 2012;;;;s1;
+p1-tues-route;976;departement;Mayotte (976);;2009;;Mayotte absente des fichiers BAAC avant 2012;;;;s1;
+p1-tues-route;976;departement;Mayotte (976);;2010;;Mayotte absente des fichiers BAAC avant 2012;;;;s1;
+p1-tues-route;976;departement;Mayotte (976);;2011;;Mayotte absente des fichiers BAAC avant 2012;;;;s1;
+p1-tues-route;976;departement;Mayotte (976);;2012;2;;;population INSEE non disponible pour ce territoire et cette année;;s1;petit effectif (moins de 20)
+p1-tues-route;976;departement;Mayotte (976);;2013;5;;;population INSEE non disponible pour ce territoire et cette année;;s1;petit effectif (moins de 20)
+p1-tues-route;976;departement;Mayotte (976);;2014;4;;17.88005167334934;;223713;s1;petit effectif (moins de 20)
+p1-tues-route;976;departement;Mayotte (976);;2015;7;;30.147853688159213;;232189;s1;petit effectif (moins de 20)
+p1-tues-route;976;departement;Mayotte (976);;2016;8;;33.19681144626058;;240987;s1;petit effectif (moins de 20)
+p1-tues-route;976;departement;Mayotte (976);;2017;8;;31.981706463902647;;250143;s1;petit effectif (moins de 20)
+p1-tues-route;976;departement;Mayotte (976);;2018;5;;19.258842697624612;;259621;s1;petit effectif (moins de 20)
+p1-tues-route;976;departement;Mayotte (976);;2019;14;;51.93282859569922;;269579;s1;petit effectif (moins de 20)
+p1-tues-route;976;departement;Mayotte (976);;2020;10;;35.75310336937246;;279696;s1;petit effectif (moins de 20)
+p1-tues-route;976;departement;Mayotte (976);;2021;12;;41.516888724359;;289039;s1;petit effectif (moins de 20)
+p1-tues-route;976;departement;Mayotte (976);;2022;16;;53.398479478296856;;299634;s1;petit effectif (moins de 20)
+p1-tues-route;976;departement;Mayotte (976);;2023;7;;22.539710139327607;;310563;s1;petit effectif (moins de 20)
+p1-tues-route;976;departement;Mayotte (976);;2024;8;;24.94963292852554;;320646;s1;population provisoire | petit effectif (moins de 20)
+p1-tues-route;976;departement;Mayotte (976);;2025;5;;15.187966270564507;;329208;s1;population provisoire | petit effectif (moins de 20)
