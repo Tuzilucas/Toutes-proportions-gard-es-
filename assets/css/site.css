@@ -110,12 +110,39 @@ main { padding-bottom: 3rem; }
 .chiffre-valeur { font: 800 2rem/1.1 var(--titres); font-variant-numeric: tabular-nums; }
 .chiffre-unite { color: var(--discret); }
 .chiffre-contexte { display: block; margin: 0.25rem 0 0; color: var(--discret); font-size: 0.95rem; }
-.chiffre-reperes { margin: 0.25rem 0 0; font-size: 0.95rem; }
+.chiffre-reperes { display: block; margin: 0.25rem 0 0; font-size: 0.95rem; }
 .chiffre-grand { background: var(--surface); border: 1px solid var(--trait); border-left: 6px solid var(--lien); border-radius: var(--rayon); padding: 1rem 1.25rem; max-width: 40rem; }
 .chiffre-grand .chiffre-valeur { font-size: clamp(2.2rem, 1.8rem + 2vw, 3rem); }
 .vide { padding: 1rem 1.25rem; background: var(--surface); border: 1px dashed var(--trait-fort); border-radius: var(--rayon); }
 .principes { padding-left: 1.2rem; max-width: 48rem; }
 .principes li { margin-bottom: 0.4rem; }
+/* Espaces thématiques (lot 1) : une seule couleur d'accent ; pictogrammes monochromes, états écrits en texte. */
+.grille-themes { list-style: none; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); }
+.carte-theme { position: relative; background: var(--surface); border: 1px solid var(--trait-fort); border-radius: var(--rayon); padding: 1rem 1.2rem; }
+.carte-theme .picto { color: var(--lien); }
+.carte-theme h2, .carte-theme h3 { margin: 0.4rem 0 0.5rem; font-size: 1.15rem; }
+.carte-theme h2 a, .carte-theme h3 a { display: block; min-height: 24px; padding: 0.15rem 0; color: var(--encre); }
+.carte-theme h2 a:hover, .carte-theme h3 a:hover { color: var(--lien); }
+.carte-theme p { margin: 0 0 0.4rem; }
+.etats-resume { color: var(--discret); font-size: 0.95rem; }
+.espace-tete { display: flex; align-items: center; gap: 0.6rem; margin-top: 0.5rem; }
+.espace-tete .picto { width: 32px; height: 32px; color: var(--lien); flex: none; }
+.espace-tete h1 { margin: 0; }
+.etat { margin-top: 2rem; }
+.liste-etat { list-style: none; padding: 0; max-width: 48rem; }
+.liste-etat li { padding: 0.75rem 0; border-top: 1px solid var(--trait-fort); }
+.sous-theme { display: block; font-size: 0.85rem; font-weight: 600; color: var(--discret); text-transform: uppercase; letter-spacing: 0.03em; margin-bottom: 0.15rem; }
+.detail-source { font-size: 0.95rem; color: var(--discret); }
+.detail-source a { padding-block: 0.2rem; }
+.mini-courbe { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; margin: 0.5rem 0 0; font-size: 0.85rem; color: var(--discret); }
+.mini-courbe svg { flex: none; overflow: visible; }
+.mini-courbe polyline { fill: none; stroke: var(--lien); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.mini-courbe circle { fill: var(--lien); }
+.chiffre-source { margin: 0.5rem 0 0; font-size: 0.85rem; color: var(--discret); }
+.note-correction { max-width: 48rem; padding: 0.6rem 0.9rem; border-left: 4px solid var(--lien); background: var(--lilas); }
+.meme-espace, .autres-espaces { margin-top: 2.5rem; }
+.autres-espaces ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; }
+.autres-espaces a, .meme-espace a { display: inline-block; padding: 0.2rem 0; }
 
 .serie { border-top: 1px solid var(--trait); margin-top: 2.5rem; }
 .lecture { max-width: 48rem; font-size: 1.1rem; background: var(--lilas); border-radius: var(--rayon); padding: 0.9rem 1.1rem; }
