@@ -1,0 +1,41 @@
+﻿indicateur;territoire;niveau;libelle;composante;annee;nombre;raison_absence;taux;raison_absence_taux;denominateur;periode_de_serie;remarques
+p12-deces-grippe;F;france;Tous âges;tous-ages;2015;1915;;2.7;;;s1;
+p12-deces-grippe;F;france;Tous âges;tous-ages;2016;961;;1.4;;;s2;
+p12-deces-grippe;F;france;Tous âges;tous-ages;2017;2501;;3.4;;;s2;
+p12-deces-grippe;F;france;Tous âges;tous-ages;2018;2297;;3.2;;;s2;
+p12-deces-grippe;F;france;Tous âges;tous-ages;2019;2795;;3.7;;;s3;
+p12-deces-grippe;F;france;Tous âges;tous-ages;2020;871;;1.2;;;s3;
+p12-deces-grippe;F;france;Tous âges;tous-ages;2021;81;;0.1;;;s4;
+p12-deces-grippe;F;france;Tous âges;tous-ages;2022;2097;;2.5;;;s4;
+p12-deces-grippe;F;france;Tous âges;tous-ages;2023;1992;;2.3;;;s4;taux provisoire
+p12-deces-grippe;F;france;Tous âges;tous-ages;2024;3580;;4.2;;;s4;taux provisoire
+p12-deces-grippe;F;france;Moins de 65 ans;0-64;2015;191;;0.4;;;s1;
+p12-deces-grippe;F;france;Moins de 65 ans;0-64;2016;195;;0.4;;;s2;
+p12-deces-grippe;F;france;Moins de 65 ans;0-64;2017;173;;0.3;;;s2;
+p12-deces-grippe;F;france;Moins de 65 ans;0-64;2018;331;;0.6;;;s2;
+p12-deces-grippe;F;france;Moins de 65 ans;0-64;2019;294;;0.6;;;s3;
+p12-deces-grippe;F;france;Moins de 65 ans;0-64;2020;145;;0.25;;;s3;
+p12-deces-grippe;F;france;Moins de 65 ans;0-64;2021;21;;0;;;s4;
+p12-deces-grippe;F;france;Moins de 65 ans;0-64;2022;204;;0.4;;;s4;
+p12-deces-grippe;F;france;Moins de 65 ans;0-64;2023;200;;0.4;;;s4;taux provisoire
+p12-deces-grippe;F;france;Moins de 65 ans;0-64;2024;369;;0.7;;;s4;taux provisoire
+p12-deces-grippe;F;france;65 à 84 ans;65-84;2015;557;;5.2;;;s1;
+p12-deces-grippe;F;france;65 à 84 ans;65-84;2016;352;;3.3;;;s2;
+p12-deces-grippe;F;france;65 à 84 ans;65-84;2017;705;;6.5;;;s2;
+p12-deces-grippe;F;france;65 à 84 ans;65-84;2018;812;;7.35;;;s2;
+p12-deces-grippe;F;france;65 à 84 ans;65-84;2019;871;;7.85;;;s3;
+p12-deces-grippe;F;france;65 à 84 ans;65-84;2020;312;;2.85;;;s3;
+p12-deces-grippe;F;france;65 à 84 ans;65-84;2021;37;;0.3;;;s4;
+p12-deces-grippe;F;france;65 à 84 ans;65-84;2022;653;;5.4;;;s4;
+p12-deces-grippe;F;france;65 à 84 ans;65-84;2023;599;;4.9;;;s4;taux provisoire
+p12-deces-grippe;F;france;65 à 84 ans;65-84;2024;1163;;9.2;;;s4;taux provisoire
+p12-deces-grippe;F;france;85 ans et plus;85-plus;2015;1167;;62.6;;;s1;
+p12-deces-grippe;F;france;85 ans et plus;85-plus;2016;414;;21.1;;;s2;
+p12-deces-grippe;F;france;85 ans et plus;85-plus;2017;1623;;81.2;;;s2;
+p12-deces-grippe;F;france;85 ans et plus;85-plus;2018;1154;;55.95;;;s2;
+p12-deces-grippe;F;france;85 ans et plus;85-plus;2019;1630;;77.5;;;s3;
+p12-deces-grippe;F;france;85 ans et plus;85-plus;2020;414;;18.95;;;s3;
+p12-deces-grippe;F;france;85 ans et plus;85-plus;2021;23;;1;;;s4;
+p12-deces-grippe;F;france;85 ans et plus;85-plus;2022;1240;;52.2;;;s4;
+p12-deces-grippe;F;france;85 ans et plus;85-plus;2023;1193;;48.8;;;s4;taux provisoire
+p12-deces-grippe;F;france;85 ans et plus;85-plus;2024;2048;;83.2;;;s4;taux provisoire
