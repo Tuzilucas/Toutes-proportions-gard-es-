@@ -1,5 +1,12 @@
-# POCKY.md — résumé rapide (24 décembre 2026)
+# POCKY — Toutes-proportions-gard-es- (30/12/2026)
 
-- **Quoi** : Toutes proportions gardées, 3e site de l'écosystème France 2027 — remettre les chiffres publics à leur échelle.
-- **État** : placeholder (LICENSE + README seulement), aucun site public, aucune URL. Ne pas publier de lien inventé ; teaser sans lien seulement.
-- **Règles** : ne pas toucher aux .md existants sans accord de Lucas.
+- **Quoi** : le site public « Toutes proportions gardées », chiffres publics remis à leur échelle.
+- **En ligne** : https://tuzilucas.github.io/Toutes-proportions-gard-es-/ (depuis le 10/12/2026).
+- **Où** : le site construit est sur la branche `gh-pages`. `main` n'a que la documentation. Pas de code source ici.
+- **État** : onze fiches publiées, une en vérification. Dernière publication le 16/12/2026.
+- **Regarder en premier** : le site, puis `docs/ETAT.md`.
+- **Pièges** :
+  - Une version plus ancienne de ce résumé disait « aucun site public » : c'est faux.
+  - Ne jamais modifier `gh-pages` à la main.
+  - Ne jamais citer un chiffre sans sa source, sa période et ses limites.
+  - Dépôt **public** : ne rien y écrire de privé.
